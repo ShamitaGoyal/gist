@@ -3,6 +3,9 @@ import type {
   DeleteDocumentResponse,
   DocumentDetail,
   DocumentSummary,
+  ArchitectureGraph,
+  ExplainResponse,
+  SuggestionResponse,
 } from "@/lib/types";
 
 const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000").replace(
@@ -95,6 +98,35 @@ export async function askDocument(documentId: string, question: string): Promise
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ question }),
+  });
+  if (!response.ok) throw await toError(response);
+  return response.json();
+}
+
+export async function suggestQuestions(documentId: string): Promise<SuggestionResponse> {
+  const response = await request(`/api/documents/${encodeURIComponent(documentId)}/suggestions`, {
+    cache: "no-store",
+  });
+  if (!response.ok) throw await toError(response);
+  return response.json();
+}
+
+export async function fetchArchitecture(documentId: string): Promise<ArchitectureGraph> {
+  const response = await request(`/api/documents/${encodeURIComponent(documentId)}/architecture`, {
+    method: "POST",
+  });
+  if (!response.ok) throw await toError(response);
+  return response.json();
+}
+
+export async function explainDocument(
+  documentId: string,
+  body: { selected_text: string; page_number: number; surrounding_context?: string },
+): Promise<ExplainResponse> {
+  const response = await request(`/api/documents/${encodeURIComponent(documentId)}/explain`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
   });
   if (!response.ok) throw await toError(response);
   return response.json();

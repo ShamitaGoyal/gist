@@ -1,0 +1,315 @@
+{
+  "render_zoom": 2,
+  "rapidocr_init_s": 0.007695708016399294,
+  "first_call_model_load_s": 1.0396426660008729,
+  "note": "Constructor does not load ONNX models. first_call_model_load_s is a 64x320 white image. Page engine times are after that load. elapse_det_cls_rec_s is RapidOCR's own detector, classifier, recognizer.",
+  "documents": [
+    {
+      "name": "sample.pdf",
+      "page_count": 8,
+      "selected_pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "render_s": 0.26000445801764727,
+      "png_s": 0.23548091601696797,
+      "engine_s": 26.845796290028375,
+      "pages": [
+        {
+          "page_number": 1,
+          "selected": false
+        },
+        {
+          "page_number": 2,
+          "selected": true,
+          "width": 1191,
+          "height": 1684,
+          "channels": 3,
+          "png_bytes": 920423,
+          "render_s": 0.11806695800623856,
+          "png_s": 0.05420662500546314,
+          "engine_s": 5.298516415990889,
+          "elapse_det_cls_rec_s": [
+            0.4904214999987744,
+            0.10003995901206508,
+            4.539737915998558
+          ],
+          "text_count": 83
+        },
+        {
+          "page_number": 3,
+          "selected": true,
+          "width": 1191,
+          "height": 1684,
+          "channels": 3,
+          "png_bytes": 569504,
+          "render_s": 0.07550808301311918,
+          "png_s": 0.04382437499589287,
+          "engine_s": 5.233798375003971,
+          "elapse_det_cls_rec_s": [
+            0.42934808298014104,
+            0.12263458297820762,
+            4.662346124998294
+          ],
+          "text_count": 103
+        },
+        {
+          "page_number": 4,
+          "selected": true,
+          "width": 1191,
+          "height": 1684,
+          "channels": 3,
+          "png_bytes": 433951,
+          "render_s": 0.009071542008314282,
+          "png_s": 0.04075295801158063,
+          "engine_s": 5.534928041015519,
+          "elapse_det_cls_rec_s": [
+            0.49388679198455065,
+            0.1352425420191139,
+            4.88650662501459
+          ],
+          "text_count": 105
+        },
+        {
+          "page_number": 5,
+          "selected": true,
+          "width": 1191,
+          "height": 1684,
+          "channels": 3,
+          "png_bytes": 762643,
+          "render_s": 0.038204749987926334,
+          "png_s": 0.048457124998094514,
+          "engine_s": 4.339283208013512,
+          "elapse_det_cls_rec_s": [
+            0.4644134580157697,
+            0.09688854200066999,
+            3.7587926250125747
+          ],
+          "text_count": 79
+        },
+        {
+          "page_number": 6,
+          "selected": true,
+          "width": 1191,
+          "height": 1684,
+          "channels": 3,
+          "png_bytes": 814549,
+          "render_s": 0.01915312500204891,
+          "png_s": 0.048239833005936816,
+          "engine_s": 6.439270250004483,
+          "elapse_det_cls_rec_s": [
+            0.4393776670040097,
+            0.1682544159993995,
+            5.809285625000484
+          ],
+          "text_count": 138
+        },
+        {
+          "page_number": 7,
+          "selected": false
+        },
+        {
+          "page_number": 8,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "name": "meridian.pdf",
+      "page_count": 14,
+      "selected_pages": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "render_s": 0.8317013319465332,
+      "png_s": 0.380809501017211,
+      "engine_s": 53.36609383506584,
+      "pages": [
+        {
+          "page_number": 1,
+          "selected": true,
+          "width": 1224,
+          "height": 1584,
+          "channels": 3,
+          "png_bytes": 385196,
+          "render_s": 0.1833584159903694,
+          "png_s": 0.04178104200400412,
+          "engine_s": 5.141281832999084,
+          "elapse_det_cls_rec_s": [
+            0.6706406669982243,
+            0.11829658399801701,
+            4.33451074999175
+          ],
+          "text_count": 89
+        },
+        {
+          "page_number": 2,
+          "selected": true,
+          "width": 1224,
+          "height": 1584,
+          "channels": 3,
+          "png_bytes": 572936,
+          "render_s": 0.15090862498618662,
+          "png_s": 0.04783558298368007,
+          "engine_s": 6.786298292019637,
+          "elapse_det_cls_rec_s": [
+            0.4360787080076989,
+            0.14152429200476035,
+            6.18893120798748
+          ],
+          "text_count": 103
+        },
+        {
+          "page_number": 3,
+          "selected": false
+        },
+        {
+          "page_number": 4,
+          "selected": true,
+          "width": 1224,
+          "height": 1584,
+          "channels": 3,
+          "png_bytes": 257112,
+          "render_s": 0.10775104200001806,
+          "png_s": 0.03000758300186135,
+          "engine_s": 5.546890625002561,
+          "elapse_det_cls_rec_s": [
+            0.4499603330041282,
+            0.2703200420073699,
+            4.810162915993715
+          ],
+          "text_count": 188
+        },
+        {
+          "page_number": 5,
+          "selected": true,
+          "width": 1224,
+          "height": 1584,
+          "channels": 3,
+          "png_bytes": 559166,
+          "render_s": 0.07195058299112134,
+          "png_s": 0.04444345901720226,
+          "engine_s": 5.520897666021483,
+          "elapse_det_cls_rec_s": [
+            0.4299575420154724,
+            0.14071845798753202,
+            4.932523374998709
+          ],
+          "text_count": 107
+        },
+        {
+          "page_number": 6,
+          "selected": true,
+          "width": 1224,
+          "height": 1584,
+          "channels": 3,
+          "png_bytes": 572733,
+          "render_s": 0.030762624985072762,
+          "png_s": 0.04787662500166334,
+          "engine_s": 6.244572167022852,
+          "elapse_det_cls_rec_s": [
+            0.43168370801140554,
+            0.14830504200654104,
+            5.646255666011712
+          ],
+          "text_count": 104
+        },
+        {
+          "page_number": 7,
+          "selected": true,
+          "width": 1224,
+          "height": 1584,
+          "channels": 3,
+          "png_bytes": 450613,
+          "render_s": 0.05681774998083711,
+          "png_s": 0.0416268749977462,
+          "engine_s": 6.307727458974114,
+          "elapse_det_cls_rec_s": [
+            0.49795624997932464,
+            0.13923687499482185,
+            5.649618084018584
+          ],
+          "text_count": 106
+        },
+        {
+          "page_number": 8,
+          "selected": true,
+          "width": 1224,
+          "height": 1584,
+          "channels": 3,
+          "png_bytes": 485206,
+          "render_s": 0.05789549998007715,
+          "png_s": 0.042495333997067064,
+          "engine_s": 6.471129917015787,
+          "elapse_det_cls_rec_s": [
+            0.42233937498531304,
+            0.1803448330028914,
+            5.849596957996255
+          ],
+          "text_count": 123
+        },
+        {
+          "page_number": 9,
+          "selected": true,
+          "width": 1224,
+          "height": 1584,
+          "channels": 3,
+          "png_bytes": 428359,
+          "render_s": 0.07109275000402704,
+          "png_s": 0.0388223750051111,
+          "engine_s": 5.323953417013399,
+          "elapse_det_cls_rec_s": [
+            0.43656891700811684,
+            0.1533132499898784,
+            4.7163005839975085
+          ],
+          "text_count": 111
+        },
+        {
+          "page_number": 10,
+          "selected": true,
+          "width": 1224,
+          "height": 1584,
+          "channels": 3,
+          "png_bytes": 542630,
+          "render_s": 0.1011640410288237,
+          "png_s": 0.045920625008875504,
+          "engine_s": 6.023342458996922,
+          "elapse_det_cls_rec_s": [
+            0.42807699998957105,
+            0.1401178340020124,
+            5.43771349999588
+          ],
+          "text_count": 101
+        },
+        {
+          "page_number": 11,
+          "selected": false
+        },
+        {
+          "page_number": 12,
+          "selected": false
+        },
+        {
+          "page_number": 13,
+          "selected": false
+        },
+        {
+          "page_number": 14,
+          "selected": false
+        }
+      ]
+    }
+  ],
+  "wall_s": 83.2984409579949
+}

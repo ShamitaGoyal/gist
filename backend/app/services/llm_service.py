@@ -7,7 +7,11 @@ is explicitly gemini. Embeddings are not selected here.
 import os
 from pathlib import Path
 
-from app.services.grounding import build_grounded_prompt
+from app.services.grounding import (
+    build_explanation_prompt,
+    build_grounded_prompt,
+    build_suggestion_prompt,
+)
 from app.services.llm_providers import (
     GeminiProvider,
     LLMConfigError,
@@ -55,6 +59,27 @@ class LLMService:
         prompt = build_grounded_prompt(question, context)
         return self._provider.generate(prompt)
 
+    def generate_explanation(self, selected_text, context):
+        prompt = build_explanation_prompt(selected_text, context)
+        return self._provider.generate(prompt)
+
+    def generate_suggestions(self, excerpt):
+        prompt = build_suggestion_prompt(excerpt)
+        return self._provider.generate(prompt)
+
+    def generate_text(self, prompt, *, max_output_tokens=None, json_mode=False):
+        """Return the provider's raw text for a caller-built prompt.
+
+        Optional limits apply only to this call. Chat, explanations, and
+        suggestions keep the provider's normal output budget.
+        """
+
+        return self._provider.generate(
+            prompt,
+            max_output_tokens=max_output_tokens,
+            json_mode=json_mode,
+        )
+
     def get_gemini_usage(self):
         if self._gemini is None:
             return {
@@ -79,9 +104,19 @@ def load_env_file():
     This is a small reader, not a Gemini client. Missing files are ignored.
     """
 
-    for path in (Path.cwd() / ".env", Path(__file__).resolve().parents[2] / ".env"):
+    candidates = (
+        Path.cwd() / ".env",
+        Path(__file__).resolve().parents[2] / ".env",
+        Path(__file__).resolve().parents[3] / ".env",
+    )
+    seen = set()
+    for path in candidates:
         if not path.is_file():
             continue
+        resolved = path.resolve()
+        if resolved in seen:
+            continue
+        seen.add(resolved)
         for line in path.read_text(encoding="utf-8").splitlines():
             stripped = line.strip()
             if not stripped or stripped.startswith("#") or "=" not in stripped:

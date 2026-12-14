@@ -26,6 +26,7 @@ export function PdfReader() {
     showNextPage,
     selectedSource,
     newChat,
+    requestExplanation,
   } = useWorkspace();
   const [fileUrl, setFileUrl] = useState<string | null>(null);
   const [phase, setPhase] = useState<"idle" | "loading" | "ready" | "error">("idle");
@@ -81,6 +82,15 @@ export function PdfReader() {
         <p className="min-w-0 flex-1 truncate text-sm text-ink">
           {selected ? selected.filename : "No document selected"}
         </p>
+        {selected?.ingestion_status === "processing" ? (
+          <span className="shrink-0 text-xs text-muted">Processing</span>
+        ) : null}
+        {selected?.ingestion_status === "success" ? (
+          <span className="shrink-0 text-xs text-muted">Ready</span>
+        ) : null}
+        {selected?.ingestion_status === "failed" ? (
+          <span className="shrink-0 text-xs text-danger">{selected.error || "Ingestion failed"}</span>
+        ) : null}
         <button
           type="button"
           aria-label="Previous page"
@@ -174,9 +184,10 @@ export function PdfReader() {
       ) : null}
       {phase === "loading" ? <p className="px-6 py-6 text-sm text-muted">Opening document…</p> : null}
       {error ? <p className="px-6 py-3 text-sm text-danger">{error}</p> : null}
-      {phase === "ready" && fileUrl ? (
+      {phase === "ready" && fileUrl && selected ? (
         <PdfViewer
           fileUrl={fileUrl}
+          documentId={selected.document_id}
           page={page}
           scrollToken={scrollToken}
           fitWidth={fitWidth}
@@ -185,6 +196,7 @@ export function PdfReader() {
           onVisiblePage={noteVisiblePage}
           onPageCount={setPdfPageCount}
           onError={setError}
+          onExplain={(payload) => void requestExplanation(payload)}
         />
       ) : null}
     </section>

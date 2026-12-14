@@ -8,18 +8,21 @@ class DocumentSummary(BaseModel):
 
     document_id: str = Field(description="Stable id used by the API.")
     filename: str = Field(description="Original uploaded filename, with unsafe characters removed.")
-    ingestion_status: str = Field(description="success or failed.")
+    ingestion_status: str = Field(description="processing, success, or failed.")
     total_pages: int = Field(description="Pages extracted from the PDF.")
     total_chunks: int = Field(description="Indexed chunks, including any figure OCR chunks.")
     created_at: str = Field(description="UTC time of the first ingestion attempt.")
     last_ingestion_at: str = Field(description="UTC time of the latest ingestion attempt.")
+    error: str | None = Field(
+        default=None,
+        description="Public ingestion error, when the latest attempt failed.",
+    )
 
 
 class DocumentDetail(DocumentSummary):
     """Full status for one document. Storage paths are not included."""
 
     total_embeddings: int = Field(description="Embeddings stored for this document.")
-    error: str | None = Field(description="Public ingestion error, if the latest attempt failed.")
 
 
 class RenameDocumentRequest(BaseModel):

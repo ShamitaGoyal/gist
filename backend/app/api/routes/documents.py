@@ -17,7 +17,6 @@ from app.schemas.document import (
     RenameDocumentRequest,
 )
 from app.services.document_registry import DocumentNotFound
-from app.services.ingestion_service import IngestionError
 
 
 logger = logging.getLogger("gist.api")
@@ -27,7 +26,7 @@ _SAFE_NAME = re.compile(r"[^A-Za-z0-9._-]+")
 
 @router.post("/upload", response_model=DocumentDetail, status_code=201)
 async def upload_document(container: ContainerDep, file: UploadFile = File(...)):
-    """Save a PDF and ingest it with the existing ingestion service."""
+    """Save a PDF, mark it processing, and return before ingestion finishes."""
 
     filename = _safe_pdf_name(file.filename)
     payload = await file.read()
@@ -41,14 +40,10 @@ async def upload_document(container: ContainerDep, file: UploadFile = File(...))
     document_id = uuid.uuid4().hex
     destination = _destination(container.upload_dir, document_id, filename)
     destination.write_bytes(payload)
-    try:
-        stats = container.ingestion.ingest_document(str(destination), document_id)
-    except IngestionError:
-        logger.exception("Ingestion failed for document %s", document_id)
-        raise APIError(500, "Ingestion failed.") from None
-
+    container.registry.record_processing(document_id, str(destination))
+    container.ingestion_queue.submit(str(destination), document_id)
     record = container.registry.get_document(document_id)
-    return _detail(record, stats)
+    return _detail(record)
 
 
 @router.get("", response_model=list[DocumentSummary])
@@ -136,6 +131,7 @@ def _summary(record):
         total_chunks=record["total_chunks"],
         created_at=record["created_at"],
         last_ingestion_at=record["last_ingestion_at"],
+        error=public_message(record.get("error")),
     )
 
 
@@ -147,7 +143,6 @@ def _detail(record, stats=None):
     return DocumentDetail(
         **summary.model_dump(),
         total_embeddings=embeddings,
-        error=public_message(record.get("error")),
     )
 
 

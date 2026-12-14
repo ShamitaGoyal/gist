@@ -1,0 +1,163 @@
+{
+  "created_at": "2026-12-10T01:40:24.689162+00:00",
+  "seed": 0,
+  "k": 5,
+  "rrf_c": 60,
+  "rrf_weights": [
+    0.5,
+    0.5
+  ],
+  "rrf_order": [
+    "keyword",
+    "semantic"
+  ],
+  "embedding_model": "nomic-embed-text",
+  "chunking": {
+    "strategy": "semantic",
+    "breakpoint_threshold_type": "percentile",
+    "embedding_model": "nomic-embed-text"
+  },
+  "semantic_distance_cutoff": null,
+  "production_distance_cutoff_unchanged": 0.75,
+  "production_k_unchanged": 3,
+  "keyword": "rank_bm25.BM25Okapi via langchain BM25Retriever, whitespace split",
+  "figure_ocr_extra": false,
+  "llm_provider": "gemini",
+  "llm_model": "gemini-2.5-flash",
+  "temperature": 0,
+  "prompt_sha256": "0248ff396890f1327746ec1845780291ceaf77c8f7758d71cf60e814708df46b",
+  "generation_calls": 0,
+  "papers": [
+    {
+      "paper_id": "meridian",
+      "title": "Meridian: A Design Framework for Malleable Overview-Detail Interfaces",
+      "filename": "articles/meridian.pdf",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "store": "production",
+      "chunk_count": 61,
+      "text_chunk_count": 52,
+      "sampled_chunk_ids": [
+        "28da82f07d4e40238670a5724e6e639d_24",
+        "28da82f07d4e40238670a5724e6e639d_26",
+        "28da82f07d4e40238670a5724e6e639d_2",
+        "28da82f07d4e40238670a5724e6e639d_16",
+        "28da82f07d4e40238670a5724e6e639d_32",
+        "28da82f07d4e40238670a5724e6e639d_31",
+        "28da82f07d4e40238670a5724e6e639d_25",
+        "28da82f07d4e40238670a5724e6e639d_19",
+        "28da82f07d4e40238670a5724e6e639d_30",
+        "28da82f07d4e40238670a5724e6e639d_22",
+        "28da82f07d4e40238670a5724e6e639d_13",
+        "28da82f07d4e40238670a5724e6e639d_46",
+        "28da82f07d4e40238670a5724e6e639d_8",
+        "28da82f07d4e40238670a5724e6e639d_18"
+      ]
+    },
+    {
+      "paper_id": "synthesizing",
+      "title": "Modeling and Synthesizing Idiopathic Facial Paralysis",
+      "filename": "articles/Synthesizing.pdf",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "store": "production",
+      "chunk_count": 44,
+      "text_chunk_count": 39,
+      "sampled_chunk_ids": [
+        "1b662ff4601e46868024184a09910280_6",
+        "1b662ff4601e46868024184a09910280_29",
+        "1b662ff4601e46868024184a09910280_0",
+        "1b662ff4601e46868024184a09910280_35",
+        "1b662ff4601e46868024184a09910280_30",
+        "1b662ff4601e46868024184a09910280_31",
+        "1b662ff4601e46868024184a09910280_11",
+        "1b662ff4601e46868024184a09910280_8",
+        "1b662ff4601e46868024184a09910280_27",
+        "1b662ff4601e46868024184a09910280_32",
+        "1b662ff4601e46868024184a09910280_26",
+        "1b662ff4601e46868024184a09910280_2",
+        "1b662ff4601e46868024184a09910280_7",
+        "1b662ff4601e46868024184a09910280_21"
+      ]
+    },
+    {
+      "paper_id": "embeddings",
+      "title": "Embeddings and Vector Databases With ChromaDB",
+      "filename": "articles/Embeddings and Vector Databases With ChromaDB \u2013 Real Python.pdf",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "store": "production",
+      "chunk_count": 126,
+      "text_chunk_count": 106,
+      "sampled_chunk_ids": [
+        "d5fca2942787460db31213346aac5018_80",
+        "d5fca2942787460db31213346aac5018_85",
+        "d5fca2942787460db31213346aac5018_42",
+        "d5fca2942787460db31213346aac5018_64",
+        "d5fca2942787460db31213346aac5018_14",
+        "d5fca2942787460db31213346aac5018_86",
+        "d5fca2942787460db31213346aac5018_57",
+        "d5fca2942787460db31213346aac5018_47",
+        "d5fca2942787460db31213346aac5018_83",
+        "d5fca2942787460db31213346aac5018_36",
+        "d5fca2942787460db31213346aac5018_43",
+        "d5fca2942787460db31213346aac5018_28",
+        "d5fca2942787460db31213346aac5018_29",
+        "d5fca2942787460db31213346aac5018_31"
+      ]
+    },
+    {
+      "paper_id": "ed",
+      "title": "It's Definitely Been a Journey: A Qualitative Study on How Women with Eating Disorders Use Weight Loss Apps",
+      "filename": "articles/ED.pdf",
+      "document_id": "ed-eikey-reddy",
+      "store": "eval",
+      "chunk_count": 50,
+      "text_chunk_count": 50,
+      "sampled_chunk_ids": [
+        "ed-eikey-reddy_3",
+        "ed-eikey-reddy_42",
+        "ed-eikey-reddy_35",
+        "ed-eikey-reddy_8",
+        "ed-eikey-reddy_22",
+        "ed-eikey-reddy_6",
+        "ed-eikey-reddy_18",
+        "ed-eikey-reddy_44",
+        "ed-eikey-reddy_25",
+        "ed-eikey-reddy_28",
+        "ed-eikey-reddy_47",
+        "ed-eikey-reddy_7",
+        "ed-eikey-reddy_49",
+        "ed-eikey-reddy_45"
+      ]
+    },
+    {
+      "paper_id": "disentangling",
+      "title": "Disentangling Threads: Exploring the Potential of LLM-Supported Discussion Forum Analysis for Community Insight",
+      "filename": "articles/disentangling _threads.pdf",
+      "document_id": "disentangling-threads",
+      "store": "eval",
+      "chunk_count": 46,
+      "text_chunk_count": 46,
+      "sampled_chunk_ids": [
+        "disentangling-threads_42",
+        "disentangling-threads_27",
+        "disentangling-threads_30",
+        "disentangling-threads_32",
+        "disentangling-threads_34",
+        "disentangling-threads_29",
+        "disentangling-threads_11",
+        "disentangling-threads_6",
+        "disentangling-threads_20",
+        "disentangling-threads_45",
+        "disentangling-threads_0",
+        "disentangling-threads_17",
+        "disentangling-threads_3",
+        "disentangling-threads_13"
+      ]
+    }
+  ],
+  "hit_rate_at_5": {
+    "semantic": 0.8428571428571429,
+    "keyword": 0.7857142857142857,
+    "hybrid": 0.9285714285714286
+  },
+  "n_answerable": 70
+}

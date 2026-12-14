@@ -1,0 +1,14 @@
+{
+  "n_answerable": 70,
+  "k": 5,
+  "hits": {
+    "semantic": 59,
+    "keyword": 55,
+    "hybrid": 65
+  },
+  "hit_rate_at_5": {
+    "semantic": 0.8428571428571429,
+    "keyword": 0.7857142857142857,
+    "hybrid": 0.9285714285714286
+  }
+}

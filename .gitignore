@@ -60,3 +60,4 @@ frontend/public/pdf.min.mjs
 *.db
 chroma_db/
 .chroma/
+evals/chroma/

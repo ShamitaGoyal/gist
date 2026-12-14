@@ -1,0 +1,258 @@
+{
+  "documents": [
+    {
+      "name": "sample.pdf",
+      "extract_s": 7.288551292003831,
+      "counted_splitter_s": 12.445139499992365,
+      "current": {
+        "chunks": 39,
+        "average_chars": 1115.5641025641025,
+        "max_chars": 5186,
+        "min_chars": 6,
+        "pages": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          6,
+          6,
+          6,
+          7,
+          7,
+          7,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "embed_calls": 8,
+      "embed_texts": 606,
+      "embed_seconds": 12.356964834005339,
+      "calls": [
+        {
+          "texts": 41,
+          "seconds": 1.126200708997203,
+          "characters": 17667
+        },
+        {
+          "texts": 41,
+          "seconds": 0.9504460000025574,
+          "characters": 14472
+        },
+        {
+          "texts": 44,
+          "seconds": 0.9950511249771807,
+          "characters": 13966
+        },
+        {
+          "texts": 55,
+          "seconds": 1.4696197920129634,
+          "characters": 16712
+        },
+        {
+          "texts": 36,
+          "seconds": 0.8154417920159176,
+          "characters": 12266
+        },
+        {
+          "texts": 37,
+          "seconds": 0.9849209579988383,
+          "characters": 13343
+        },
+        {
+          "texts": 41,
+          "seconds": 1.10817216601572,
+          "characters": 16378
+        },
+        {
+          "texts": 311,
+          "seconds": 4.907112291984959,
+          "characters": 22968
+        }
+      ],
+      "unique_combined_sentences": 598,
+      "combined_sentences": 606,
+      "non_embed_s": 0.08817466598702595,
+      "full_document_batch": {
+        "result": "failed",
+        "error": "Ollama tokenize EOF 400",
+        "note": "embed_documents of every combined sentence in sample.pdf failed twice with Post tokenize EOF status 400. That request was not retried in this run."
+      }
+    },
+    {
+      "name": "meridian.pdf",
+      "extract_s": 16.94284616599907,
+      "counted_splitter_s": 17.734993709018454,
+      "current": {
+        "chunks": 52,
+        "average_chars": 1625.826923076923,
+        "max_chars": 6680,
+        "min_chars": 132,
+        "pages": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          7,
+          7,
+          7,
+          8,
+          8,
+          8,
+          9,
+          9,
+          10,
+          10,
+          10,
+          11,
+          11,
+          11,
+          11,
+          12,
+          12,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "embed_calls": 14,
+      "embed_texts": 677,
+      "embed_seconds": 17.646763791970443,
+      "calls": [
+        {
+          "texts": 21,
+          "seconds": 0.8126804170024116,
+          "characters": 12556
+        },
+        {
+          "texts": 38,
+          "seconds": 1.0587087500025518,
+          "characters": 18602
+        },
+        {
+          "texts": 49,
+          "seconds": 1.2252306249865796,
+          "characters": 19900
+        },
+        {
+          "texts": 7,
+          "seconds": 0.9526666660094634,
+          "characters": 12344
+        },
+        {
+          "texts": 32,
+          "seconds": 0.9332697089994326,
+          "characters": 15365
+        },
+        {
+          "texts": 43,
+          "seconds": 1.1012889170087874,
+          "characters": 17858
+        },
+        {
+          "texts": 32,
+          "seconds": 1.1775692909723148,
+          "characters": 17966
+        },
+        {
+          "texts": 33,
+          "seconds": 1.1486371670034714,
+          "characters": 18821
+        },
+        {
+          "texts": 21,
+          "seconds": 0.7499746659887023,
+          "characters": 13052
+        },
+        {
+          "texts": 42,
+          "seconds": 1.0707229170075152,
+          "characters": 16920
+        },
+        {
+          "texts": 43,
+          "seconds": 1.0941188340075314,
+          "characters": 20103
+        },
+        {
+          "texts": 41,
+          "seconds": 1.1152171249850653,
+          "characters": 19954
+        },
+        {
+          "texts": 223,
+          "seconds": 4.21393845800776,
+          "characters": 32465
+        },
+        {
+          "texts": 52,
+          "seconds": 0.9927402499888558,
+          "characters": 8151
+        }
+      ],
+      "unique_combined_sentences": 677,
+      "combined_sentences": 677,
+      "non_embed_s": 0.08822991704801098,
+      "full_document_batch": {
+        "result": "failed",
+        "error": "Ollama tokenize EOF 400",
+        "note": "embed_documents of every combined sentence in sample.pdf failed twice with Post tokenize EOF status 400. That request was not retried in this run."
+      }
+    }
+  ],
+  "decision": "No production change. Breakpoint embedding is 99.3% (sample) and 99.5% (meridian) of semantic chunking. Each non-empty page is already one embed_documents call. Non-embedding work is 0.088s on both PDFs. Eight of 606 sample combined sentences repeat and none of 677 meridian sentences repeat, so a sentence cache would not change the time. One embed_documents call covering every combined sentence in sample.pdf failed twice with an Ollama tokenize EOF 400 and was not adopted. A different breakpoint setting or fixed-size chunks would change chunk boundaries, so they were not switched in without a retrieval-quality win. test_ocr_hybrid_retrieval.py completed with 52 Meridian PDF chunks and gist_documents count 216 before and after."
+}

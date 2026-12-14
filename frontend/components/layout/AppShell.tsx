@@ -1,6 +1,8 @@
 "use client";
 
 import { ChatPanel } from "@/components/chat/ChatPanel";
+import { ArchitectureProvider } from "@/components/architecture/ArchitectureState";
+import { ArchitectureView } from "@/components/architecture/ArchitectureView";
 import { DocumentLibrary } from "@/components/documents/DocumentLibrary";
 import { LibraryBoard } from "@/components/documents/LibraryBoard";
 import { PdfReader } from "@/components/pdf/PdfReader";
@@ -9,7 +11,7 @@ import { useWorkspace } from "@/hooks/useWorkspace";
 
 export function AppShell() {
   const { isDesktop, isMobile } = useViewport();
-  const { panel, setPanel, libraryOpen, setLibraryOpen, chatOpen, setChatOpen, section } = useWorkspace();
+  const { panel, setPanel, libraryOpen, setLibraryOpen, chatOpen, setChatOpen, section, readingMode } = useWorkspace();
 
   const libraryVisible = isDesktop || (isMobile ? panel === "library" : libraryOpen);
   const readerVisible = isDesktop || !isMobile || panel === "reader";
@@ -33,6 +35,7 @@ export function AppShell() {
             <PanelButton label="Chat" active={isMobile ? panel === "chat" : chatOpen} onClick={() => (isMobile ? setPanel("chat") : setChatOpen(!chatOpen))} />
           </nav>
         ) : null}
+        <ArchitectureProvider>
         <div className="relative flex min-h-0 min-w-0 flex-1">
           {libraryVisible ? (
             <aside
@@ -45,12 +48,12 @@ export function AppShell() {
           ) : null}
           {readerVisible ? (
             <main className={`flex min-h-0 min-w-0 flex-1 flex-col bg-white ${isDesktop ? "" : "pt-12"}`}>
-              {section === "library" ? <LibraryBoard /> : <PdfReader />}
+              {section === "library" ? <LibraryBoard /> : readingMode === "architectural" ? <ArchitectureView /> : <PdfReader />}
             </main>
           ) : null}
           {chatVisible ? (
             <aside
-              className={`flex min-h-0 flex-col border-l border-line-subtle bg-white ${
+              className={`flex min-h-0 flex-col border-l border-line-subtle bg-chat ${
                 isDesktop ? "w-[var(--gist-panel-chat)] shrink-0" : isMobile ? "min-w-0 flex-1 pt-12" : "absolute inset-y-0 right-0 z-20 w-[var(--gist-panel-chat)] pt-12"
               }`}
             >
@@ -58,6 +61,7 @@ export function AppShell() {
             </aside>
           ) : null}
         </div>
+        </ArchitectureProvider>
       </div>
     </div>
   );

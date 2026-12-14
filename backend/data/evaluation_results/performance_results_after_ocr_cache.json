@@ -1,0 +1,2045 @@
+{
+  "generated_at": "2026-11-19T01:24:39.204264+00:00",
+  "status": "complete",
+  "runs_requested": 3,
+  "preview_only": false,
+  "environment": {
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.1",
+    "cpu": "Apple M1",
+    "memory_bytes": 8589934592,
+    "ollama_model": "llama3.2:1b",
+    "embedding_model": "nomic-embed-text",
+    "ollama_at_start": {
+      "reachable": true,
+      "models": [
+        {
+          "name": "nomic-embed-text:latest",
+          "size": 335733063,
+          "processor": "nomic-bert",
+          "expires_at": "2026-11-18T17:29:07.617778-08:00"
+        },
+        {
+          "name": "llama3.2:1b",
+          "size": 1518778449,
+          "processor": "llama",
+          "expires_at": "2026-11-18T17:29:07.518432-08:00"
+        }
+      ]
+    },
+    "pdf_viewer": "pdfjs-dist 5.4.296 via /pdf.min.mjs, same loader as PdfViewer.tsx"
+  },
+  "documents": [
+    {
+      "role": "small",
+      "target_pages": 5,
+      "name": "sample.pdf",
+      "pages": 8,
+      "bytes": 6124650,
+      "megabytes": 5.840921401977539,
+      "path": "backend/data/pdf_files/sample.pdf"
+    },
+    {
+      "role": "medium",
+      "target_pages": 15,
+      "name": "meridian.pdf",
+      "pages": 14,
+      "bytes": 9702416,
+      "megabytes": 9.252944946289062,
+      "path": "backend/data/pdf_files/meridian.pdf"
+    },
+    {
+      "role": "unavailable",
+      "target_pages": 50,
+      "reason": "No PDF with about 50 pages is in backend/data/pdf_files. The longest sample is meridian.pdf at 14 pages."
+    }
+  ],
+  "methodology": [
+    "Stage timings are taken from one production upload request per run. The test patches the functions IngestionService already calls and restores them afterward.",
+    "Total ingestion is the wall clock from the start of PDF extraction to the return of registry.record_success. It does not include multipart reading or the file write.",
+    "The upload endpoint writes the PDF and then calls ingest_document before it responds. The registry status on success is 'success'. There is no 'ready' status.",
+    "PDF extraction opens the file inside pymupdf4llm. A separate Path.read_bytes timing is reported and is not added to extraction.",
+    "Semantic chunking calls nomic-embed-text while it chooses breakpoints. Those calls are included in semantic chunking and are also reported separately. They are not the later embed_documents pass.",
+    "Figure detection is a separate call to the same _worth_ocr check. supplement_figures performs that check again, so detection is not added to the OCR share of ingestion.",
+    "BM25 is not built during ingestion. HybridSearchService builds it when a question is asked.",
+    "The preview harness follows PdfViewer.tsx: it imports /pdf.min.mjs, loads the PDF with getDocument, and renders only the current page and the next page. Later pages remain empty slots.",
+    "Question answering uses Ollama llama3.2:1b. A mock model replaces only generate_answer. Gemini is not constructed.",
+    "Temporary Chroma and registry directories are used. The production collection is not opened."
+  ],
+  "preview": {
+    "status": "measured",
+    "browser": "159.0.8154.6",
+    "harness": "frontend/scripts/preview-harness.html",
+    "viewport": {
+      "width": 1100,
+      "height": 800
+    },
+    "documents": [
+      {
+        "document": {
+          "role": "small",
+          "target_pages": 5,
+          "name": "sample.pdf",
+          "pages": 8,
+          "bytes": 6124650,
+          "megabytes": 5.840921401977539,
+          "path": "backend/data/pdf_files/sample.pdf"
+        },
+        "runs": [
+          {
+            "num_pages": 8,
+            "pages_rendered": 2,
+            "all_pages_rendered": false,
+            "open_to_pdf_request_ms": 178.59999999403954,
+            "pdf_request_start_ms": 178.59999999403954,
+            "pdfjs_import_ms": 44.099999994039536,
+            "first_response_byte_ms": 179.7999999821186,
+            "pdf_download_ms": 129.0,
+            "pdf_document_loaded_ms": 320.59999999403954,
+            "get_document_ms": 223.90000000596046,
+            "first_page_rendered_ms": 398.40000000596046,
+            "first_page_visible": true,
+            "second_page_rendered_ms": 453.09999999403954,
+            "second_page_visible": false,
+            "all_pages_rendered_ms": null,
+            "preview_usable_ms": 398.40000000596046,
+            "pdf_requests": 1,
+            "transfer_bytes": 6124950
+          },
+          {
+            "num_pages": 8,
+            "pages_rendered": 2,
+            "all_pages_rendered": false,
+            "open_to_pdf_request_ms": 64.69999998807907,
+            "pdf_request_start_ms": 64.69999998807907,
+            "pdfjs_import_ms": 17.0,
+            "first_response_byte_ms": 66.5,
+            "pdf_download_ms": 7.699999988079071,
+            "pdf_document_loaded_ms": 79.39999997615814,
+            "get_document_ms": 56.599999994039536,
+            "first_page_rendered_ms": 112.59999999403954,
+            "first_page_visible": true,
+            "second_page_rendered_ms": 178.5,
+            "second_page_visible": false,
+            "all_pages_rendered_ms": null,
+            "preview_usable_ms": 112.59999999403954,
+            "pdf_requests": 1,
+            "transfer_bytes": 6124950
+          },
+          {
+            "num_pages": 8,
+            "pages_rendered": 2,
+            "all_pages_rendered": false,
+            "open_to_pdf_request_ms": 65.7999999821186,
+            "pdf_request_start_ms": 65.7999999821186,
+            "pdfjs_import_ms": 20.200000017881393,
+            "first_response_byte_ms": 66.7999999821186,
+            "pdf_download_ms": 5.300000011920929,
+            "pdf_document_loaded_ms": 82,
+            "get_document_ms": 54.30000001192093,
+            "first_page_rendered_ms": 113.69999998807907,
+            "first_page_visible": true,
+            "second_page_rendered_ms": 179.09999999403954,
+            "second_page_visible": false,
+            "all_pages_rendered_ms": null,
+            "preview_usable_ms": 113.69999998807907,
+            "pdf_requests": 1,
+            "transfer_bytes": 6124950
+          }
+        ],
+        "summary": {
+          "open_to_pdf_request_ms": {
+            "runs": [
+              178.59999999403954,
+              64.69999998807907,
+              65.7999999821186
+            ],
+            "average": 103.0333333214124,
+            "min": 64.69999998807907,
+            "max": 178.59999999403954,
+            "count": 3
+          },
+          "pdfjs_import_ms": {
+            "runs": [
+              44.099999994039536,
+              17.0,
+              20.200000017881393
+            ],
+            "average": 27.100000003973644,
+            "min": 17.0,
+            "max": 44.099999994039536,
+            "count": 3
+          },
+          "first_response_byte_ms": {
+            "runs": [
+              179.7999999821186,
+              66.5,
+              66.7999999821186
+            ],
+            "average": 104.36666665474574,
+            "min": 66.5,
+            "max": 179.7999999821186,
+            "count": 3
+          },
+          "pdf_download_ms": {
+            "runs": [
+              129.0,
+              7.699999988079071,
+              5.300000011920929
+            ],
+            "average": 47.333333333333336,
+            "min": 5.300000011920929,
+            "max": 129.0,
+            "count": 3
+          },
+          "pdf_document_loaded_ms": {
+            "runs": [
+              320.59999999403954,
+              79.39999997615814,
+              82
+            ],
+            "average": 160.66666665673256,
+            "min": 79.39999997615814,
+            "max": 320.59999999403954,
+            "count": 3
+          },
+          "get_document_ms": {
+            "runs": [
+              223.90000000596046,
+              56.599999994039536,
+              54.30000001192093
+            ],
+            "average": 111.60000000397365,
+            "min": 54.30000001192093,
+            "max": 223.90000000596046,
+            "count": 3
+          },
+          "first_page_rendered_ms": {
+            "runs": [
+              398.40000000596046,
+              112.59999999403954,
+              113.69999998807907
+            ],
+            "average": 208.23333332935968,
+            "min": 112.59999999403954,
+            "max": 398.40000000596046,
+            "count": 3
+          },
+          "second_page_rendered_ms": {
+            "runs": [
+              453.09999999403954,
+              178.5,
+              179.09999999403954
+            ],
+            "average": 270.2333333293597,
+            "min": 178.5,
+            "max": 453.09999999403954,
+            "count": 3
+          },
+          "preview_usable_ms": {
+            "runs": [
+              398.40000000596046,
+              112.59999999403954,
+              113.69999998807907
+            ],
+            "average": 208.23333332935968,
+            "min": 112.59999999403954,
+            "max": 398.40000000596046,
+            "count": 3
+          }
+        }
+      },
+      {
+        "document": {
+          "role": "medium",
+          "target_pages": 15,
+          "name": "meridian.pdf",
+          "pages": 14,
+          "bytes": 9702416,
+          "megabytes": 9.252944946289062,
+          "path": "backend/data/pdf_files/meridian.pdf"
+        },
+        "runs": [
+          {
+            "num_pages": 14,
+            "pages_rendered": 2,
+            "all_pages_rendered": false,
+            "open_to_pdf_request_ms": 158.7000000178814,
+            "pdf_request_start_ms": 158.7000000178814,
+            "pdfjs_import_ms": 86.30000001192093,
+            "first_response_byte_ms": 159.7000000178814,
+            "pdf_download_ms": 192.69999998807907,
+            "pdf_document_loaded_ms": 369.2000000178814,
+            "get_document_ms": 266.90000000596046,
+            "first_page_rendered_ms": 1428,
+            "first_page_visible": true,
+            "second_page_rendered_ms": 2947.7000000178814,
+            "second_page_visible": false,
+            "all_pages_rendered_ms": null,
+            "preview_usable_ms": 1428,
+            "pdf_requests": 1,
+            "transfer_bytes": 9702716
+          },
+          {
+            "num_pages": 14,
+            "pages_rendered": 2,
+            "all_pages_rendered": false,
+            "open_to_pdf_request_ms": 83.19999998807907,
+            "pdf_request_start_ms": 83.19999998807907,
+            "pdfjs_import_ms": 19.69999998807907,
+            "first_response_byte_ms": 84.2999999821186,
+            "pdf_download_ms": 195.59999999403954,
+            "pdf_document_loaded_ms": 293.2999999821186,
+            "get_document_ms": 264.0,
+            "first_page_rendered_ms": 1199.3999999761581,
+            "first_page_visible": true,
+            "second_page_rendered_ms": 2688,
+            "second_page_visible": false,
+            "all_pages_rendered_ms": null,
+            "preview_usable_ms": 1199.3999999761581,
+            "pdf_requests": 1,
+            "transfer_bytes": 9702716
+          },
+          {
+            "num_pages": 14,
+            "pages_rendered": 2,
+            "all_pages_rendered": false,
+            "open_to_pdf_request_ms": 62.400000005960464,
+            "pdf_request_start_ms": 62.400000005960464,
+            "pdfjs_import_ms": 19.599999994039536,
+            "first_response_byte_ms": 63.599999994039536,
+            "pdf_download_ms": 7.0,
+            "pdf_document_loaded_ms": 83.19999998807907,
+            "get_document_ms": 58.0,
+            "first_page_rendered_ms": 1029.199999988079,
+            "first_page_visible": true,
+            "second_page_rendered_ms": 2665.0999999940395,
+            "second_page_visible": false,
+            "all_pages_rendered_ms": null,
+            "preview_usable_ms": 1029.199999988079,
+            "pdf_requests": 1,
+            "transfer_bytes": 9702716
+          }
+        ],
+        "summary": {
+          "open_to_pdf_request_ms": {
+            "runs": [
+              158.7000000178814,
+              83.19999998807907,
+              62.400000005960464
+            ],
+            "average": 101.43333333730698,
+            "min": 62.400000005960464,
+            "max": 158.7000000178814,
+            "count": 3
+          },
+          "pdfjs_import_ms": {
+            "runs": [
+              86.30000001192093,
+              19.69999998807907,
+              19.599999994039536
+            ],
+            "average": 41.86666666467985,
+            "min": 19.599999994039536,
+            "max": 86.30000001192093,
+            "count": 3
+          },
+          "first_response_byte_ms": {
+            "runs": [
+              159.7000000178814,
+              84.2999999821186,
+              63.599999994039536
+            ],
+            "average": 102.53333333134651,
+            "min": 63.599999994039536,
+            "max": 159.7000000178814,
+            "count": 3
+          },
+          "pdf_download_ms": {
+            "runs": [
+              192.69999998807907,
+              195.59999999403954,
+              7.0
+            ],
+            "average": 131.7666666607062,
+            "min": 7.0,
+            "max": 195.59999999403954,
+            "count": 3
+          },
+          "pdf_document_loaded_ms": {
+            "runs": [
+              369.2000000178814,
+              293.2999999821186,
+              83.19999998807907
+            ],
+            "average": 248.56666666269302,
+            "min": 83.19999998807907,
+            "max": 369.2000000178814,
+            "count": 3
+          },
+          "get_document_ms": {
+            "runs": [
+              266.90000000596046,
+              264.0,
+              58.0
+            ],
+            "average": 196.30000000198683,
+            "min": 58.0,
+            "max": 266.90000000596046,
+            "count": 3
+          },
+          "first_page_rendered_ms": {
+            "runs": [
+              1428,
+              1199.3999999761581,
+              1029.199999988079
+            ],
+            "average": 1218.8666666547458,
+            "min": 1029.199999988079,
+            "max": 1428,
+            "count": 3
+          },
+          "second_page_rendered_ms": {
+            "runs": [
+              2947.7000000178814,
+              2688,
+              2665.0999999940395
+            ],
+            "average": 2766.933333337307,
+            "min": 2665.0999999940395,
+            "max": 2947.7000000178814,
+            "count": 3
+          },
+          "preview_usable_ms": {
+            "runs": [
+              1428,
+              1199.3999999761581,
+              1029.199999988079
+            ],
+            "average": 1218.8666666547458,
+            "min": 1029.199999988079,
+            "max": 1428,
+            "count": 3
+          }
+        }
+      }
+    ]
+  },
+  "benchmarks": [
+    {
+      "document": {
+        "role": "small",
+        "target_pages": 5,
+        "name": "sample.pdf",
+        "pages": 8,
+        "bytes": 6124650,
+        "megabytes": 5.840921401977539,
+        "path": "backend/data/pdf_files/sample.pdf"
+      },
+      "runs": [
+        {
+          "run": 1,
+          "cold_embedding": false,
+          "cold_answer": false,
+          "models_loaded_before_run": {
+            "embedding_model_loaded": true,
+            "answer_model_loaded": true,
+            "models": [
+              "llama3.2:1b",
+              "nomic-embed-text:latest"
+            ]
+          },
+          "file_read_s": 0.08347000001231208,
+          "figure_detection_s": 0.04966620900086127,
+          "figure_pages": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "ocr_chunks": 5,
+          "stored_chunks": 44,
+          "upload": {
+            "status_code": 201,
+            "request_s": 51.64459558299859,
+            "save_s": 0.0022692919883411378,
+            "file_bytes": 6124650,
+            "megabytes": 5.840921401977539,
+            "ingestion_began_s": 0.022077833011280745,
+            "registry_available_s": 51.639063792012166,
+            "response_includes_completed_ingestion": true,
+            "ingestion_status": "success",
+            "document_id": "b3b744022c8c4a18bba4cbbfd8e0f1ca",
+            "total_pages": 8,
+            "total_chunks": 44,
+            "total_embeddings": 44,
+            "ingestion": {
+              "total_s": 51.616985959000885,
+              "pdf_extraction_s": 6.612813416984864,
+              "semantic_chunking_s": 12.132824999978766,
+              "semantic_chunking_embedding_s": 11.995528626051964,
+              "semantic_chunking_embedding_calls": 8,
+              "semantic_chunking_embedding_texts": 606,
+              "ocr_s": 29.683032250002725,
+              "embedding_s": 3.0599450420122594,
+              "embedding_texts": 44,
+              "embedding_vectors": 44,
+              "embedding_texts_per_second": 14.379343222146575,
+              "final_embed_call_s": 3.0598202910041437,
+              "vector_storage_s": 0.12594058300601318,
+              "registry_s": 0.0018609160033520311,
+              "accounted_s": 51.61641720798798,
+              "unaccounted_s": 0.0005687510129064322,
+              "bm25_during_ingestion": false
+            }
+          },
+          "ingestion": {
+            "total_s": 51.616985959000885,
+            "pdf_extraction_s": 6.612813416984864,
+            "semantic_chunking_s": 12.132824999978766,
+            "semantic_chunking_embedding_s": 11.995528626051964,
+            "semantic_chunking_embedding_calls": 8,
+            "semantic_chunking_embedding_texts": 606,
+            "ocr_s": 29.683032250002725,
+            "embedding_s": 3.0599450420122594,
+            "embedding_texts": 44,
+            "embedding_vectors": 44,
+            "embedding_texts_per_second": 14.379343222146575,
+            "final_embed_call_s": 3.0598202910041437,
+            "vector_storage_s": 0.12594058300601318,
+            "registry_s": 0.0018609160033520311,
+            "accounted_s": 51.61641720798798,
+            "unaccounted_s": 0.0005687510129064322,
+            "bm25_during_ingestion": false
+          },
+          "question": {
+            "question": "What is the main claim of this paper?",
+            "model": "ollama",
+            "llm_called": true,
+            "mock_llm": false,
+            "total_s": 2.763873666001018,
+            "chunk_load_s": 0.002980417018989101,
+            "bm25_prepare_s": 0.004459374991711229,
+            "hybrid_init_s": 0.0594842080026865,
+            "bm25_search_s": 0.00025179199292324483,
+            "semantic_search_s": 0.03721795798628591,
+            "query_embedding_s": 0.0345989589986857,
+            "query_embedding_calls": 1,
+            "compose_s": 2.6520672909973655,
+            "context_preparation_s": 0.001369708013953641,
+            "llm_s": 2.650697582983412,
+            "context_characters": 5873,
+            "prompt_characters": 6833,
+            "retrieved_chunks": 3,
+            "figure_retrieval_used": false,
+            "grounding_status": "grounded",
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "figure_retrieval": {
+            "question": "What does the figure diagram show?",
+            "model": "ollama",
+            "llm_called": false,
+            "mock_llm": false,
+            "total_s": 0.1380523749976419,
+            "chunk_load_s": 0.004962958017131314,
+            "bm25_prepare_s": 0.0030024159932509065,
+            "hybrid_init_s": 0.08301416598260403,
+            "bm25_search_s": 0.00043349998304620385,
+            "semantic_search_s": 0.046770500019192696,
+            "query_embedding_s": 0.04420904201106168,
+            "query_embedding_calls": 2,
+            "compose_s": 0,
+            "context_preparation_s": null,
+            "llm_s": null,
+            "context_characters": null,
+            "prompt_characters": null,
+            "retrieved_chunks": 4,
+            "figure_retrieval_used": true,
+            "grounding_status": null,
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "mock_question": {
+            "question": "What is the main claim of this paper?",
+            "model": "mock",
+            "llm_called": false,
+            "mock_llm": true,
+            "total_s": 0.06660079199355096,
+            "chunk_load_s": 0.0037885830097366124,
+            "bm25_prepare_s": 0.00251741599640809,
+            "hybrid_init_s": 0.03385033301310614,
+            "bm25_search_s": 0.0001678749977145344,
+            "semantic_search_s": 0.027372625016141683,
+            "query_embedding_s": 0.02616816697991453,
+            "query_embedding_calls": 1,
+            "compose_s": 0.0002599590225145221,
+            "context_preparation_s": 0.00025354200624860823,
+            "llm_s": 6.417016265913844e-06,
+            "context_characters": 5873,
+            "prompt_characters": 6833,
+            "retrieved_chunks": 3,
+            "figure_retrieval_used": false,
+            "grounding_status": "insufficient_context",
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "attempt": 1
+        },
+        {
+          "run": 2,
+          "cold_embedding": false,
+          "cold_answer": false,
+          "models_loaded_before_run": {
+            "embedding_model_loaded": true,
+            "answer_model_loaded": true,
+            "models": [
+              "llama3.2:1b",
+              "nomic-embed-text:latest"
+            ]
+          },
+          "file_read_s": 0.10345704201608896,
+          "figure_detection_s": 0.047389583982294425,
+          "figure_pages": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "ocr_chunks": 5,
+          "stored_chunks": 44,
+          "upload": {
+            "status_code": 201,
+            "request_s": 21.70835516700754,
+            "save_s": 0.020153374993242323,
+            "file_bytes": 6124650,
+            "megabytes": 5.840921401977539,
+            "ingestion_began_s": 0.03008566700736992,
+            "registry_available_s": 21.70326333300909,
+            "response_includes_completed_ingestion": true,
+            "ingestion_status": "success",
+            "document_id": "fc3cfb7ae18442ea83132857057c842d",
+            "total_pages": 8,
+            "total_chunks": 44,
+            "total_embeddings": 44,
+            "ingestion": {
+              "total_s": 21.67317766600172,
+              "pdf_extraction_s": 6.730847915983759,
+              "semantic_chunking_s": 12.003352375002578,
+              "semantic_chunking_embedding_s": 11.898251332982909,
+              "semantic_chunking_embedding_calls": 8,
+              "semantic_chunking_embedding_texts": 606,
+              "ocr_s": 0.022057416004827246,
+              "embedding_s": 2.7893131250166334,
+              "embedding_texts": 44,
+              "embedding_vectors": 44,
+              "embedding_texts_per_second": 15.774492869006098,
+              "final_embed_call_s": 2.789301707991399,
+              "vector_storage_s": 0.12626129199634306,
+              "registry_s": 0.0011708330130204558,
+              "accounted_s": 21.67300295701716,
+              "unaccounted_s": 0.00017470898455940187,
+              "bm25_during_ingestion": false
+            }
+          },
+          "ingestion": {
+            "total_s": 21.67317766600172,
+            "pdf_extraction_s": 6.730847915983759,
+            "semantic_chunking_s": 12.003352375002578,
+            "semantic_chunking_embedding_s": 11.898251332982909,
+            "semantic_chunking_embedding_calls": 8,
+            "semantic_chunking_embedding_texts": 606,
+            "ocr_s": 0.022057416004827246,
+            "embedding_s": 2.7893131250166334,
+            "embedding_texts": 44,
+            "embedding_vectors": 44,
+            "embedding_texts_per_second": 15.774492869006098,
+            "final_embed_call_s": 2.789301707991399,
+            "vector_storage_s": 0.12626129199634306,
+            "registry_s": 0.0011708330130204558,
+            "accounted_s": 21.67300295701716,
+            "unaccounted_s": 0.00017470898455940187,
+            "bm25_during_ingestion": false
+          },
+          "question": {
+            "question": "What is the main claim of this paper?",
+            "model": "ollama",
+            "llm_called": true,
+            "mock_llm": false,
+            "total_s": 2.7541467920236755,
+            "chunk_load_s": 0.002937291021225974,
+            "bm25_prepare_s": 0.0024366249854210764,
+            "hybrid_init_s": 0.0405840830062516,
+            "bm25_search_s": 0.0002026250003837049,
+            "semantic_search_s": 0.03129266598261893,
+            "query_embedding_s": 0.02877224999247119,
+            "query_embedding_calls": 1,
+            "compose_s": 2.675609458005056,
+            "context_preparation_s": 0.0006775410147383809,
+            "llm_s": 2.6749319169903174,
+            "context_characters": 5873,
+            "prompt_characters": 6833,
+            "retrieved_chunks": 3,
+            "figure_retrieval_used": false,
+            "grounding_status": "grounded",
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "figure_retrieval": {
+            "question": "What does the figure diagram show?",
+            "model": "ollama",
+            "llm_called": false,
+            "mock_llm": false,
+            "total_s": 0.16010862501570955,
+            "chunk_load_s": 0.005645166005706415,
+            "bm25_prepare_s": 0.004098916979273781,
+            "hybrid_init_s": 0.08506900104111992,
+            "bm25_search_s": 0.000544374983292073,
+            "semantic_search_s": 0.06506195798283443,
+            "query_embedding_s": 0.06028650002554059,
+            "query_embedding_calls": 2,
+            "compose_s": 0,
+            "context_preparation_s": null,
+            "llm_s": null,
+            "context_characters": null,
+            "prompt_characters": null,
+            "retrieved_chunks": 4,
+            "figure_retrieval_used": true,
+            "grounding_status": null,
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "mock_question": {
+            "question": "What is the main claim of this paper?",
+            "model": "mock",
+            "llm_called": false,
+            "mock_llm": true,
+            "total_s": 0.07364433302427642,
+            "chunk_load_s": 0.005099750007502735,
+            "bm25_prepare_s": 0.002748625003732741,
+            "hybrid_init_s": 0.04230329199344851,
+            "bm25_search_s": 0.00048450002213940024,
+            "semantic_search_s": 0.024015166010940447,
+            "query_embedding_s": 0.022859457996673882,
+            "query_embedding_calls": 1,
+            "compose_s": 0.00024658298934809864,
+            "context_preparation_s": 0.0002434579946566373,
+            "llm_s": 3.1249946914613247e-06,
+            "context_characters": 5873,
+            "prompt_characters": 6833,
+            "retrieved_chunks": 3,
+            "figure_retrieval_used": false,
+            "grounding_status": "insufficient_context",
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "attempt": 2
+        },
+        {
+          "run": 3,
+          "cold_embedding": false,
+          "cold_answer": false,
+          "models_loaded_before_run": {
+            "embedding_model_loaded": true,
+            "answer_model_loaded": true,
+            "models": [
+              "llama3.2:1b",
+              "nomic-embed-text:latest"
+            ]
+          },
+          "file_read_s": 0.0991984159918502,
+          "figure_detection_s": 0.01138508299482055,
+          "figure_pages": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "ocr_chunks": 5,
+          "stored_chunks": 44,
+          "upload": {
+            "status_code": 201,
+            "request_s": 21.69364549999591,
+            "save_s": 0.032285208988469094,
+            "file_bytes": 6124650,
+            "megabytes": 5.840921401977539,
+            "ingestion_began_s": 0.044322207977529615,
+            "registry_available_s": 21.68985091598006,
+            "response_includes_completed_ingestion": true,
+            "ingestion_status": "success",
+            "document_id": "b49388cc0a90412b9467537e7b09a7a8",
+            "total_pages": 8,
+            "total_chunks": 44,
+            "total_embeddings": 44,
+            "ingestion": {
+              "total_s": 21.64552870800253,
+              "pdf_extraction_s": 6.775666625006124,
+              "semantic_chunking_s": 11.996516166982474,
+              "semantic_chunking_embedding_s": 11.892629499023315,
+              "semantic_chunking_embedding_calls": 8,
+              "semantic_chunking_embedding_texts": 606,
+              "ocr_s": 0.010346291994210333,
+              "embedding_s": 2.7789656659879256,
+              "embedding_texts": 44,
+              "embedding_vectors": 44,
+              "embedding_texts_per_second": 15.833229081784264,
+              "final_embed_call_s": 2.778939874988282,
+              "vector_storage_s": 0.08308316700276919,
+              "registry_s": 0.0008104579756036401,
+              "accounted_s": 21.645388374949107,
+              "unaccounted_s": 0.00014033305342309177,
+              "bm25_during_ingestion": false
+            }
+          },
+          "ingestion": {
+            "total_s": 21.64552870800253,
+            "pdf_extraction_s": 6.775666625006124,
+            "semantic_chunking_s": 11.996516166982474,
+            "semantic_chunking_embedding_s": 11.892629499023315,
+            "semantic_chunking_embedding_calls": 8,
+            "semantic_chunking_embedding_texts": 606,
+            "ocr_s": 0.010346291994210333,
+            "embedding_s": 2.7789656659879256,
+            "embedding_texts": 44,
+            "embedding_vectors": 44,
+            "embedding_texts_per_second": 15.833229081784264,
+            "final_embed_call_s": 2.778939874988282,
+            "vector_storage_s": 0.08308316700276919,
+            "registry_s": 0.0008104579756036401,
+            "accounted_s": 21.645388374949107,
+            "unaccounted_s": 0.00014033305342309177,
+            "bm25_during_ingestion": false
+          },
+          "question": {
+            "question": "What is the main claim of this paper?",
+            "model": "ollama",
+            "llm_called": true,
+            "mock_llm": false,
+            "total_s": 3.7148146660183556,
+            "chunk_load_s": 0.0028960419876966625,
+            "bm25_prepare_s": 0.002430416992865503,
+            "hybrid_init_s": 0.03482354199513793,
+            "bm25_search_s": 0.0001824169885367155,
+            "semantic_search_s": 0.03142608399502933,
+            "query_embedding_s": 0.029357583000091836,
+            "query_embedding_calls": 1,
+            "compose_s": 3.6436922090069856,
+            "context_preparation_s": 0.002207167010055855,
+            "llm_s": 3.64148504199693,
+            "context_characters": 5873,
+            "prompt_characters": 6833,
+            "retrieved_chunks": 3,
+            "figure_retrieval_used": false,
+            "grounding_status": "grounded",
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "figure_retrieval": {
+            "question": "What does the figure diagram show?",
+            "model": "ollama",
+            "llm_called": false,
+            "mock_llm": false,
+            "total_s": 0.8060693749866914,
+            "chunk_load_s": 0.0858805830066558,
+            "bm25_prepare_s": 0.007502166990889236,
+            "hybrid_init_s": 0.1986667919845786,
+            "bm25_search_s": 0.009986832999857143,
+            "semantic_search_s": 0.5051703339850064,
+            "query_embedding_s": 0.49744141701376066,
+            "query_embedding_calls": 2,
+            "compose_s": 0,
+            "context_preparation_s": null,
+            "llm_s": null,
+            "context_characters": null,
+            "prompt_characters": null,
+            "retrieved_chunks": 4,
+            "figure_retrieval_used": true,
+            "grounding_status": null,
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "mock_question": {
+            "question": "What is the main claim of this paper?",
+            "model": "mock",
+            "llm_called": false,
+            "mock_llm": true,
+            "total_s": 0.08026437502121553,
+            "chunk_load_s": 0.007308542000828311,
+            "bm25_prepare_s": 0.0027447500033304095,
+            "hybrid_init_s": 0.04342629201710224,
+            "bm25_search_s": 0.00026208400959149003,
+            "semantic_search_s": 0.02642920901416801,
+            "query_embedding_s": 0.025212375010596588,
+            "query_embedding_calls": 1,
+            "compose_s": 0.00028662499971687794,
+            "context_preparation_s": 0.0002842090034391731,
+            "llm_s": 2.415996277704835e-06,
+            "context_characters": 5873,
+            "prompt_characters": 6833,
+            "retrieved_chunks": 3,
+            "figure_retrieval_used": false,
+            "grounding_status": "insufficient_context",
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "attempt": 3
+        }
+      ],
+      "failed_attempts": [],
+      "complete": true,
+      "summary": {
+        "upload_request": {
+          "runs": [
+            51.64459558299859,
+            21.70835516700754,
+            21.69364549999591
+          ],
+          "average": 31.68219875000068,
+          "min": 21.69364549999591,
+          "max": 51.64459558299859,
+          "count": 3
+        },
+        "file_save": {
+          "runs": [
+            0.0022692919883411378,
+            0.020153374993242323,
+            0.032285208988469094
+          ],
+          "average": 0.018235958656684186,
+          "min": 0.0022692919883411378,
+          "max": 0.032285208988469094,
+          "count": 3
+        },
+        "file_read": {
+          "runs": [
+            0.08347000001231208,
+            0.10345704201608896,
+            0.0991984159918502
+          ],
+          "average": 0.09537515267341708,
+          "min": 0.08347000001231208,
+          "max": 0.10345704201608896,
+          "count": 3
+        },
+        "ingestion_total": {
+          "runs": [
+            51.616985959000885,
+            21.67317766600172,
+            21.64552870800253
+          ],
+          "average": 31.645230777668377,
+          "min": 21.64552870800253,
+          "max": 51.616985959000885,
+          "count": 3
+        },
+        "pdf_extraction": {
+          "runs": [
+            6.612813416984864,
+            6.730847915983759,
+            6.775666625006124
+          ],
+          "average": 6.706442652658249,
+          "min": 6.612813416984864,
+          "max": 6.775666625006124,
+          "count": 3
+        },
+        "semantic_chunking": {
+          "runs": [
+            12.132824999978766,
+            12.003352375002578,
+            11.996516166982474
+          ],
+          "average": 12.044231180654606,
+          "min": 11.996516166982474,
+          "max": 12.132824999978766,
+          "count": 3
+        },
+        "semantic_chunking_embedding": {
+          "runs": [
+            11.995528626051964,
+            11.898251332982909,
+            11.892629499023315
+          ],
+          "average": 11.928803152686063,
+          "min": 11.892629499023315,
+          "max": 11.995528626051964,
+          "count": 3
+        },
+        "ocr": {
+          "runs": [
+            29.683032250002725,
+            0.022057416004827246,
+            0.010346291994210333
+          ],
+          "average": 9.90514531933392,
+          "min": 0.010346291994210333,
+          "max": 29.683032250002725,
+          "count": 3
+        },
+        "figure_detection": {
+          "runs": [
+            0.04966620900086127,
+            0.047389583982294425,
+            0.01138508299482055
+          ],
+          "average": 0.036146958659325414,
+          "min": 0.01138508299482055,
+          "max": 0.04966620900086127,
+          "count": 3
+        },
+        "embedding": {
+          "runs": [
+            3.0599450420122594,
+            2.7893131250166334,
+            2.7789656659879256
+          ],
+          "average": 2.876074611005606,
+          "min": 2.7789656659879256,
+          "max": 3.0599450420122594,
+          "count": 3
+        },
+        "embedding_texts_per_second": {
+          "runs": [
+            14.379343222146575,
+            15.774492869006098,
+            15.833229081784264
+          ],
+          "average": 15.329021724312312,
+          "min": 14.379343222146575,
+          "max": 15.833229081784264,
+          "count": 3
+        },
+        "vector_storage": {
+          "runs": [
+            0.12594058300601318,
+            0.12626129199634306,
+            0.08308316700276919
+          ],
+          "average": 0.11176168066837515,
+          "min": 0.08308316700276919,
+          "max": 0.12626129199634306,
+          "count": 3
+        },
+        "registry": {
+          "runs": [
+            0.0018609160033520311,
+            0.0011708330130204558,
+            0.0008104579756036401
+          ],
+          "average": 0.0012807356639920424,
+          "min": 0.0008104579756036401,
+          "max": 0.0018609160033520311,
+          "count": 3
+        },
+        "unaccounted": {
+          "runs": [
+            0.0005687510129064322,
+            0.00017470898455940187,
+            0.00014033305342309177
+          ],
+          "average": 0.00029459768362964195,
+          "min": 0.00014033305342309177,
+          "max": 0.0005687510129064322,
+          "count": 3
+        },
+        "question_total": {
+          "runs": [
+            2.763873666001018,
+            2.7541467920236755,
+            3.7148146660183556
+          ],
+          "average": 3.07761170801435,
+          "min": 2.7541467920236755,
+          "max": 3.7148146660183556,
+          "count": 3
+        },
+        "query_embedding": {
+          "runs": [
+            0.0345989589986857,
+            0.02877224999247119,
+            0.029357583000091836
+          ],
+          "average": 0.030909597330416243,
+          "min": 0.02877224999247119,
+          "max": 0.0345989589986857,
+          "count": 3
+        },
+        "semantic_search": {
+          "runs": [
+            0.03721795798628591,
+            0.03129266598261893,
+            0.03142608399502933
+          ],
+          "average": 0.033312235987978056,
+          "min": 0.03129266598261893,
+          "max": 0.03721795798628591,
+          "count": 3
+        },
+        "bm25_prepare": {
+          "runs": [
+            0.004459374991711229,
+            0.0024366249854210764,
+            0.002430416992865503
+          ],
+          "average": 0.003108805656665936,
+          "min": 0.002430416992865503,
+          "max": 0.004459374991711229,
+          "count": 3
+        },
+        "bm25_search": {
+          "runs": [
+            0.00025179199292324483,
+            0.0002026250003837049,
+            0.0001824169885367155
+          ],
+          "average": 0.0002122779939478884,
+          "min": 0.0001824169885367155,
+          "max": 0.00025179199292324483,
+          "count": 3
+        },
+        "llm": {
+          "runs": [
+            2.650697582983412,
+            2.6749319169903174,
+            3.64148504199693
+          ],
+          "average": 2.989038180656886,
+          "min": 2.650697582983412,
+          "max": 3.64148504199693,
+          "count": 3
+        },
+        "context_preparation": {
+          "runs": [
+            0.001369708013953641,
+            0.0006775410147383809,
+            0.002207167010055855
+          ],
+          "average": 0.0014181386795826256,
+          "min": 0.0006775410147383809,
+          "max": 0.002207167010055855,
+          "count": 3
+        },
+        "figure_retrieval_total": {
+          "runs": [
+            0.1380523749976419,
+            0.16010862501570955,
+            0.8060693749866914
+          ],
+          "average": 0.36807679166668095,
+          "min": 0.1380523749976419,
+          "max": 0.8060693749866914,
+          "count": 3
+        },
+        "mock_question_total": {
+          "runs": [
+            0.06660079199355096,
+            0.07364433302427642,
+            0.08026437502121553
+          ],
+          "average": 0.07350316667968097,
+          "min": 0.06660079199355096,
+          "max": 0.08026437502121553,
+          "count": 3
+        },
+        "mock_llm": {
+          "runs": [
+            6.417016265913844e-06,
+            3.1249946914613247e-06,
+            2.415996277704835e-06
+          ],
+          "average": 3.986002411693335e-06,
+          "min": 2.415996277704835e-06,
+          "max": 6.417016265913844e-06,
+          "count": 3
+        }
+      }
+    },
+    {
+      "document": {
+        "role": "medium",
+        "target_pages": 15,
+        "name": "meridian.pdf",
+        "pages": 14,
+        "bytes": 9702416,
+        "megabytes": 9.252944946289062,
+        "path": "backend/data/pdf_files/meridian.pdf"
+      },
+      "runs": [
+        {
+          "run": 1,
+          "cold_embedding": false,
+          "cold_answer": false,
+          "models_loaded_before_run": {
+            "embedding_model_loaded": true,
+            "answer_model_loaded": true,
+            "models": [
+              "nomic-embed-text:latest",
+              "llama3.2:1b"
+            ]
+          },
+          "file_read_s": 0.18668937499751337,
+          "figure_detection_s": 0.5185883750091307,
+          "figure_pages": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "ocr_chunks": 9,
+          "stored_chunks": 61,
+          "upload": {
+            "status_code": 201,
+            "request_s": 108.80982262501493,
+            "save_s": 0.0043470840028021485,
+            "file_bytes": 9702416,
+            "megabytes": 9.252944946289062,
+            "ingestion_began_s": 0.033982249995460734,
+            "registry_available_s": 108.8046833749977,
+            "response_includes_completed_ingestion": true,
+            "ingestion_status": "success",
+            "document_id": "d910127d4f8d4dcdbde8d9bc7a68d3d4",
+            "total_pages": 14,
+            "total_chunks": 61,
+            "total_embeddings": 61,
+            "ingestion": {
+              "total_s": 108.77070112500223,
+              "pdf_extraction_s": 21.675604749994818,
+              "semantic_chunking_s": 17.427573291992303,
+              "semantic_chunking_embedding_s": 17.263467918965034,
+              "semantic_chunking_embedding_calls": 14,
+              "semantic_chunking_embedding_texts": 677,
+              "ocr_s": 63.6641106249881,
+              "embedding_s": 5.861134874983691,
+              "embedding_texts": 61,
+              "embedding_vectors": 61,
+              "embedding_texts_per_second": 10.40754074101899,
+              "final_embed_call_s": 5.86108349999995,
+              "vector_storage_s": 0.14088425002410077,
+              "registry_s": 0.0009543329942971468,
+              "accounted_s": 108.77026212497731,
+              "unaccounted_s": 0.0004390000249259174,
+              "bm25_during_ingestion": false
+            }
+          },
+          "ingestion": {
+            "total_s": 108.77070112500223,
+            "pdf_extraction_s": 21.675604749994818,
+            "semantic_chunking_s": 17.427573291992303,
+            "semantic_chunking_embedding_s": 17.263467918965034,
+            "semantic_chunking_embedding_calls": 14,
+            "semantic_chunking_embedding_texts": 677,
+            "ocr_s": 63.6641106249881,
+            "embedding_s": 5.861134874983691,
+            "embedding_texts": 61,
+            "embedding_vectors": 61,
+            "embedding_texts_per_second": 10.40754074101899,
+            "final_embed_call_s": 5.86108349999995,
+            "vector_storage_s": 0.14088425002410077,
+            "registry_s": 0.0009543329942971468,
+            "accounted_s": 108.77026212497731,
+            "unaccounted_s": 0.0004390000249259174,
+            "bm25_during_ingestion": false
+          },
+          "question": {
+            "question": "What is the main claim of this paper?",
+            "model": "ollama",
+            "llm_called": true,
+            "mock_llm": false,
+            "total_s": 3.089533874997869,
+            "chunk_load_s": 0.003979291010182351,
+            "bm25_prepare_s": 0.006136707990663126,
+            "hybrid_init_s": 0.04932608298258856,
+            "bm25_search_s": 0.00024500000290572643,
+            "semantic_search_s": 0.034931000001961365,
+            "query_embedding_s": 0.03230733401142061,
+            "query_embedding_calls": 1,
+            "compose_s": 2.9971094999928027,
+            "context_preparation_s": 0.0009122079936787486,
+            "llm_s": 2.996197291999124,
+            "context_characters": 5384,
+            "prompt_characters": 6344,
+            "retrieved_chunks": 3,
+            "figure_retrieval_used": false,
+            "grounding_status": "grounded",
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "figure_retrieval": {
+            "question": "What does the figure diagram show?",
+            "model": "ollama",
+            "llm_called": false,
+            "mock_llm": false,
+            "total_s": 0.15818258401122876,
+            "chunk_load_s": 0.006679332989733666,
+            "bm25_prepare_s": 0.010404959000879899,
+            "hybrid_init_s": 0.0943079580029007,
+            "bm25_search_s": 0.0029224170139059424,
+            "semantic_search_s": 0.052362916991114616,
+            "query_embedding_s": 0.04965245898347348,
+            "query_embedding_calls": 2,
+            "compose_s": 0,
+            "context_preparation_s": null,
+            "llm_s": null,
+            "context_characters": null,
+            "prompt_characters": null,
+            "retrieved_chunks": 4,
+            "figure_retrieval_used": true,
+            "grounding_status": null,
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "mock_question": {
+            "question": "What is the main claim of this paper?",
+            "model": "mock",
+            "llm_called": false,
+            "mock_llm": true,
+            "total_s": 0.1536795000138227,
+            "chunk_load_s": 0.005192916985834017,
+            "bm25_prepare_s": 0.004754166991915554,
+            "hybrid_init_s": 0.03630758399958722,
+            "bm25_search_s": 0.07724174999748357,
+            "semantic_search_s": 0.03243533399654552,
+            "query_embedding_s": 0.031062249996466562,
+            "query_embedding_calls": 1,
+            "compose_s": 0.0002397499920334667,
+            "context_preparation_s": 0.0002311249845661223,
+            "llm_s": 8.625007467344403e-06,
+            "context_characters": 5384,
+            "prompt_characters": 6344,
+            "retrieved_chunks": 3,
+            "figure_retrieval_used": false,
+            "grounding_status": "insufficient_context",
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "attempt": 1
+        },
+        {
+          "run": 2,
+          "cold_embedding": false,
+          "cold_answer": false,
+          "models_loaded_before_run": {
+            "embedding_model_loaded": true,
+            "answer_model_loaded": true,
+            "models": [
+              "llama3.2:1b",
+              "nomic-embed-text:latest"
+            ]
+          },
+          "file_read_s": 0.21031275001587346,
+          "figure_detection_s": 0.3499968329851981,
+          "figure_pages": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "ocr_chunks": 9,
+          "stored_chunks": 61,
+          "upload": {
+            "status_code": 201,
+            "request_s": 43.1416182910034,
+            "save_s": 0.025712208007462323,
+            "file_bytes": 9702416,
+            "megabytes": 9.252944946289062,
+            "ingestion_began_s": 0.046040624991292134,
+            "registry_available_s": 43.136372750013834,
+            "response_includes_completed_ingestion": true,
+            "ingestion_status": "success",
+            "document_id": "671306a471e44585a89e656a025328db",
+            "total_pages": 14,
+            "total_chunks": 61,
+            "total_embeddings": 61,
+            "ingestion": {
+              "total_s": 43.09033212502254,
+              "pdf_extraction_s": 20.142071541020414,
+              "semantic_chunking_s": 17.27307095800643,
+              "semantic_chunking_embedding_s": 17.129705541068688,
+              "semantic_chunking_embedding_calls": 14,
+              "semantic_chunking_embedding_texts": 677,
+              "ocr_s": 0.04078708300949074,
+              "embedding_s": 5.487010292010382,
+              "embedding_texts": 61,
+              "embedding_vectors": 61,
+              "embedding_texts_per_second": 11.117165223623127,
+              "final_embed_call_s": 5.487002999987453,
+              "vector_storage_s": 0.14507274999050424,
+              "registry_s": 0.002104542014421895,
+              "accounted_s": 43.09011716605164,
+              "unaccounted_s": 0.000214958970900625,
+              "bm25_during_ingestion": false
+            }
+          },
+          "ingestion": {
+            "total_s": 43.09033212502254,
+            "pdf_extraction_s": 20.142071541020414,
+            "semantic_chunking_s": 17.27307095800643,
+            "semantic_chunking_embedding_s": 17.129705541068688,
+            "semantic_chunking_embedding_calls": 14,
+            "semantic_chunking_embedding_texts": 677,
+            "ocr_s": 0.04078708300949074,
+            "embedding_s": 5.487010292010382,
+            "embedding_texts": 61,
+            "embedding_vectors": 61,
+            "embedding_texts_per_second": 11.117165223623127,
+            "final_embed_call_s": 5.487002999987453,
+            "vector_storage_s": 0.14507274999050424,
+            "registry_s": 0.002104542014421895,
+            "accounted_s": 43.09011716605164,
+            "unaccounted_s": 0.000214958970900625,
+            "bm25_during_ingestion": false
+          },
+          "question": {
+            "question": "What is the main claim of this paper?",
+            "model": "ollama",
+            "llm_called": true,
+            "mock_llm": false,
+            "total_s": 3.2575931250175927,
+            "chunk_load_s": 0.0053294159879442304,
+            "bm25_prepare_s": 0.008269082987681031,
+            "hybrid_init_s": 0.04849179199663922,
+            "bm25_search_s": 0.00028633300098590553,
+            "semantic_search_s": 0.031026958022266626,
+            "query_embedding_s": 0.02824679101468064,
+            "query_embedding_calls": 1,
+            "compose_s": 3.1690645829949062,
+            "context_preparation_s": 0.0007533330062869936,
+            "llm_s": 3.1683112499886192,
+            "context_characters": 5384,
+            "prompt_characters": 6344,
+            "retrieved_chunks": 3,
+            "figure_retrieval_used": false,
+            "grounding_status": "grounded",
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "figure_retrieval": {
+            "question": "What does the figure diagram show?",
+            "model": "ollama",
+            "llm_called": false,
+            "mock_llm": false,
+            "total_s": 0.16424491599900648,
+            "chunk_load_s": 0.008874457998899743,
+            "bm25_prepare_s": 0.010343624977394938,
+            "hybrid_init_s": 0.10057108401088044,
+            "bm25_search_s": 0.0019987080013379455,
+            "semantic_search_s": 0.05026800002087839,
+            "query_embedding_s": 0.04725237499224022,
+            "query_embedding_calls": 2,
+            "compose_s": 0,
+            "context_preparation_s": null,
+            "llm_s": null,
+            "context_characters": null,
+            "prompt_characters": null,
+            "retrieved_chunks": 4,
+            "figure_retrieval_used": true,
+            "grounding_status": null,
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "mock_question": {
+            "question": "What is the main claim of this paper?",
+            "model": "mock",
+            "llm_called": false,
+            "mock_llm": true,
+            "total_s": 0.0798360830231104,
+            "chunk_load_s": 0.005249709007330239,
+            "bm25_prepare_s": 0.0052255830087233335,
+            "hybrid_init_s": 0.04285783300292678,
+            "bm25_search_s": 0.001898874994367361,
+            "semantic_search_s": 0.028252874995814636,
+            "query_embedding_s": 0.026921709009911865,
+            "query_embedding_calls": 1,
+            "compose_s": 0.0002466670121066272,
+            "context_preparation_s": 0.0002405010163784027,
+            "llm_s": 6.165995728224516e-06,
+            "context_characters": 5384,
+            "prompt_characters": 6344,
+            "retrieved_chunks": 3,
+            "figure_retrieval_used": false,
+            "grounding_status": "insufficient_context",
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "attempt": 2
+        },
+        {
+          "run": 3,
+          "cold_embedding": false,
+          "cold_answer": false,
+          "models_loaded_before_run": {
+            "embedding_model_loaded": true,
+            "answer_model_loaded": true,
+            "models": [
+              "nomic-embed-text:latest",
+              "llama3.2:1b"
+            ]
+          },
+          "file_read_s": 0.20373716598260216,
+          "figure_detection_s": 0.36172866699052975,
+          "figure_pages": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "ocr_chunks": 9,
+          "stored_chunks": 61,
+          "upload": {
+            "status_code": 201,
+            "request_s": 42.48895916697802,
+            "save_s": 0.0067729159782174975,
+            "file_bytes": 9702416,
+            "megabytes": 9.252944946289062,
+            "ingestion_began_s": 0.030740166985196993,
+            "registry_available_s": 42.48298283299664,
+            "response_includes_completed_ingestion": true,
+            "ingestion_status": "success",
+            "document_id": "3252c14853264ab8beaf8c987e96786b",
+            "total_pages": 14,
+            "total_chunks": 61,
+            "total_embeddings": 61,
+            "ingestion": {
+              "total_s": 42.45224266601144,
+              "pdf_extraction_s": 19.872337540989975,
+              "semantic_chunking_s": 16.980397709005047,
+              "semantic_chunking_embedding_s": 16.85071991701261,
+              "semantic_chunking_embedding_calls": 14,
+              "semantic_chunking_embedding_texts": 677,
+              "ocr_s": 0.023986457992577925,
+              "embedding_s": 5.5053081669902895,
+              "embedding_texts": 61,
+              "embedding_vectors": 61,
+              "embedding_texts_per_second": 11.080215339398201,
+              "final_embed_call_s": 5.505293750000419,
+              "vector_storage_s": 0.06891595901106484,
+              "registry_s": 0.0011079999967478216,
+              "accounted_s": 42.4520538339857,
+              "unaccounted_s": 0.0001888320257421583,
+              "bm25_during_ingestion": false
+            }
+          },
+          "ingestion": {
+            "total_s": 42.45224266601144,
+            "pdf_extraction_s": 19.872337540989975,
+            "semantic_chunking_s": 16.980397709005047,
+            "semantic_chunking_embedding_s": 16.85071991701261,
+            "semantic_chunking_embedding_calls": 14,
+            "semantic_chunking_embedding_texts": 677,
+            "ocr_s": 0.023986457992577925,
+            "embedding_s": 5.5053081669902895,
+            "embedding_texts": 61,
+            "embedding_vectors": 61,
+            "embedding_texts_per_second": 11.080215339398201,
+            "final_embed_call_s": 5.505293750000419,
+            "vector_storage_s": 0.06891595901106484,
+            "registry_s": 0.0011079999967478216,
+            "accounted_s": 42.4520538339857,
+            "unaccounted_s": 0.0001888320257421583,
+            "bm25_during_ingestion": false
+          },
+          "question": {
+            "question": "What is the main claim of this paper?",
+            "model": "ollama",
+            "llm_called": true,
+            "mock_llm": false,
+            "total_s": 3.2129249579738826,
+            "chunk_load_s": 0.004639040998881683,
+            "bm25_prepare_s": 0.007565417006844655,
+            "hybrid_init_s": 0.04917691700393334,
+            "bm25_search_s": 0.00027970800874754786,
+            "semantic_search_s": 0.02797324999119155,
+            "query_embedding_s": 0.02641237498028204,
+            "query_embedding_calls": 1,
+            "compose_s": 3.1288889999850653,
+            "context_preparation_s": 0.0005069579929113388,
+            "llm_s": 3.128382041992154,
+            "context_characters": 5384,
+            "prompt_characters": 6344,
+            "retrieved_chunks": 3,
+            "figure_retrieval_used": false,
+            "grounding_status": "grounded",
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "figure_retrieval": {
+            "question": "What does the figure diagram show?",
+            "model": "ollama",
+            "llm_called": false,
+            "mock_llm": false,
+            "total_s": 0.1744755000108853,
+            "chunk_load_s": 0.009429791010916233,
+            "bm25_prepare_s": 0.00917470795684494,
+            "hybrid_init_s": 0.10241616700659506,
+            "bm25_search_s": 0.002123542013578117,
+            "semantic_search_s": 0.05797437397995964,
+            "query_embedding_s": 0.05480137400445528,
+            "query_embedding_calls": 2,
+            "compose_s": 0,
+            "context_preparation_s": null,
+            "llm_s": null,
+            "context_characters": null,
+            "prompt_characters": null,
+            "retrieved_chunks": 4,
+            "figure_retrieval_used": true,
+            "grounding_status": null,
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "mock_question": {
+            "question": "What is the main claim of this paper?",
+            "model": "mock",
+            "llm_called": false,
+            "mock_llm": true,
+            "total_s": 0.07906666700728238,
+            "chunk_load_s": 0.0050239579868502915,
+            "bm25_prepare_s": 0.005362583993701264,
+            "hybrid_init_s": 0.04458120898925699,
+            "bm25_search_s": 0.0020916250068694353,
+            "semantic_search_s": 0.025780458003282547,
+            "query_embedding_s": 0.024386000004597008,
+            "query_embedding_calls": 1,
+            "compose_s": 0.0002401249948889017,
+            "context_preparation_s": 0.00023604201851412654,
+            "llm_s": 4.082976374775171e-06,
+            "context_characters": 5384,
+            "prompt_characters": 6344,
+            "retrieved_chunks": 3,
+            "figure_retrieval_used": false,
+            "grounding_status": "insufficient_context",
+            "notes": [
+              "Query embedding time is included in semantic retrieval.",
+              "BM25 preparation time is included in hybrid initialization.",
+              "Context preparation is compose time minus model time."
+            ]
+          },
+          "attempt": 3
+        }
+      ],
+      "failed_attempts": [],
+      "complete": true,
+      "summary": {
+        "upload_request": {
+          "runs": [
+            108.80982262501493,
+            43.1416182910034,
+            42.48895916697802
+          ],
+          "average": 64.81346669433212,
+          "min": 42.48895916697802,
+          "max": 108.80982262501493,
+          "count": 3
+        },
+        "file_save": {
+          "runs": [
+            0.0043470840028021485,
+            0.025712208007462323,
+            0.0067729159782174975
+          ],
+          "average": 0.012277402662827322,
+          "min": 0.0043470840028021485,
+          "max": 0.025712208007462323,
+          "count": 3
+        },
+        "file_read": {
+          "runs": [
+            0.18668937499751337,
+            0.21031275001587346,
+            0.20373716598260216
+          ],
+          "average": 0.20024643033199632,
+          "min": 0.18668937499751337,
+          "max": 0.21031275001587346,
+          "count": 3
+        },
+        "ingestion_total": {
+          "runs": [
+            108.77070112500223,
+            43.09033212502254,
+            42.45224266601144
+          ],
+          "average": 64.77109197201207,
+          "min": 42.45224266601144,
+          "max": 108.77070112500223,
+          "count": 3
+        },
+        "pdf_extraction": {
+          "runs": [
+            21.675604749994818,
+            20.142071541020414,
+            19.872337540989975
+          ],
+          "average": 20.563337944001734,
+          "min": 19.872337540989975,
+          "max": 21.675604749994818,
+          "count": 3
+        },
+        "semantic_chunking": {
+          "runs": [
+            17.427573291992303,
+            17.27307095800643,
+            16.980397709005047
+          ],
+          "average": 17.227013986334594,
+          "min": 16.980397709005047,
+          "max": 17.427573291992303,
+          "count": 3
+        },
+        "semantic_chunking_embedding": {
+          "runs": [
+            17.263467918965034,
+            17.129705541068688,
+            16.85071991701261
+          ],
+          "average": 17.081297792348778,
+          "min": 16.85071991701261,
+          "max": 17.263467918965034,
+          "count": 3
+        },
+        "ocr": {
+          "runs": [
+            63.6641106249881,
+            0.04078708300949074,
+            0.023986457992577925
+          ],
+          "average": 21.24296138866339,
+          "min": 0.023986457992577925,
+          "max": 63.6641106249881,
+          "count": 3
+        },
+        "figure_detection": {
+          "runs": [
+            0.5185883750091307,
+            0.3499968329851981,
+            0.36172866699052975
+          ],
+          "average": 0.41010462499495287,
+          "min": 0.3499968329851981,
+          "max": 0.5185883750091307,
+          "count": 3
+        },
+        "embedding": {
+          "runs": [
+            5.861134874983691,
+            5.487010292010382,
+            5.5053081669902895
+          ],
+          "average": 5.617817777994787,
+          "min": 5.487010292010382,
+          "max": 5.861134874983691,
+          "count": 3
+        },
+        "embedding_texts_per_second": {
+          "runs": [
+            10.40754074101899,
+            11.117165223623127,
+            11.080215339398201
+          ],
+          "average": 10.868307101346772,
+          "min": 10.40754074101899,
+          "max": 11.117165223623127,
+          "count": 3
+        },
+        "vector_storage": {
+          "runs": [
+            0.14088425002410077,
+            0.14507274999050424,
+            0.06891595901106484
+          ],
+          "average": 0.11829098634188995,
+          "min": 0.06891595901106484,
+          "max": 0.14507274999050424,
+          "count": 3
+        },
+        "registry": {
+          "runs": [
+            0.0009543329942971468,
+            0.002104542014421895,
+            0.0011079999967478216
+          ],
+          "average": 0.0013889583351556212,
+          "min": 0.0009543329942971468,
+          "max": 0.002104542014421895,
+          "count": 3
+        },
+        "unaccounted": {
+          "runs": [
+            0.0004390000249259174,
+            0.000214958970900625,
+            0.0001888320257421583
+          ],
+          "average": 0.0002809303405229002,
+          "min": 0.0001888320257421583,
+          "max": 0.0004390000249259174,
+          "count": 3
+        },
+        "question_total": {
+          "runs": [
+            3.089533874997869,
+            3.2575931250175927,
+            3.2129249579738826
+          ],
+          "average": 3.186683985996448,
+          "min": 3.089533874997869,
+          "max": 3.2575931250175927,
+          "count": 3
+        },
+        "query_embedding": {
+          "runs": [
+            0.03230733401142061,
+            0.02824679101468064,
+            0.02641237498028204
+          ],
+          "average": 0.028988833335461095,
+          "min": 0.02641237498028204,
+          "max": 0.03230733401142061,
+          "count": 3
+        },
+        "semantic_search": {
+          "runs": [
+            0.034931000001961365,
+            0.031026958022266626,
+            0.02797324999119155
+          ],
+          "average": 0.031310402671806514,
+          "min": 0.02797324999119155,
+          "max": 0.034931000001961365,
+          "count": 3
+        },
+        "bm25_prepare": {
+          "runs": [
+            0.006136707990663126,
+            0.008269082987681031,
+            0.007565417006844655
+          ],
+          "average": 0.007323735995062937,
+          "min": 0.006136707990663126,
+          "max": 0.008269082987681031,
+          "count": 3
+        },
+        "bm25_search": {
+          "runs": [
+            0.00024500000290572643,
+            0.00028633300098590553,
+            0.00027970800874754786
+          ],
+          "average": 0.00027034700421305996,
+          "min": 0.00024500000290572643,
+          "max": 0.00028633300098590553,
+          "count": 3
+        },
+        "llm": {
+          "runs": [
+            2.996197291999124,
+            3.1683112499886192,
+            3.128382041992154
+          ],
+          "average": 3.0976301946599656,
+          "min": 2.996197291999124,
+          "max": 3.1683112499886192,
+          "count": 3
+        },
+        "context_preparation": {
+          "runs": [
+            0.0009122079936787486,
+            0.0007533330062869936,
+            0.0005069579929113388
+          ],
+          "average": 0.000724166330959027,
+          "min": 0.0005069579929113388,
+          "max": 0.0009122079936787486,
+          "count": 3
+        },
+        "figure_retrieval_total": {
+          "runs": [
+            0.15818258401122876,
+            0.16424491599900648,
+            0.1744755000108853
+          ],
+          "average": 0.1656343333403735,
+          "min": 0.15818258401122876,
+          "max": 0.1744755000108853,
+          "count": 3
+        },
+        "mock_question_total": {
+          "runs": [
+            0.1536795000138227,
+            0.0798360830231104,
+            0.07906666700728238
+          ],
+          "average": 0.10419408334807183,
+          "min": 0.07906666700728238,
+          "max": 0.1536795000138227,
+          "count": 3
+        },
+        "mock_llm": {
+          "runs": [
+            8.625007467344403e-06,
+            6.165995728224516e-06,
+            4.082976374775171e-06
+          ],
+          "average": 6.2913265234480304e-06,
+          "min": 4.082976374775171e-06,
+          "max": 8.625007467344403e-06,
+          "count": 3
+        }
+      }
+    }
+  ],
+  "analysis": {
+    "ingestion": [
+      {
+        "document": "sample.pdf",
+        "slowest_ingestion_stage": "Semantic chunking",
+        "slowest_ingestion_s": 12.044231180654606,
+        "slowest_ingestion_share": 0.38060178057396443,
+        "embedding_share": 0.09088493085141962,
+        "chunker_embedding_share": 0.37695421583413014,
+        "ocr_share": 0.31300594357882994,
+        "upload_request_s": 31.68219875000068,
+        "ingestion_total_s": 31.645230777668377,
+        "question_total_s": 3.07761170801435,
+        "llm_share_of_question": 0.9712200447097302,
+        "mock_question_s": 0.07350316667968097
+      },
+      {
+        "document": "meridian.pdf",
+        "slowest_ingestion_stage": "Figure OCR",
+        "slowest_ingestion_s": 21.24296138866339,
+        "slowest_ingestion_share": 0.32796978932889664,
+        "embedding_share": 0.08673341157228406,
+        "chunker_embedding_share": 0.2637179221824714,
+        "ocr_share": 0.32796978932889664,
+        "upload_request_s": 64.81346669433212,
+        "ingestion_total_s": 64.77109197201207,
+        "question_total_s": 3.186683985996448,
+        "llm_share_of_question": 0.9720544014631447,
+        "mock_question_s": 0.10419408334807183
+      }
+    ],
+    "preview": [
+      {
+        "document": "sample.pdf",
+        "preview_usable_ms": 208.23333332935968,
+        "pdf_download_ms": 47.333333333333336,
+        "first_page_after_document_load_ms": 47.56666667262712,
+        "all_pages_rendered": false
+      },
+      {
+        "document": "meridian.pdf",
+        "preview_usable_ms": 1218.8666666547458,
+        "pdf_download_ms": 131.7666666607062,
+        "first_page_after_document_load_ms": 970.2999999920528,
+        "all_pages_rendered": false
+      }
+    ],
+    "recommendations": [
+      {
+        "order": 1,
+        "change": "Reduce figure ocr before other ingestion work.",
+        "reason": "On meridian.pdf, Figure OCR averaged 21.24s, 32.8% of ingestion."
+      },
+      {
+        "order": 2,
+        "change": "Batch or cache the embedding calls made while semantic chunking chooses breakpoints.",
+        "reason": "Semantic chunking spends a large share of ingestion inside nomic-embed-text, separate from the final embed_documents pass."
+      },
+      {
+        "order": 3,
+        "change": "Skip OCR on pages that do not add novel figure text, and run the remaining pages outside the upload response.",
+        "reason": "Figure OCR is at least 10% of ingestion on a measured PDF."
+      },
+      {
+        "order": 4,
+        "change": "Return the upload response after the PDF is saved, and finish ingestion in a background task.",
+        "reason": "The measured upload response includes the full ingestion. Background ingestion would shorten the HTTP response. It would not reduce the ingestion work itself."
+      },
+      {
+        "order": 5,
+        "change": "Treat answer-model latency separately from retrieval. A faster local model, or streaming, would move question latency more than another retrieval change.",
+        "reason": "Ollama generation is at least half of measured question time. The mock model isolates this from retrieval."
+      },
+      {
+        "order": 6,
+        "change": "Spend preview work on painting the first page, not on the file transfer.",
+        "reason": "On meridian.pdf, painting the first page after PDF.js parsed it took 970 ms. The PDF transfer was 132 ms."
+      },
+      {
+        "order": 7,
+        "change": "Keep rendering only the visible page and its neighbor.",
+        "reason": "The current viewer already leaves later pages as empty slots. Measuring all-page rendering would describe a pipeline this UI does not run."
+      }
+    ],
+    "incomplete": false
+  },
+  "error": null
+}

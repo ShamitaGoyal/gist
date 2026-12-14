@@ -164,7 +164,7 @@ def test_gemini_uses_the_same_prompt_and_records_success():
 
 
 def test_missing_key_and_unknown_provider():
-    previous = env({"GEMINI_API_KEY": None, "LLM_PROVIDER": "gemini"})
+    previous = env({"GEMINI_API_KEY": "", "LLM_PROVIDER": "gemini"})
     try:
         try:
             LLMService(provider="gemini")

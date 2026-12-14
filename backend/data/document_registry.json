@@ -34,5 +34,18 @@
     "created_at": "2026-11-18T10:28:43+00:00",
     "last_ingestion_at": "2026-11-18T10:28:43+00:00",
     "error": null
+  },
+  "d5fca2942787460db31213346aac5018": {
+    "document_id": "d5fca2942787460db31213346aac5018",
+    "filename": "Embeddings_and_Vector_Databases_With_ChromaDB_Real_Python.pdf",
+    "file_path": "data/uploads/d5fca2942787460db31213346aac5018/Embeddings_and_Vector_Databases_With_ChromaDB_Real_Python.pdf",
+    "ingestion_status": "success",
+    "total_pages": 52,
+    "total_chunks": 126,
+    "total_embeddings": 126,
+    "created_at": "2026-11-19T08:05:29+00:00",
+    "last_ingestion_at": "2026-11-19T08:06:56+00:00",
+    "error": null,
+    "restore_on_failure": false
   }
 }

@@ -1,0 +1,215 @@
+{
+  "summary": [
+    {
+      "label": "default",
+      "init_s": 0.007409332989482209,
+      "pages": [
+        {
+          "pdf": "sample.pdf",
+          "page_number": 6,
+          "engine_s": 5.18561275000684,
+          "baseline_engine_s": 5.18561275000684,
+          "text_match": true,
+          "score_match": true,
+          "max_score_delta": 0.0,
+          "flipped_low_confidence": 0,
+          "text_count": 138,
+          "baseline_text_count": 138
+        },
+        {
+          "pdf": "meridian.pdf",
+          "page_number": 4,
+          "engine_s": 4.60013037500903,
+          "baseline_engine_s": 4.60013037500903,
+          "text_match": true,
+          "score_match": true,
+          "max_score_delta": 0.0,
+          "flipped_low_confidence": 0,
+          "text_count": 188,
+          "baseline_text_count": 188
+        }
+      ],
+      "no_cls": [
+        {
+          "pdf": "sample.pdf",
+          "page_number": 6,
+          "engine_s": 5.075605584017467,
+          "baseline_engine_s": 5.18561275000684,
+          "text_match": false,
+          "score_match": false,
+          "max_score_delta": 0.34761999999999993,
+          "flipped_low_confidence": 1,
+          "text_count": 138,
+          "baseline_text_count": 138
+        },
+        {
+          "pdf": "meridian.pdf",
+          "page_number": 4,
+          "engine_s": 4.570164832985029,
+          "baseline_engine_s": 4.60013037500903,
+          "text_match": false,
+          "score_match": false,
+          "max_score_delta": 0.4293100000000001,
+          "flipped_low_confidence": 2,
+          "text_count": 188,
+          "baseline_text_count": 188
+        }
+      ]
+    },
+    {
+      "label": "intra4",
+      "init_s": 0.009229333023540676,
+      "pages": [
+        {
+          "pdf": "sample.pdf",
+          "page_number": 6,
+          "engine_s": 5.633046874980209,
+          "baseline_engine_s": 5.18561275000684,
+          "text_match": true,
+          "score_match": true,
+          "max_score_delta": 0.0,
+          "flipped_low_confidence": 0,
+          "text_count": 138,
+          "baseline_text_count": 138
+        },
+        {
+          "pdf": "meridian.pdf",
+          "page_number": 4,
+          "engine_s": 5.164086083008442,
+          "baseline_engine_s": 4.60013037500903,
+          "text_match": true,
+          "score_match": true,
+          "max_score_delta": 0.0,
+          "flipped_low_confidence": 0,
+          "text_count": 188,
+          "baseline_text_count": 188
+        }
+      ],
+      "no_cls": null
+    },
+    {
+      "label": "intra4_inter1",
+      "init_s": 0.00849758301046677,
+      "pages": [
+        {
+          "pdf": "sample.pdf",
+          "page_number": 6,
+          "engine_s": 5.9075749999901745,
+          "baseline_engine_s": 5.18561275000684,
+          "text_match": true,
+          "score_match": true,
+          "max_score_delta": 0.0,
+          "flipped_low_confidence": 0,
+          "text_count": 138,
+          "baseline_text_count": 138
+        },
+        {
+          "pdf": "meridian.pdf",
+          "page_number": 4,
+          "engine_s": 5.39959070799523,
+          "baseline_engine_s": 4.60013037500903,
+          "text_match": true,
+          "score_match": true,
+          "max_score_delta": 0.0,
+          "flipped_low_confidence": 0,
+          "text_count": 188,
+          "baseline_text_count": 188
+        }
+      ],
+      "no_cls": null
+    },
+    {
+      "label": "intra2",
+      "init_s": 0.007824792002793401,
+      "pages": [
+        {
+          "pdf": "sample.pdf",
+          "page_number": 6,
+          "engine_s": 7.432041291991482,
+          "baseline_engine_s": 5.18561275000684,
+          "text_match": true,
+          "score_match": true,
+          "max_score_delta": 0.0,
+          "flipped_low_confidence": 0,
+          "text_count": 138,
+          "baseline_text_count": 138
+        },
+        {
+          "pdf": "meridian.pdf",
+          "page_number": 4,
+          "engine_s": 6.543169166980078,
+          "baseline_engine_s": 4.60013037500903,
+          "text_match": true,
+          "score_match": true,
+          "max_score_delta": 0.0,
+          "flipped_low_confidence": 0,
+          "text_count": 188,
+          "baseline_text_count": 188
+        }
+      ],
+      "no_cls": null
+    },
+    {
+      "label": "batch16",
+      "init_s": 0.008928750001359731,
+      "pages": [
+        {
+          "pdf": "sample.pdf",
+          "page_number": 6,
+          "engine_s": 6.058965542004444,
+          "baseline_engine_s": 5.18561275000684,
+          "text_match": true,
+          "score_match": false,
+          "max_score_delta": 0.014009999999999967,
+          "flipped_low_confidence": 0,
+          "text_count": 138,
+          "baseline_text_count": 138
+        },
+        {
+          "pdf": "meridian.pdf",
+          "page_number": 4,
+          "engine_s": 5.75822391701513,
+          "baseline_engine_s": 4.60013037500903,
+          "text_match": false,
+          "score_match": false,
+          "max_score_delta": 0.014529999999999932,
+          "flipped_low_confidence": 0,
+          "text_count": 188,
+          "baseline_text_count": 188
+        }
+      ],
+      "no_cls": null
+    },
+    {
+      "label": "intra4_batch16",
+      "init_s": 0.008449292014120147,
+      "pages": [
+        {
+          "pdf": "sample.pdf",
+          "page_number": 6,
+          "engine_s": 6.041909082996426,
+          "baseline_engine_s": 5.18561275000684,
+          "text_match": true,
+          "score_match": false,
+          "max_score_delta": 0.014009999999999967,
+          "flipped_low_confidence": 0,
+          "text_count": 138,
+          "baseline_text_count": 138
+        },
+        {
+          "pdf": "meridian.pdf",
+          "page_number": 4,
+          "engine_s": 5.881697917007841,
+          "baseline_engine_s": 4.60013037500903,
+          "text_match": false,
+          "score_match": false,
+          "max_score_delta": 0.014529999999999932,
+          "flipped_low_confidence": 0,
+          "text_count": 188,
+          "baseline_text_count": 188
+        }
+      ],
+      "no_cls": null
+    }
+  ]
+}

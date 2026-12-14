@@ -40,8 +40,16 @@ class OllamaProvider:
         self.model_name = model or os.getenv("OLLAMA_MODEL", "llama3.2:1b")
         self.model = ChatOllama(model=self.model_name, temperature=0)
 
-    def generate(self, prompt):
-        response = self.model.invoke(prompt)
+    def generate(self, prompt, max_output_tokens=None, json_mode=False):
+        model = self.model
+        options = {}
+        if max_output_tokens is not None:
+            options["num_predict"] = max_output_tokens
+        if json_mode:
+            options["format"] = "json"
+        if options:
+            model = self.model.bind(**options)
+        response = model.invoke(prompt)
         content = response.content
         if isinstance(content, list):
             content = "".join(str(part) for part in content)
@@ -150,7 +158,7 @@ class GeminiProvider:
         )
         self.client = client if client is not None else _build_gemini_client(self.api_key)
 
-    def generate(self, prompt):
+    def generate(self, prompt, max_output_tokens=None, json_mode=False):
         estimated = estimate_tokens(prompt)
         if estimated > self.max_input_tokens:
             raise GeminiLimitError(
@@ -165,7 +173,11 @@ class GeminiProvider:
             call_number = self.usage.total_attempted + 1
             print(f"[Gemini] API call #{call_number} | Model: {self.model_name}")
             try:
-                text = self._request(prompt)
+                text = self._request(
+                    prompt,
+                    max_output_tokens=max_output_tokens,
+                    json_mode=json_mode,
+                )
             except Exception as exc:
                 self.usage.mark_sent(succeeded=False)
                 print(f"[Gemini] API call #{call_number} failed: {type(exc).__name__}")
@@ -202,11 +214,14 @@ class GeminiProvider:
                 "The count is stored in the local usage file and resets on the next UTC date."
             )
 
-    def _request(self, prompt):
+    def _request(self, prompt, max_output_tokens=None, json_mode=False):
+        limit = self.max_output_tokens
+        if max_output_tokens is not None:
+            limit = min(int(max_output_tokens), self.max_output_tokens)
         response = self.client.models.generate_content(
             model=self.model_name,
             contents=prompt,
-            config=_generation_config(self.max_output_tokens),
+            config=_generation_config(limit, json_mode=json_mode),
         )
         text = getattr(response, "text", None)
         if text is None:
@@ -244,20 +259,70 @@ def _build_gemini_client(api_key):
             "Install it before setting LLM_PROVIDER=gemini."
         ) from exc
     try:
-        return genai.Client(api_key=api_key)
+        from google.genai import types
+
+        return genai.Client(
+            api_key=api_key,
+            http_options=types.HttpOptions(api_version="v1beta"),
+        )
     except Exception as exc:
         raise LLMConfigError(f"Gemini client could not be created: {exc}") from exc
 
 
-def _generation_config(max_output_tokens):
+def _graph_response_schema():
+    return {
+        "type": "OBJECT",
+        "properties": {
+            "document_description": {"type": "STRING"},
+            "concepts": {
+                "type": "ARRAY",
+                "items": {
+                    "type": "OBJECT",
+                    "properties": {
+                        "label": {"type": "STRING"},
+                        "type": {"type": "STRING"},
+                        "description": {"type": "STRING"},
+                        "importance": {"type": "NUMBER"},
+                    },
+                    "required": ["label", "type", "description"],
+                },
+            },
+            "relationships": {
+                "type": "ARRAY",
+                "items": {
+                    "type": "OBJECT",
+                    "properties": {
+                        "source_label": {"type": "STRING"},
+                        "target_label": {"type": "STRING"},
+                        "relationship": {"type": "STRING"},
+                    },
+                    "required": ["source_label", "target_label", "relationship"],
+                },
+            },
+        },
+        "required": ["concepts", "relationships"],
+    }
+
+
+def _generation_config(max_output_tokens, json_mode=False):
     try:
         from google.genai import types
     except ImportError:
-        return {"max_output_tokens": max_output_tokens, "temperature": 0}
-    return types.GenerateContentConfig(
-        max_output_tokens=max_output_tokens,
-        temperature=0,
-    )
+        config = {"max_output_tokens": max_output_tokens, "temperature": 0}
+        if json_mode:
+            config["response_mime_type"] = "application/json"
+        return config
+    kwargs = {"max_output_tokens": max_output_tokens, "temperature": 0}
+    if json_mode:
+        kwargs["response_mime_type"] = "application/json"
+        kwargs["response_schema"] = _graph_response_schema()
+        thinking = getattr(types, "ThinkingConfig", None)
+        if thinking is not None:
+            try:
+                kwargs["thinking_config"] = thinking(thinking_budget=0)
+            except TypeError:
+                pass
+    return types.GenerateContentConfig(**kwargs)
 
 
 def _retryable(exc):

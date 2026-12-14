@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Gist preview benchmark</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #ffffff; }
+    #scroller { height: 100vh; overflow: auto; }
+    .page { display: flex; justify-content: center; padding: 16px 24px 0; }
+  </style>
+</head>
+<body>
+  <div id="scroller"></div>
+  <script type="module">
+    // Mirrors frontend/components/pdf/PdfViewer.tsx:
+    // dynamic import of /pdf.min.mjs, worker at /pdf.worker.min.mjs,
+    // getDocument(url), then render only pages within 1 of the current page.
+    // Other pages stay empty slots. Fit-width uses the scroller width minus 48px.
+    const scroller = document.getElementById("scroller");
+    const marks = {};
+    const mark = (name) => {
+      marks[name] = performance.now();
+    };
+
+    mark("document_open");
+    const load = new Function("url", "return import(url)");
+    mark("pdfjs_import_start");
+    const pdfjs = await load("/pdf.min.mjs");
+    mark("pdfjs_import_end");
+    pdfjs.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
+
+    mark("pdf_request_start");
+    const task = pdfjs.getDocument("/doc.pdf");
+    const pdf = await task.promise;
+    mark("pdf_document_loaded");
+
+    const frameWidth = Math.max(240, scroller.clientWidth - 48);
+    const current = 1;
+    let slotHeight = 900;
+    const rendered = [];
+
+    for (let number = 1; number <= pdf.numPages; number += 1) {
+      const holder = document.createElement("div");
+      holder.className = "page";
+      holder.dataset.page = String(number);
+      const near = Math.abs(number - current) <= 1;
+      if (!near) {
+        const spacer = document.createElement("div");
+        spacer.style.width = `${frameWidth}px`;
+        spacer.style.height = `${slotHeight}px`;
+        holder.appendChild(spacer);
+        scroller.appendChild(holder);
+        continue;
+      }
+
+      const pdfPage = await pdf.getPage(number);
+      const base = pdfPage.getViewport({ scale: 1 });
+      const viewport = pdfPage.getViewport({ scale: frameWidth / base.width });
+      const canvas = document.createElement("canvas");
+      canvas.dataset.page = String(number);
+      const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+      const cssWidth = Math.ceil(viewport.width);
+      const cssHeight = Math.ceil(viewport.height);
+      canvas.width = Math.floor(cssWidth * pixelRatio);
+      canvas.height = Math.floor(cssHeight * pixelRatio);
+      canvas.style.width = `${cssWidth}px`;
+      canvas.style.height = `${cssHeight}px`;
+      slotHeight = cssHeight;
+      holder.appendChild(canvas);
+      scroller.appendChild(holder);
+      mark(`page_${number}_render_start`);
+      const transform = pixelRatio === 1 ? undefined : [pixelRatio, 0, 0, pixelRatio, 0, 0];
+      await pdfPage.render({ canvas, viewport, transform }).promise;
+      const rect = canvas.getBoundingClientRect();
+      const visible = rect.width > 0 && rect.height > 0 && rect.top < window.innerHeight && rect.bottom > 0;
+      mark(`page_${number}_render_end`);
+      rendered.push({
+        page: number,
+        visible,
+        width: rect.width,
+        height: rect.height,
+      });
+    }
+
+    const resources = performance.getEntriesByType("resource")
+      .filter((entry) => entry.name.endsWith("/doc.pdf"))
+      .map((entry) => ({
+        startTime: entry.startTime,
+        responseStart: entry.responseStart,
+        responseEnd: entry.responseEnd,
+        duration: entry.duration,
+        transferSize: entry.transferSize,
+        encodedBodySize: entry.encodedBodySize,
+      }));
+
+    window.__gistPreview = {
+      done: true,
+      numPages: pdf.numPages,
+      renderedPages: rendered,
+      pagesRendered: rendered.length,
+      allPagesRendered: rendered.length === pdf.numPages,
+      marks,
+      resources,
+    };
+  </script>
+</body>
+</html>

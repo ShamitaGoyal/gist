@@ -4,6 +4,7 @@
 @theme inline {
   --color-canvas: var(--gist-canvas);
   --color-sidebar: var(--gist-sidebar);
+  --color-chat: var(--gist-chat);
   --color-surface: var(--gist-surface);
   --color-ink: var(--gist-ink);
   --color-ink-hover: var(--gist-ink-hover);

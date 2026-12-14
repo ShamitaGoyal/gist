@@ -14,17 +14,21 @@ import {
   ApiError,
   askDocument,
   deleteDocument,
+  explainDocument,
   getDocument,
   listDocuments,
   renameDocument as renameDocumentRequest,
   uploadDocument,
 } from "@/lib/api";
+import { applyExplainResult } from "@/lib/explainSession";
 import { readGroups, writeGroups, type TopicGroup } from "@/lib/groups";
 import type {
   ChatMessage,
   DocumentDetail,
   DocumentSummary,
+  ExplainSession,
   PanelName,
+  ReadingMode,
   SelectedSource,
   SourceCitation,
 } from "@/lib/types";
@@ -51,7 +55,7 @@ type WorkspaceValue = {
   draft: string;
   setDraft: (value: string) => void;
   asking: boolean;
-  ask: () => Promise<void>;
+  ask: (preset?: string) => Promise<void>;
   selectedSource: SelectedSource | null;
   openSource: (source: SourceCitation) => void;
   removeDocument: (documentId: string) => Promise<void>;
@@ -73,6 +77,15 @@ type WorkspaceValue = {
   setLibraryOpen: (open: boolean) => void;
   chatOpen: boolean;
   setChatOpen: (open: boolean) => void;
+  readingMode: ReadingMode;
+  setReadingMode: (mode: ReadingMode) => void;
+  explainSession: ExplainSession | null;
+  requestExplanation: (payload: {
+    selectedText: string;
+    pageNumber: number;
+    surroundingContext: string;
+  }) => Promise<void>;
+  retryExplanation: () => Promise<void>;
 };
 
 export type IngestState = {
@@ -110,8 +123,11 @@ export function WorkspaceProvider({ children }: { children: React.ReactNode }) {
   const [groups, setGroups] = useState<TopicGroup[]>([]);
   const [activeGroupId, setActiveGroupId] = useState<string | null>(null);
   const [ingest, setIngest] = useState<IngestState | null>(null);
+  const [readingMode, setReadingMode] = useState<ReadingMode>("chat");
+  const [explainSession, setExplainSession] = useState<ExplainSession | null>(null);
   const ingestTimer = useRef<number | null>(null);
   const groupsReady = useRef(false);
+  const explainRequest = useRef(0);
 
   const refreshDocuments = useCallback(async () => {
     const list = await listDocuments();
@@ -161,6 +177,19 @@ export function WorkspaceProvider({ children }: { children: React.ReactNode }) {
     };
   }, []);
 
+  const processingIds = documents
+    .filter((document) => document.ingestion_status === "processing")
+    .map((document) => document.document_id)
+    .join(" ");
+
+  useEffect(() => {
+    if (!processingIds) return;
+    const timer = window.setInterval(() => {
+      void refreshDocuments();
+    }, 1000);
+    return () => window.clearInterval(timer);
+  }, [processingIds, refreshDocuments]);
+
   useEffect(() => {
     if (!selectedId) {
       setSelectedDetail(null);
@@ -191,6 +220,9 @@ export function WorkspaceProvider({ children }: { children: React.ReactNode }) {
     setPanel("reader");
     setLibraryOpen(false);
     setChatOpen(true);
+    explainRequest.current += 1;
+    setExplainSession(null);
+    setReadingMode("chat");
   }, []);
 
   const renameDocument = useCallback(async (documentId: string, filename: string) => {
@@ -246,6 +278,9 @@ export function WorkspaceProvider({ children }: { children: React.ReactNode }) {
     setPanel("reader");
     setLibraryOpen(false);
     setChatOpen(true);
+    explainRequest.current += 1;
+    setExplainSession(null);
+    setReadingMode("chat");
   }, [groups, selectedId]);
 
   const clearIngest = useCallback(() => {
@@ -279,7 +314,20 @@ export function WorkspaceProvider({ children }: { children: React.ReactNode }) {
         const uploaded = await uploadDocument(file);
         if (ingestTimer.current) window.clearInterval(ingestTimer.current);
         ingestTimer.current = null;
-        setIngest({ name: file.name, bytes: file.size, progress: 100, error: null, active: false });
+        if (uploaded.ingestion_status === "failed") {
+          setIngest({
+            name: file.name,
+            bytes: file.size,
+            progress: 0,
+            error: uploaded.error || "Ingestion failed.",
+            active: false,
+          });
+        } else if (uploaded.ingestion_status === "success") {
+          setIngest({ name: file.name, bytes: file.size, progress: 100, error: null, active: false });
+          window.setTimeout(() => setIngest(null), 600);
+        } else {
+          setIngest(null);
+        }
         await refreshDocuments();
         if (activeGroupId) {
           const documentId = uploaded.document_id;
@@ -293,7 +341,6 @@ export function WorkspaceProvider({ children }: { children: React.ReactNode }) {
         }
         selectDocument(uploaded.document_id);
         setActiveGroupId(null);
-        window.setTimeout(() => setIngest(null), 600);
       } catch (error) {
         if (ingestTimer.current) window.clearInterval(ingestTimer.current);
         ingestTimer.current = null;
@@ -342,9 +389,9 @@ export function WorkspaceProvider({ children }: { children: React.ReactNode }) {
     setLibraryOpen(false);
   }, []);
 
-  const ask = useCallback(async () => {
+  const ask = useCallback(async (preset?: string) => {
     const documentId = selectedId;
-    const question = draft.trim();
+    const question = (preset ?? draft).trim();
     if (!documentId || !question || asking || question.length > 2000) return;
     const userMessage: ChatMessage = { id: messageId(), role: "user", text: question };
     const pendingId = messageId();
@@ -425,6 +472,64 @@ export function WorkspaceProvider({ children }: { children: React.ReactNode }) {
     [refreshDocuments, selectedId],
   );
 
+  const requestExplanation = useCallback(
+    async (payload: { selectedText: string; pageNumber: number; surroundingContext: string }) => {
+      if (!selectedId) return;
+      const requestId = explainRequest.current + 1;
+      explainRequest.current = requestId;
+      const next: ExplainSession = {
+        requestId,
+        documentId: selectedId,
+        selectedText: payload.selectedText,
+        pageNumber: payload.pageNumber,
+        surroundingContext: payload.surroundingContext,
+        status: "loading",
+        explanation: "",
+        error: null,
+        sources: [],
+        groundingStatus: null,
+      };
+      setExplainSession(next);
+      setReadingMode("explain");
+      setChatOpen(true);
+      setPanel("chat");
+      try {
+        const result = await explainDocument(selectedId, {
+          selected_text: payload.selectedText,
+          page_number: payload.pageNumber,
+          surrounding_context: payload.surroundingContext || undefined,
+        });
+        setExplainSession((current) =>
+          applyExplainResult(current, requestId, {
+            status: "ready",
+            explanation: result.explanation,
+            sources: result.sources,
+            groundingStatus: result.grounding_status,
+            error: null,
+          }),
+        );
+      } catch (error) {
+        const message = error instanceof Error ? error.message : "The explanation could not be generated.";
+        setExplainSession((current) =>
+          applyExplainResult(current, requestId, {
+            status: "error",
+            error: message,
+          }),
+        );
+      }
+    },
+    [selectedId],
+  );
+
+  const retryExplanation = useCallback(async () => {
+    if (!explainSession || explainSession.documentId !== selectedId) return;
+    await requestExplanation({
+      selectedText: explainSession.selectedText,
+      pageNumber: explainSession.pageNumber,
+      surroundingContext: explainSession.surroundingContext,
+    });
+  }, [explainSession, requestExplanation, selectedId]);
+
   const selected = documents.find((document) => document.document_id === selectedId) ?? null;
   const messages = selectedId ? messagesById[selectedId] ?? [] : [];
 
@@ -473,6 +578,11 @@ export function WorkspaceProvider({ children }: { children: React.ReactNode }) {
       setLibraryOpen,
       chatOpen,
       setChatOpen,
+      readingMode,
+      setReadingMode,
+      explainSession,
+      requestExplanation,
+      retryExplanation,
     }),
     [
       documents,
@@ -513,6 +623,10 @@ export function WorkspaceProvider({ children }: { children: React.ReactNode }) {
       panel,
       libraryOpen,
       chatOpen,
+      readingMode,
+      explainSession,
+      requestExplanation,
+      retryExplanation,
     ],
   );
 

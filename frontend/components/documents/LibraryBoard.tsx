@@ -224,7 +224,11 @@ function Sources({
                 )}
                 <p className="mt-0.5 text-xs text-muted">
                   Added {formatAddedDate(document.created_at)}
-                  {document.ingestion_status === "failed" ? <span className="text-danger"> · Ingestion failed</span> : null}
+                  {document.ingestion_status === "processing" ? " · Processing" : ""}
+                  {document.ingestion_status === "success" ? " · Ready" : ""}
+                  {document.ingestion_status === "failed" ? (
+                    <span className="text-danger"> · {document.error || "Ingestion failed"}</span>
+                  ) : null}
                 </p>
                 {editing && renameError ? <p className="mt-1 text-xs text-danger">{renameError}</p> : null}
               </div>

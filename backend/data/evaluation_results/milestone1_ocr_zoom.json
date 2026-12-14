@@ -1,0 +1,110 @@
+[
+  {
+    "zoom": 2,
+    "pdf": "sample.pdf",
+    "page_number": 6,
+    "width": 1191,
+    "height": 1684,
+    "render_s": 0.07342808399698697,
+    "png_s": 0.050435250013833866,
+    "engine_s": 5.412366542004747,
+    "elapse_det_cls_rec_s": [
+      0.4215015830122866,
+      0.1585047919943463,
+      4.8124341660004575
+    ],
+    "text_count": 138,
+    "baseline_text_count": 138,
+    "text_match": true
+  },
+  {
+    "zoom": 2,
+    "pdf": "meridian.pdf",
+    "page_number": 4,
+    "width": 1224,
+    "height": 1584,
+    "render_s": 0.10761800000909716,
+    "png_s": 0.029316625004867092,
+    "engine_s": 5.127275250008097,
+    "elapse_det_cls_rec_s": [
+      0.44267587500507943,
+      0.27367620801669545,
+      4.396443875011755
+    ],
+    "text_count": 188,
+    "baseline_text_count": 188,
+    "text_match": true
+  },
+  {
+    "zoom": 1.5,
+    "pdf": "sample.pdf",
+    "page_number": 6,
+    "width": 893,
+    "height": 1263,
+    "render_s": 0.05065720801940188,
+    "png_s": 0.030106166988844052,
+    "engine_s": 5.304326542012859,
+    "elapse_det_cls_rec_s": [
+      0.2663115830218885,
+      0.1777592920116149,
+      4.8449334999895655
+    ],
+    "text_count": 138,
+    "baseline_text_count": 138,
+    "text_match": false
+  },
+  {
+    "zoom": 1.5,
+    "pdf": "meridian.pdf",
+    "page_number": 4,
+    "width": 918,
+    "height": 1188,
+    "render_s": 0.07858079197467305,
+    "png_s": 0.018569790991023183,
+    "engine_s": 3.960540915984893,
+    "elapse_det_cls_rec_s": [
+      0.2668262500083074,
+      0.16914170898962766,
+      3.5137473749928176
+    ],
+    "text_count": 113,
+    "baseline_text_count": 188,
+    "text_match": false
+  },
+  {
+    "zoom": 1,
+    "pdf": "sample.pdf",
+    "page_number": 6,
+    "width": 596,
+    "height": 842,
+    "render_s": 0.0490002500009723,
+    "png_s": 0.013099959003739059,
+    "engine_s": 4.820557375001954,
+    "elapse_det_cls_rec_s": [
+      0.1791340830095578,
+      0.18710120802279562,
+      4.445158083020942
+    ],
+    "text_count": 138,
+    "baseline_text_count": 138,
+    "text_match": false
+  },
+  {
+    "zoom": 1,
+    "pdf": "meridian.pdf",
+    "page_number": 4,
+    "width": 612,
+    "height": 792,
+    "render_s": 0.057310374977532774,
+    "png_s": 0.008727791981073096,
+    "engine_s": 3.1673817500122823,
+    "elapse_det_cls_rec_s": [
+      0.17937650001840666,
+      0.14269029098795727,
+      2.8372714160068426
+    ],
+    "text_count": 94,
+    "baseline_text_count": 188,
+    "text_match": false
+  }
+]

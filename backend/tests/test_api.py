@@ -7,6 +7,7 @@ Run from the backend directory:
 
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 import chromadb
@@ -164,12 +165,15 @@ def test_library_questions_and_deletion(client, store):
             )
         assert response.status_code == 201, response.text
         body = response.json()
-        assert body["ingestion_status"] == "success"
-        assert body["total_pages"] == 1
-        assert body["total_chunks"] > 0
-        assert body["total_embeddings"] == body["total_chunks"]
+        assert body["ingestion_status"] in {"processing", "success"}
         assert "file_path" not in body
-        return body
+        detail = _wait_for_terminal(client, body["document_id"])
+        assert detail["ingestion_status"] == "success", detail
+        assert detail["total_pages"] == 1
+        assert detail["total_chunks"] > 0
+        assert detail["total_embeddings"] == detail["total_chunks"]
+        assert "file_path" not in detail
+        return detail
 
     first = upload(first_path)
     second = upload(second_path)
@@ -235,6 +239,19 @@ def test_library_questions_and_deletion(client, store):
     print("Upload, lookup, question, and isolated deletion passed.")
 
 
+def _wait_for_terminal(client, document_id, timeout=60):
+    deadline = time.perf_counter() + timeout
+    detail = None
+    while time.perf_counter() < deadline:
+        response = client.get(f"/api/documents/{document_id}")
+        assert response.status_code == 200, response.text
+        detail = response.json()
+        if detail["ingestion_status"] in {"success", "failed"}:
+            return detail
+        time.sleep(0.05)
+    raise AssertionError(detail)
+
+
 def main():
     count_before = production_count()
     with tempfile.TemporaryDirectory() as raw_directory:
@@ -245,7 +262,9 @@ def main():
         test_rename_document(client)
         client.close()
 
-        client, llm, store = make_client(directory, max_upload_bytes=2_000_000)
+        library_dir = directory / "library"
+        library_dir.mkdir()
+        client, llm, store = make_client(library_dir, max_upload_bytes=2_000_000)
         test_library_questions_and_deletion(client, store)
         client.close()
 

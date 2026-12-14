@@ -5,7 +5,9 @@ dropped. Code text is kept only as unverified OCR. Low-confidence text stays
 marked instead of being corrected.
 """
 
+import hashlib
 import tempfile
+import threading
 from pathlib import Path
 
 import pymupdf
@@ -24,35 +26,55 @@ SECTION_HEADING_MAX_WIDTH = 0.16
 MIN_DRAWINGS_FOR_FIGURE = 50
 MIN_NOVEL_CHARACTERS = 40
 RENDER_ZOOM = 2
+_CACHE_VERSION = "figure-ocr-v1"
+_cache = {}
+_cache_lock = threading.Lock()
+
+
+def clear_ocr_cache():
+    """Drop cached figure OCR. Tests use this to start from an empty cache."""
+
+    with _cache_lock:
+        _cache.clear()
 
 
 def supplement_figures(pdf_path, pages, document_id):
-    """Return OCR chunks for figure pages, with chunk_index left unset."""
+    """Return OCR chunks for figure pages, with chunk_index left unset.
+
+    A repeated call for the same PDF bytes and extracted page text reuses the
+    OCR text. The cache key is the file hash, the page number, and the extracted
+    text, so a changed PDF cannot reuse an earlier result. The stored text has
+    no document id; each caller gets its own chunk metadata.
+    """
 
     text_by_page = {int(page["page_number"]): page["text"] for page in pages}
+    digest = _file_digest(pdf_path)
     document = pymupdf.open(pdf_path)
-    engine = RapidOCR()
+    engine_box = {"engine": None}
+
+    def engine_for():
+        if engine_box["engine"] is None:
+            engine_box["engine"] = RapidOCR()
+        return engine_box["engine"]
+
     supplements = []
     try:
         for page in document:
             page_number = page.number + 1
-            if page_number not in text_by_page or not _worth_ocr(page):
+            if page_number not in text_by_page:
                 continue
-            content = _novel_text(engine, page, text_by_page[page_number])
+            page_text = text_by_page[page_number]
+            content = _cached_page_text(
+                digest,
+                page_number,
+                page_text,
+                lambda page=page, page_text=page_text: _ocr_page(
+                    engine_for, page, page_text
+                ),
+            )
             if content is None:
                 continue
-            supplements.append(
-                Document(
-                    page_content=content,
-                    metadata={
-                        "document_id": document_id,
-                        "page_number": page_number,
-                        "section_headings": ["OCR figure"],
-                        "chunking_strategy": "ocr_figure",
-                        "source_type": "ocr_figure",
-                    },
-                )
-            )
+            supplements.append(_ocr_chunk(content, document_id, page_number))
     finally:
         document.close()
     return supplements
@@ -143,3 +165,46 @@ def _already_represented(line, page_text):
     normalized_line = " ".join(line.lower().split())
     normalized_page = " ".join(page_text.lower().split())
     return normalized_line in normalized_page
+
+
+def _file_digest(pdf_path):
+    hasher = hashlib.sha256()
+    with open(pdf_path, "rb") as handle:
+        for block in iter(lambda: handle.read(1024 * 1024), b""):
+            hasher.update(block)
+    return hasher.hexdigest()
+
+
+def _cached_page_text(digest, page_number, page_text, produce):
+    key = (
+        digest,
+        int(page_number),
+        hashlib.sha256(page_text.encode("utf-8")).hexdigest(),
+        _CACHE_VERSION,
+    )
+    with _cache_lock:
+        if key in _cache:
+            return _cache[key]
+    content = produce()
+    with _cache_lock:
+        _cache[key] = content
+    return content
+
+
+def _ocr_page(engine_for, page, page_text):
+    if not _worth_ocr(page):
+        return None
+    return _novel_text(engine_for(), page, page_text)
+
+
+def _ocr_chunk(content, document_id, page_number):
+    return Document(
+        page_content=content,
+        metadata={
+            "document_id": document_id,
+            "page_number": page_number,
+            "section_headings": ["OCR figure"],
+            "chunking_strategy": "ocr_figure",
+            "source_type": "ocr_figure",
+        },
+    )

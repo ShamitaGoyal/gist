@@ -1,0 +1,84 @@
+{
+  "documents": [
+    {
+      "name": "sample.pdf",
+      "extract_s": 6.493707916000858,
+      "first_ocr_s": 27.11939154198626,
+      "cached_ocr_s": 0.005568583990680054,
+      "first": {
+        "chunks": 5,
+        "pages": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "page4_contains_prefix": false,
+        "source_types": [
+          "ocr_figure"
+        ]
+      },
+      "cached": {
+        "chunks": 5,
+        "pages": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "page4_contains_prefix": false,
+        "source_types": [
+          "ocr_figure"
+        ]
+      },
+      "cached_text_matches_first": true,
+      "cached_document_id_isolated": true
+    },
+    {
+      "name": "meridian.pdf",
+      "extract_s": 17.04522112500854,
+      "first_ocr_s": 54.956545541994274,
+      "cached_ocr_s": 0.011208209005417302,
+      "first": {
+        "chunks": 9,
+        "pages": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "page4_contains_prefix": true,
+        "source_types": [
+          "ocr_figure"
+        ]
+      },
+      "cached": {
+        "chunks": 9,
+        "pages": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "page4_contains_prefix": true,
+        "source_types": [
+          "ocr_figure"
+        ]
+      },
+      "cached_text_matches_first": true,
+      "cached_document_id_isolated": true
+    }
+  ]
+}

@@ -4,7 +4,9 @@ import os
 from dataclasses import dataclass
 from pathlib import Path
 
+from app.services.architecture_service import ArchitectureService
 from app.services.document_registry import DocumentRegistry
+from app.services.ingestion_queue import IngestionQueue
 from app.services.ingestion_service import IngestionService
 from app.services.llm_service import LLMService
 from app.services.rag_service import RAGService
@@ -21,7 +23,9 @@ class AppContainer:
     registry: DocumentRegistry
     vector_store: VectorStore
     ingestion: IngestionService
+    ingestion_queue: IngestionQueue
     rag: RAGService
+    architecture: ArchitectureService
     upload_dir: Path
     max_upload_bytes: int
 
@@ -48,6 +52,12 @@ def build_container(
         registry=documents,
         llm_service=llm_service,
     )
+    language_model = llm_service or answer_service.llm_service
+    architecture_service = ArchitectureService(
+        vector_store=store,
+        registry=documents,
+        llm_service=language_model,
+    )
     directory = Path(upload_dir or os.getenv("GIST_UPLOAD_DIR", "data/uploads"))
     directory.mkdir(parents=True, exist_ok=True)
     limit = max_upload_bytes
@@ -58,7 +68,9 @@ def build_container(
         registry=documents,
         vector_store=store,
         ingestion=ingestion_service,
+        ingestion_queue=IngestionQueue(ingestion_service),
         rag=answer_service,
+        architecture=architecture_service,
         upload_dir=directory,
         max_upload_bytes=limit,
     )

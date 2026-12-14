@@ -1,0 +1,1498 @@
+{
+  "status": "verified",
+  "seed": 0,
+  "answerable_count": 70,
+  "unanswerable_count": 24,
+  "notes": "Reviewed by hand. Each question is marked verified. Six unanswerable drafts were removed, leaving 24.",
+  "papers": [
+    {
+      "paper_id": "meridian",
+      "title": "Meridian: A Design Framework for Malleable Overview-Detail Interfaces",
+      "filename": "articles/meridian.pdf",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "store": "production",
+      "chunk_count": 61,
+      "text_chunk_count": 52,
+      "sampled_chunk_ids": [
+        "28da82f07d4e40238670a5724e6e639d_24",
+        "28da82f07d4e40238670a5724e6e639d_26",
+        "28da82f07d4e40238670a5724e6e639d_2",
+        "28da82f07d4e40238670a5724e6e639d_16",
+        "28da82f07d4e40238670a5724e6e639d_32",
+        "28da82f07d4e40238670a5724e6e639d_31",
+        "28da82f07d4e40238670a5724e6e639d_25",
+        "28da82f07d4e40238670a5724e6e639d_19",
+        "28da82f07d4e40238670a5724e6e639d_30",
+        "28da82f07d4e40238670a5724e6e639d_22",
+        "28da82f07d4e40238670a5724e6e639d_13",
+        "28da82f07d4e40238670a5724e6e639d_46",
+        "28da82f07d4e40238670a5724e6e639d_8",
+        "28da82f07d4e40238670a5724e6e639d_18"
+      ]
+    },
+    {
+      "paper_id": "synthesizing",
+      "title": "Modeling and Synthesizing Idiopathic Facial Paralysis",
+      "filename": "articles/Synthesizing.pdf",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "store": "production",
+      "chunk_count": 44,
+      "text_chunk_count": 39,
+      "sampled_chunk_ids": [
+        "1b662ff4601e46868024184a09910280_6",
+        "1b662ff4601e46868024184a09910280_29",
+        "1b662ff4601e46868024184a09910280_0",
+        "1b662ff4601e46868024184a09910280_35",
+        "1b662ff4601e46868024184a09910280_30",
+        "1b662ff4601e46868024184a09910280_31",
+        "1b662ff4601e46868024184a09910280_11",
+        "1b662ff4601e46868024184a09910280_8",
+        "1b662ff4601e46868024184a09910280_27",
+        "1b662ff4601e46868024184a09910280_32",
+        "1b662ff4601e46868024184a09910280_26",
+        "1b662ff4601e46868024184a09910280_2",
+        "1b662ff4601e46868024184a09910280_7",
+        "1b662ff4601e46868024184a09910280_21"
+      ]
+    },
+    {
+      "paper_id": "embeddings",
+      "title": "Embeddings and Vector Databases With ChromaDB",
+      "filename": "articles/Embeddings and Vector Databases With ChromaDB – Real Python.pdf",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "store": "production",
+      "chunk_count": 126,
+      "text_chunk_count": 106,
+      "sampled_chunk_ids": [
+        "d5fca2942787460db31213346aac5018_80",
+        "d5fca2942787460db31213346aac5018_85",
+        "d5fca2942787460db31213346aac5018_42",
+        "d5fca2942787460db31213346aac5018_64",
+        "d5fca2942787460db31213346aac5018_14",
+        "d5fca2942787460db31213346aac5018_86",
+        "d5fca2942787460db31213346aac5018_57",
+        "d5fca2942787460db31213346aac5018_47",
+        "d5fca2942787460db31213346aac5018_83",
+        "d5fca2942787460db31213346aac5018_36",
+        "d5fca2942787460db31213346aac5018_43",
+        "d5fca2942787460db31213346aac5018_28",
+        "d5fca2942787460db31213346aac5018_29",
+        "d5fca2942787460db31213346aac5018_31"
+      ]
+    },
+    {
+      "paper_id": "ed",
+      "title": "It's Definitely Been a Journey: A Qualitative Study on How Women with Eating Disorders Use Weight Loss Apps",
+      "filename": "articles/ED.pdf",
+      "document_id": "ed-eikey-reddy",
+      "store": "eval",
+      "chunk_count": 50,
+      "text_chunk_count": 50,
+      "sampled_chunk_ids": [
+        "ed-eikey-reddy_3",
+        "ed-eikey-reddy_42",
+        "ed-eikey-reddy_35",
+        "ed-eikey-reddy_8",
+        "ed-eikey-reddy_22",
+        "ed-eikey-reddy_6",
+        "ed-eikey-reddy_18",
+        "ed-eikey-reddy_44",
+        "ed-eikey-reddy_25",
+        "ed-eikey-reddy_28",
+        "ed-eikey-reddy_47",
+        "ed-eikey-reddy_7",
+        "ed-eikey-reddy_49",
+        "ed-eikey-reddy_45"
+      ]
+    },
+    {
+      "paper_id": "disentangling",
+      "title": "Disentangling Threads: Exploring the Potential of LLM-Supported Discussion Forum Analysis for Community Insight",
+      "filename": "articles/disentangling _threads.pdf",
+      "document_id": "disentangling-threads",
+      "store": "eval",
+      "chunk_count": 46,
+      "text_chunk_count": 46,
+      "sampled_chunk_ids": [
+        "disentangling-threads_42",
+        "disentangling-threads_27",
+        "disentangling-threads_30",
+        "disentangling-threads_32",
+        "disentangling-threads_34",
+        "disentangling-threads_29",
+        "disentangling-threads_11",
+        "disentangling-threads_6",
+        "disentangling-threads_20",
+        "disentangling-threads_45",
+        "disentangling-threads_0",
+        "disentangling-threads_17",
+        "disentangling-threads_3",
+        "disentangling-threads_13"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": 9,
+      "question": "What ranking string is shown for La Jolla in the hotel data example?",
+      "answerable": true,
+      "gold_answer": "The ranking string shown is \"#17 of 23 hotels in La Jolla\".",
+      "gold_chunk_ids": [
+        "28da82f07d4e40238670a5724e6e639d_24"
+      ],
+      "gold_passage": "ranking_string \"#17 of 23 hotels in La Jolla\"",
+      "chunk_text": "UIST ’25, September 28–October 01, 2025, Busan, Republic of Korea \n\nMeridian: A Design Framework for Malleable Overview-Detail Interfaces \n\n\n\n<!-- Start of picture text -->\nMeridian DesignMeridian Design<br>1 king.json 10 Items Upload File 3 5 Fill<br>Overview 1 Background<br>name \"La Jollg\" Customize Content Border<br>location_id \"32578” 4 Width 1px<br>latitude \"32.84991\" La Jolla Cove Hotel155 Coast Blvdl, La Jolla, San Diego, CA 92037 Style Solid<br>longitude *-117.2733* ranking_string \"#17 of 23 hotels in La Jolla\" Color #000000<br>Border Radius<br>timezone \"America/Los_Angeles* ranking_string actioo Radius Opx<br>phone \"8584592621\" 2.ek<br>Typography<br>write_review footer Font Size 16px<br>ranking_data Format<br>\"32578 ranking_string La Jolla Shores Hotel Color #000000<br>ranking_string \"#17 of 23 hotels in La Jolla\" Alignment<br>key-attribute Text Align R<br>\"La Jolla\"<br>ranking_out_of \"23\" actionlink<br>ranking \"17\"<br>footer<br>2 Meridian Settings<br>La Jolla Beach & Tennis Club<br>Overviews hide 2000 Spindrift Drive, La Jolla, San Diego, CA 92037-3237<br>Item View Type  Delete description<br>List builder-template key-attribute<br>Detail Views<br>0-d0 action<br><!-- End of picture text -->\n\n**Figure 13: The Meridian no-code website builder interface. (1) Users can first import JSON or CSV data to drag attributes to the ODI, (2) modify the Meridian specification, (3) explore design variations on a spatial canvas, (4) either add attributes to template placements or manually position attributes, and (5) style them.** \n\n## **5.4 Limitations** \n\nAs we developed the three examples, we faced several limitations in implementing aspects of the interface across components and the specification. _Imprecise attribute arrangements._ Although the development package automatically arranged attributes across different view layouts, we inevitably needed to make precise changes in most views. For instance, although our default vertical item view could arrange attributes below the thumbnail vertically just as the smartphones example did, it did not provide a default option for attributes that floated on the right side. While our package offers an escape hatch through custom components, we see opportunities to improve expressiveness by supporting richer layout specifications. _Limited support for niche conditional cases._ We encountered several conditional cases in our specification we could not elegantly address. In the smartphones example, a detail view presented an attribute group containing a list of offers for purchasing a phone, while the overview presented only the first one.",
+      "verified": true
+    },
+    {
+      "id": "q002",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": 10,
+      "question": "How can designers build from scratch according to section 6.1.1?",
+      "answerable": true,
+      "gold_answer": "Designers can borrow an instance of fetched hotel data from a developer and import the file into the web builder.",
+      "gold_chunk_ids": [
+        "28da82f07d4e40238670a5724e6e639d_26"
+      ],
+      "gold_passage": "Designers can borrow an instance of fetched hotel data from a developer and import the file into the web builder.",
+      "chunk_text": "Bryan Min and Haijun Xia \n\nUIST ’25, September 28–October 01, 2025, Busan, Republic of Korea \n\n_6.1.1_ **Building from Scratch [D3-1]** _._ Designers can borrow an instance of fetched hotel data from a developer and import the file into the web builder. Upon importing the file, a list of attributes populate on the left sidebar.",
+      "verified": true
+    },
+    {
+      "id": "q003",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": 2,
+      "question": "What happens when users must work with overviews that do not match their mental models?",
+      "answerable": true,
+      "gold_answer": "Consequently, users must work with overviews that do not match their mental models and repeatedly switch between views to gather details of interest, hindering the effective use of information.",
+      "gold_chunk_ids": [
+        "28da82f07d4e40238670a5724e6e639d_2"
+      ],
+      "gold_passage": "Consequently, users must work with overviews that do not match their mental models and repeatedly switch between views to gather details of interest, hindering the effective use of information.",
+      "chunk_text": "UIST ’25, September 28–October 01, 2025, Busan, Republic of Korea \n\nBryan Min and Haijun Xia \n\nmeet the diverse needs of all users [23, 37]. Consequently, users must work with overviews that do not match their mental models and repeatedly switch between views to gather details of interest, hindering the effective use of information.",
+      "verified": true
+    },
+    {
+      "id": "q004",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": 6,
+      "question": "What does dragging one item below another signal in terms of layout changes?",
+      "answerable": true,
+      "gold_answer": "Dragging one item below another signals a shift to a list overview.",
+      "gold_chunk_ids": [
+        "28da82f07d4e40238670a5724e6e639d_16"
+      ],
+      "gold_passage": "First, dragging an item can translate to overview layout changes: dragging one item below another signals a shift to a list overview, whereas dragging an item to the right signals a change to a grid.",
+      "chunk_text": "First, dragging an item can translate to overview layout changes: dragging one item below another signals a shift to a list overview, whereas dragging an item to the right signals a change to a grid. Similarly, resizing an item can translate to layout changes: flattening an item vertically signals a shift into a table overview, while shrinking an item into a small square represents turning items into nodes within a spatial canvas layout. Second, while Min et al. demonstrated that dragging attributes signals the overview to display those attributes, we can extend this interaction such that dragging attributes while holding the “option” modifier key creates a new view containing only the dragged attributes. Lastly, when semantic zooming out on an overview ( **D1-3** ), users can select attributes to keep beforehand. As they zoom out, the interface gradually hides unselected attributes, but keeps selected ones visible. <!-- Start of picture text -->\nHotel Assistant<br>Here are hotels for La Jolla. Let me know<br>if you'd like to see other details such as<br>ratings or other layouts such as a map.<br>I want to see the ratings<br>Sure, I can defnitely assist with that. 92037-3199<br>Here's tholist of hotols with ratings. #17 of 23 hotels in La Jolla<br>La Jolla Cove Hotel #12 of 23 hotels in La Jolla<br>La Jolla Shores Hotel<br>$$$<br>$$SS<br><!-- End of picture text -->\n\n**Figure 8: The Meridian specification language can serve as an interface for AI to generate ODIs. For instance, a hotel website could feature an AI chatbot that, when asked about hotels, generates a malleable ODI—customizable through either conversational input or direct interaction.** \n\n**_Generating with AI [D1-5]_** _._ Another opportunity Meridian presents is the ability to structure the generation of user interfaces with AI. AI can generate a Meridian specification directly rendered on the interface. One instantiation is demonstrated in Figure 8, where a hotel booking website can present an AI chatbot that facilitates hotel search by conversation alongside a Meridian-generated ODI on the side. Users can prompt AI to “show the ratings” or even ask to “show this list of hotels like how Airbnb shows their houses, prompting AI to reproduce Airbnb’s overview layout, which presents a grid and a map. Since ODIs generated with Meridian are scoped inside a single specification, AI applications can integrate Meridian into the interface in other diverse layouts. For example, interfaces can generate ODIs inside AI’s chat response, similar how ChatGPT [38] and Gemini [15] display UI components inside the conversation. ## **5 Demonstration Two: Developers** \n\nIn this section, we demonstrate how the Meridian framework can help developers build malleable ODIs. To do so, we built a developer package that renders Meridian specifications into interactive malleable ODIs on the web. We introduce the package by illustrating a development workflow and use the package to reproduce three malleable ODIs from real-world websites. Through these examples, we assess the breadth of the Meridian specification, sharing limitations and potential solutions to addressing them. ## **5.1 Developer Package** \n\nWe use a hotel booking website as an example to demonstrate a workflow of the package.",
+      "verified": true
+    },
+    {
+      "id": "q005",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": 11,
+      "question": "What kind of websites rely on CSV data sources to manage their inventory without needing to engage with software technical details?",
+      "answerable": true,
+      "gold_answer": "E-commerce websites can benefit from the framework without needing to engage with the technical details of the software by relying on CSV data sources.",
+      "gold_chunk_ids": [
+        "28da82f07d4e40238670a5724e6e639d_32"
+      ],
+      "gold_passage": "We see an opportunity to use Meridian to further explore the tradeoffs involved in implementing malleable ODIs at an architectural level. Even though some teams inevitably may choose not to build ODIs with Meridian, there are still groups that can benefit from the framework without needing to engage with the technical details of the software, such as e-commerce websites that rely on CSV data sources to manage their inventory.",
+      "chunk_text": "We see an opportunity to use Meridian to further explore the tradeoffs involved in implementing malleable ODIs at an architectural level. Even though some teams inevitably may choose not to build ODIs with Meridian, there are still groups that can benefit from the framework without needing to engage with the technical details of the software, such as e-commerce websites that rely on CSV data sources to manage their inventory. In future work, we aim to deploy, test, and observe the real-world use of Meridian across various settings and system architectures, as well as gather insights from long-term end-user behavior. **_Blurring the line between customization and interaction_** _._ Our demonstrations showcased various interaction techniques that could modify the Meridian ODI specification, including semantic zooming, direct manipulation, and prompting with AI. These interaction techniques are generally not considered to be customization techniques, yet mapping them to the Meridian specification enables end-users to customize ODIs. By making interfaces malleable by default and greatly reducing the friction to customize the interface, we see an emerging opportunity for blurring the distinction between _customization_ and _interaction_ . We see a parallel with sorting and filtering, which are customization operations but are now ubiquitous across many interfaces and now considered just a way to _interact_ with a collection of items. As Meridian makes ODI customizations more broadly available, we are interested in exploring how user interactions that help them customize features with little friction can shift their mindset towards performing these customizations. **_Integrating Meridian into more tools_** _._ Our demonstrations explored various tools for developers and designers to build malleable ODIs. We implemented a developer package to help specify the data binding and views of ODIs and built on top of this a website builder for allowing designers to design ODIs without code. We see opportunities for Meridian to be used in more workflows, through more tools. For instance, continuous integration and development (CI/CD) teams may want to present visualizations according to usage behavior of ODIs. We envision visualization tools can leverage the Meridian specification and usage behavior to form interactive ODI variations mapped to visualizations Additionally, UI component managers like Storybook help designers and developers manage responsive components and widgets they can use to help integrate a design system into their applications. Such tools may further integrate the Meridian specification to allow users to easily manage custom overview, item view, detail view, and attribute components. They can further create responsive designs of these components by binding attributes such as width and height to different specifications. This may enable desktop users to open detail views in a side-by-side view, while mobile users open detail views in a new page. 6https://graphql.org/ \n\n",
+      "verified": true
+    },
+    {
+      "id": "q006",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": 11,
+      "question": "What flexible API querying method might systems shift towards when using Meridian instead of traditional REST APIs?",
+      "answerable": true,
+      "gold_answer": "Systems may shift towards a more flexible API querying method like GraphQL over the more traditional, table-centric REST APIs.",
+      "gold_chunk_ids": [
+        "28da82f07d4e40238670a5724e6e639d_31"
+      ],
+      "gold_passage": "One avenue that systems may shift towards when using the Meridian design framework is a more flexible API querying method like GraphQL<sup>6</sup> over the more traditional, table-centric REST APIs.",
+      "chunk_text": "Many production-grade software systems typically provide two REST API calls, one for the overview and one for the detail view. As a result, making a customization such as surfacing a detail view attribute to the overview would require the system to fetch each detail view’s data, incurring significant performance costs. However, this architecture is not just a challenge for Meridian, but also for existing ODI systems. One of our interviewees (Section 6.1.3), a front-end engineer building ODIs with REST APIs, mentioned in order to change which attributes are shown in a view, they need to wait for their back-end engineers to update the API to implement those changes. One avenue that systems may shift towards when using the Meridian design framework is a more flexible API querying method like GraphQL<sup>6</sup> over the more traditional, table-centric REST APIs. Another interviewee, a full-stack engineer who developed apps using GraphQL at a SaaS company, noted that GraphQL effectively addresses the problem in REST APIs by batching API calls for required attributes. However, it can introduce challenges in efficiently caching these attributes and managing fetches with varying costs.",
+      "verified": true
+    },
+    {
+      "id": "q007",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": 9,
+      "question": "Does Meridian support a variable number of views?",
+      "answerable": true,
+      "gold_answer": "While Meridian supports an arbitrary number overviews and detail views in the specification, it does not support a variable number of views.",
+      "gold_chunk_ids": [
+        "28da82f07d4e40238670a5724e6e639d_25"
+      ],
+      "gold_passage": "_Limited support for variable number of views._ While Meridian supports an arbitrary number overviews and detail views in the specification, it does not support a _variable_ number of views.",
+      "chunk_text": "Although we can specify which attributes to show, we do not yet support attributes to show depending on their index or order in the list. Our workaround was to create another attribute that only contained the first element in the list of offers. In future iterations of the specification, Meridian should support more solutions for conditional views within the list of item data. _Limited support for variable number of views._ While Meridian supports an arbitrary number overviews and detail views in the specification, it does not support a _variable_ number of views. In \n\nthe thesaurus example, some words carry multiple definitions, each presenting an overview list of synonyms. Although the data binding specification could support this case, the view specification could not. Future iterations of Meridian should explore how views can be mapped to a variable number of overviews, possibly by bringing map and transform operations from the data binding specification to the overview as well. ## **6 Demonstration Three: Designers** \n\nIn this section, we demonstrate how Meridian can facilitate unique design workflows for creating malleable ODIs. We used the developer package described in the previous section to build a no-code website builder (Fig. 13) that allows designers to import data, bind attributes to the ODI, style them, explore a design space of ODI variations, and integrate data analytics to inform their design choices. ## **6.1 No-Code Website Builder** \n\nMany interface and visualization authoring tools—such as Data Illustrator [33], Voyager [52], Lyra [54] for visualizations, and Wix [51] and Squarespace [42] for websites—have demonstrated the usability and expressive power of their platform for authoring complete visualizations and websites without code. To demonstrate how Meridian can do the same for ODIs, we designed our no-code website builder to resemble these tools, adopting similar interaction paradigms to support ease of use and expressiveness. We illustrate the website builder through a scenario of designing a hotel booking website, highlighting three unique design workflows that leverage the Meridian specification. ",
+      "verified": true
+    },
+    {
+      "id": "q008",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": 7,
+      "question": "What figure displays the Meridian view specification for AT&T's online phone shopping website?",
+      "answerable": true,
+      "gold_answer": "Figure 10 displays the Meridian view specification for AT&T's online phone shopping website.",
+      "gold_chunk_ids": [
+        "28da82f07d4e40238670a5724e6e639d_19"
+      ],
+      "gold_passage": "Figure 10: The Meridian view specification for AT&T’s online phone shopping website.",
+      "chunk_text": "<!-- Start of picture text -->\n1 overviews: [{overviews: [{<br>2\n   type: 'grid',\ntype: 'grid',<br>3\n   hiddenAttributes: ['mainhiddenAttributes: ['ma in- feature', ...]\n-feature', ...<br>4\n   detailViews: [\ndetailViews: [<br>5\n     {<br>6\n       type: 'phonetype: 'phon e-- view',\nview',<br>7\n       openFrom: ['quickopenFrom: ['quic k- -view'],view'],<br>8\n       shownAttributes: ['title', ...]\nshownAttributes: ['title', ...]<br>9\n     },<br>1 0\n     {<br>11       id: 'newid: 'new -p- pageag e- detail',\n-detail',<br>1 2\n       type: 'full',\ntype: 'full',<br>1 3\n       openFrom: ['item'],\nopenFrom: ['item'],<br>1 4\n       openIn: 'newopenIn: 'ne w-- page',page',<br>1 5\n       hiddenAttributes: ['features', ...]\nhiddenAttributes: ['features', ..]<br>11 66\n     },<br>1 7\n     { ... }<br>11 88\n   ]<br>1 9 H]}]<br><!-- End of picture text -->\n\n**Figure 10: The Meridian view specification for AT&T’s online phone shopping website.** \n\n_5.2.1_ **Online Smartphone Shop [D2-1]** _._ The shopping page presented two different types of items: 1) a list of phones with many attributes including the brand, name, price, deals, and various spec options and 2) an advertisement for their company, which contained a different set of attributes. We specified these two types by creating two attribute groups, each with a condition that showed one group if the item’s type was a phone or advertisement.",
+      "verified": true
+    },
+    {
+      "id": "q009",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": 11,
+      "question": "What does dropping an attribute onto the editable item view automatically complete?",
+      "answerable": true,
+      "gold_answer": "It automatically completes two actions that involve data binding: creating a new attribute object appended to the attributes list in the specification, and adding the template area's name as a role to the attribute object.",
+      "gold_chunk_ids": [
+        "28da82f07d4e40238670a5724e6e639d_30"
+      ],
+      "gold_passage": "13.4) automatically completes two actions that involve data binding.",
+      "chunk_text": "13.1) to the editable item view (Fig. 13.4) automatically completes two actions that involve data binding. First, the system creates a new attribute object from the dropped attribute and is appended to the attributes list in the specification (Section 3.2). Next, when the attribute is dropped in one of the areas in the template (Fig. 13.4), the system adds the name of the area to the attribute object as a role (Section 3.2). From our internal tests with the website builder, we found that this could reduce the cost of data binding attributes to the interface, potentially reducing this burden on the developers. ## **7 Discussion and Future Work** \n\nWe presented Meridian, a design framework that aims to set a convention for designing, building, and interacting with malleable ODIs alongside tools to enable this convention. Meridian is powered by the Meridian specification language, acting as a shared language between designers, developers, and end-users. We demonstrated the expressive power of Meridian by implementing malleable ODIs and tools that facilitate novel workflows for end-users, developers, and designers. **_Real-world use of Meridian_** _._ We implemented malleable ODIs using real data and real websites, showcasing Meridian’s ability to support various ODIs for real-world interfaces. However, building and designing software interfaces involves understanding and integrating a much larger scope than we explored in this paper.",
+      "verified": true
+    },
+    {
+      "id": "q010",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": 8,
+      "question": "What unique feature does the overview place players depending on?",
+      "answerable": true,
+      "gold_answer": "The overview uniquely places players depending on the team formation.",
+      "gold_chunk_ids": [
+        "28da82f07d4e40238670a5724e6e639d_22"
+      ],
+      "gold_passage": "The overview uniquely places players depending on the team formation (e.g., 4-42, 4-2-3-1).",
+      "chunk_text": "The overview uniquely places players depending on the team formation (e.g., 4-42, 4-2-3-1). To enable this, we added each player’s positionId in the list of internalAttributes, since this data was not shown in any view and only used for positioning. We created a custom overview that places players depending on their team’s formation and their positionId, and added the rest of the data binding specification, view specification, and other custom components. <!-- Start of picture text -->\n1 ets:detailViews: [<br>2\n3\n   {\n    id: 'word',\n : sophistication noun<br>4\n     type: 'thesaurus',\ntype: 'thesaurus',<br>5\n     openFrom: 'all',\nopenFrom: 'all',<br>6\n     shownAttributes: 'all',\nshownAttributes: 'all',<br>7\n     overviews: [ {\noverviews: [ {<br>8\n       id: 'synonymsid: 'synony ms- list',\n-list',<br>9\n       type: 'grid',\ntype: 'grid',<br>1 0\n       itemView: { type: 'synonym' },\nitemView: { type: 'synonym'},<br>11       showIn: ['spec'],\nshowIn: ['spec'],<br>1 2\n       shownAttributes: ['keyshownAttributes: ['ke y- attribute'],\n-attribute'],<br>1 3\n       attributeBindingId: 'synonyms',\nattributeBindingId: 'synonyms'<br>1 4\n       detailViews: ['word']\ndetailviews: ['word'] 三<br>1 5\n     } ]<br>1 6\n   }<br>1 7 ]<br><!-- End of picture text -->\n\n**Figure 12: The Meridian view specification for MerriamWebster’s online thesaurus.** \n\n_5.2.3_ **Thesaurus [D2-3]** _._ The thesaurus website demonstrated two unique properties: 1) the detail view was the first interface as opposed to the overview, and 2) the overviews and detail views composed each other recursively. To support the first property, we specified the overviews property with an empty array and populated the detailViews property with one detail view object. To support the second, we first specified the detail view object with the id ‘word’ and added an overview object into the detail view’s overviews list. Then, we added the id ‘word’ in the overview object’s detailViews property, allowing the overview to open the detail view from which it originated. Finally, we assigned the overview two additional properties to enable the recursive ODI: 1) a showIn property to define where the overview appears within the detail view and 2) an attributeBindingId property with value ‘synonyms’, which meant the overview presented a list of items inside an attribute, rather than a data binding specification. ## **5.3 Malleable ODI Rendering Pipeline** \n\n_5.3.1 Summary._ The package renders ODIs in three main stages: 1) processing data, the specification, and custom components, 2) constructing the specified ODI variation, and 3) rendering the UI with given data attributes. First, to process data and the specification, a dedicated processing module maps the list of items from the data source into the structure of the data binding specification.",
+      "verified": true
+    },
+    {
+      "id": "q011",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": 5,
+      "question": "What can end-users do directly with specifications from websites according to this section?",
+      "answerable": true,
+      "gold_answer": "End-users can directly copy specifications from websites and paste them into others.",
+      "gold_chunk_ids": [
+        "28da82f07d4e40238670a5724e6e639d_13"
+      ],
+      "gold_passage": "For example, end-users can directly copy specifications from websites and paste them into others.",
+      "chunk_text": "For example, end-users can directly copy specifications from websites and paste them into others. For instance, if a user prefers the overview layout of Etsy’s over Amazon’s, they can replace Amazon’s overview with Etsy’s while retaining Amazon’s items. Additionally, a browser extension may also save frequently made ODI customizations and automatically apply them to other ODIs. For example, calorie-conscious users may consistently surface attributes relating to ingredients and calories, whereas those with cost concerns may surface prices instead. The browser extension can apply these customizations upon seeing new online menus, enabling each user to effectively carry a personal _lens_ to view ODIs through their desired presentation. <!-- Start of picture text -->\ncomplexness<br>heterogeneity<br>Zoom x1 Zoom x2 Zoom x3<br><!-- End of picture text -->\n\n**Figure 6: Meridian provides a simple solution to enabling semantic zoom on ODIs by translating scroll or pinch interactions to showing and hiding attributes in the overview.** \n\n",
+      "verified": true
+    },
+    {
+      "id": "q012",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": 13,
+      "question": "In what year was Vega-Lite: A Grammar of Interactive Graphics published?",
+      "answerable": true,
+      "gold_answer": "Vega-Lite: A Grammar of Interactive Graphics was published in 2017.",
+      "gold_chunk_ids": [
+        "28da82f07d4e40238670a5724e6e639d_46"
+      ],
+      "gold_passage": "2017. Vega-Lite: A Grammar of Interactive Graphics.",
+      "chunk_text": "2017. Vega-Lite: A Grammar of Interactive Graphics. _IEEE Transactions on Visualization and Computer Graphics_ 23, 1 (2017), 341–350. https://doi.org/10. 1109/TVCG.2016.2599030 \n\n- [41] Yoshiki Schmitz. 2025. https://x.com/yoshikischmitz/status/ 1176642448077967362 Accessed April 2, 2025. - [42] Inc. Squarespace. n.d.. Sqarespace. https://www.squarespace.com/ Accessed: 2025-07-13. - [43] Storybook. n.d.. Storybook: Fontend Workshop for UI Development. https: //storybook.js.org/.",
+      "verified": true
+    },
+    {
+      "id": "q013",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": 3,
+      "question": "What property does Meridian provide for binding data attributes to the ODI?",
+      "answerable": true,
+      "gold_answer": "Meridian provides the property dataBinding for binding data attributes to the ODI.",
+      "gold_chunk_ids": [
+        "28da82f07d4e40238670a5724e6e639d_8"
+      ],
+      "gold_passage": "Meridian provides the property dataBinding for binding data attributes to the ODI.",
+      "chunk_text": "12). ## **3.2 Specifying Data Binding** \n\nMeridian provides the property dataBinding for binding data attributes to the ODI. This property is a single object that is responsible for mapping the data attributes of each item in a given data collection to the views in the ODI. **_Attributes_** _._ To construct this data binding of data to ODI attributes, users can create an attribute object and reference a property in the data through the value property. The values are rendered as strings by default, but they can be defined as other types either provided by default such as image and link, or even a custom one created by the developer. **_Roles_** _._ Since malleable ODIs render attributes into various view representations (e.g. lists, maps, timelines), one view could place an thumbnail image on the left, while another could place it on the right. To support placement-agnostic specifications from the data binding, we define attributes with _roles_ . Roles embody a declarative approach to attribute placement, as it describes _what_ an attribute should be rather than _where_ it should be placed. This makes views \n\n",
+      "verified": true
+    },
+    {
+      "id": "q014",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": 7,
+      "question": "What component does the developer pass the data and its binding specification into before creating the view specification?",
+      "answerable": true,
+      "gold_answer": "Before creating the view specification, the developer passes the data and its binding specification into <MeridianWrapper/>, the base component that processes data, specifications, and custom components for the package to render.",
+      "gold_chunk_ids": [
+        "28da82f07d4e40238670a5724e6e639d_18"
+      ],
+      "gold_passage": "Before creating the view specification, the developer passes the data and its binding specification into <MeridianWrapper/>, the base component that processes data, specifications, and custom components for the package to render (Fig. 9).",
+      "chunk_text": "UIST ’25, September 28–October 01, 2025, Busan, Republic of Korea \n\nMeridian: A Design Framework for Malleable Overview-Detail Interfaces \n\n|Source Da~~t~~a<br>Cus~~t~~om Componen~~t~~s<br>Meridian Specifica~~t~~ion<br>Source D~~at~~a<br>Meridian Specific~~at~~ion<br>Cus~~to~~m Compone~~nt~~s|<MeridianWrapper/><br><Overview/><br><De~~t~~ailView/><br><Overview/><br><MeridianWrapper><br><De~~ta~~ilView/>|<I~~t~~emView/><br><~~Att~~ribu~~t~~e/><br><I~~t~~emView/><br><A~~tt~~rib~~u~~te>|\n|---|---|---|\n\n\n\n**Figure 9: The developer package pipeline. Inputting the data, specification, and custom components into the developer package’s main component, <MeridianWrapper/>, processes those inputs and renders them through the view and attribute components.** \n\n_Input data and specification._ Before creating the view specification, the developer passes the data and its binding specification into <MeridianWrapper/>, the base component that processes data, specifications, and custom components for the package to render (Fig. 9). By default, the Meridian package presents the items in a list layout, several attributes shown in the overview, and functionality for opening detail views by clicking either the hotel name. _Create the view specification._ The developer makes additional adjustments by first creating an overview object and specifying which attributes to show in the overview with roles ‘title’, ‘subtitle’, ‘thumbnail’, ‘tag’, and ‘review-summary’. They also create a detail view inside the overview object that navigates to a new page instead of a pop-up. The package then instantly updates the views to support those changes. The developer decides to make another detail view that shows a gallery of all images of a selected hotel. To do so, they add a second detail view object with type ‘gallery’ that opens by clicking the attribute with role ‘thumbnail’. _Customize ODI templates._ The developer looks to apply their company’s design system with branded color palettes, icons, and widget styles. The developer first copies the code of Meridian’s view templates (i.e. ‘list’ overview, ‘profile’ item view, and ‘full’ detail view) into their codebase and then customizes the layout and style of the attributes. They also add custom content such as text, labels, and icons. In addition to creating custom views, they also create custom attribute components such as a ‘button’ and an ‘image-gallery’. Finally, they import their custom components into <MeridianWrapper/> to reflect their changes. _Test malleability._ As the developer builds their malleable ODI by creating the specification and custom components, they interact with the ODI, opening detail views and customizing attributes and layout. If they find UI inconsistencies, the developer goes back to their specification and custom components to fix them. ## **5.2 Reproducing Real-World Examples** \n\nTo assess the expressiveness of the Meridian developer package, we used it to reproduce three representative real-world ODIs: an online shopping page for smartphones<sup>3</sup> , a soccer field with each team’s formations<sup>4</sup> , and a thesaurus that recursively composes overviews containing related words<sup>5</sup> . We outline our implementation strategies, limitations, and opportunities for growth. Since the example websites were not open source, the first author recreated the data attributes from each page, saving them into \n\n> 3https://www.att.com/buy/phones/ \n\n> 4https://www.marca.com/en/ \n\n> 5https://www.merriam-webster.com/dictionary/sophistication \n\nJSON objects. They additionally recreated the theme of each ODI by saving image assets, replicating style with CSS, and developing necessary widgets (image gallery). Since these development responsibilities also exist in developing standard ODIs, we did not consider them towards challenges to build ODIs with our tools. We were able to reproduce the three ODIs to an extent at which they were fully interactive and presented all information from the original websites. We developed these websites using Next.js, a React framework. The gallery of the reproduced examples can be found at: https://github.com/meridian-ui/meridian.",
+      "verified": true
+    },
+    {
+      "id": "q015",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": null,
+      "question": "What exact date in September 2025 was the Meridian paper officially accepted for publication?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q016",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": null,
+      "question": "How many total software developers were surveyed during the user evaluation of Meridian?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q017",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": null,
+      "question": "What is the specific version number of GraphQL recommended for use with Meridian frameworks?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q018",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": null,
+      "question": "Which specific author of the paper wrote the code for the web builder component?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q019",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": null,
+      "question": "How many lines of code does the core MeridianWrapper component consist of?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q020",
+      "paper_id": "meridian",
+      "document_id": "28da82f07d4e40238670a5724e6e639d",
+      "page_number": null,
+      "question": "What was the exact clock time when the La Jolla hotel dataset was fetched during testing?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q021",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": 3,
+      "question": "What does the ROS module do according to the flowchart text in Figure 2?",
+      "answerable": true,
+      "gold_answer": "The ROS module synthesizes the masked feature points to the control points on a virtual or robot patient simulator in real-time.",
+      "gold_chunk_ids": [
+        "1b662ff4601e46868024184a09910280_6"
+      ],
+      "gold_passage": "The ROS module synthesizes<br>operator's face in real time, a CLM-based face tracker pre-built mask of Bell's Palsy. rhe masked feature points to<br>or the operator selects a extracts facial feature points The system then applies the the control points on a virtual<br>pre-recorded video. of the operator's face. scaling parameter of the mask or robot patient simulator in<br>to the extracted facial points. real-time.",
+      "chunk_text": "\n\n<!-- Start of picture text -->\nSource Video Facial Features Masked Feature Points Stimuli Video<br>Camera captures the Frame by frame, The operator selects a The ROS module synthesizes<br>operator's face in real time, a CLM-based face tracker pre-built mask of Bell's Palsy. rhe masked feature points to<br>or the operator selects a extracts facial feature points The system then applies the the control points on a virtual<br>pre-recorded video. of the operator's face. scaling parameter of the mask or robot patient simulator in<br>to the extracted facial points. real-time.<br><!-- End of picture text -->\n\nFig.",
+      "verified": true
+    },
+    {
+      "id": "q022",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": 8,
+      "question": "In what year was the 10th EAI International Conference on Pervasive Computing Technologies for Healthcare held?",
+      "answerable": true,
+      "gold_answer": "The conference was held in 2016.",
+      "gold_chunk_ids": [
+        "1b662ff4601e46868024184a09910280_29"
+      ],
+      "gold_passage": "Riek. Visual TASK: A collaborative cognitive aid for acute care resuscitation. _10th EAI International Conference on Pervasive Computing Technologies for Healthcare (Pervasive Health)_ , 2016.",
+      "chunk_text": "Riek. Visual TASK: A collaborative cognitive aid for acute care resuscitation. _10th EAI International Conference on Pervasive Computing Technologies for Healthcare (Pervasive Health)_ , 2016. - [26] M. Moosaei, M. J. Gonzales, and L. D. Riek. Naturalistic pain synthesis for virtual patients. In _International Conference on Intelligent Virtual Agents_ , 2014. - [27] M. Moosaei, C. J. Hayes, and L. D.",
+      "verified": true
+    },
+    {
+      "id": "q023",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": 1,
+      "question": "How many people worldwide are affected by conditions such as stroke, Parkinson's disease, and Bell's palsy?",
+      "answerable": true,
+      "gold_answer": "Over 22 million people worldwide are affected by Parkinson’s disease, stroke, and Bell’s palsy (BP), which can cause facial paralysis (FP).",
+      "gold_chunk_ids": [
+        "1b662ff4601e46868024184a09910280_0"
+      ],
+      "gold_passage": "Over 22 million people worldwide are affected by Parkinson’s disease, stroke, and Bell’s palsy (BP), which can cause facial paralysis (FP).",
+      "chunk_text": "# **Modeling and Synthesizing Idiopathic Facial Paralysis** \n\n**Maryam Moosaei, Maryam Pourebadi, and Laurel D. Riek** Computer Science and Engineering, UC San Diego \n\n**_Abstract_ — Over 22 million people worldwide are affected by Parkinson’s disease, stroke, and Bell’s palsy (BP), which can cause facial paralysis (FP). People with FP have trouble having their expressions understood: both laypersons and clinicians have difficulty understanding them and often misinterpret them, which can result in poor social interactions and poor care delivery.",
+      "verified": true
+    },
+    {
+      "id": "q024",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": 8,
+      "question": "In what year was the ICCIT conference featuring Kihara et al.'s paper on a dynamic facial expression database published?",
+      "answerable": true,
+      "gold_answer": "It was published in 2011.",
+      "gold_chunk_ids": [
+        "1b662ff4601e46868024184a09910280_35"
+      ],
+      "gold_passage": "Kihara, G. Duan, T. Nishida, N. Matsushiro, and Y. Chen. A dynamic facial expression database for quantitative analysis of facial paralysis. In _2011 6th International Conference on Computer Sciences and Convergence Information Technology (ICCIT)_ , 2011.",
+      "chunk_text": "Kihara, G. Duan, T. Nishida, N. Matsushiro, and Y. Chen. A dynamic facial expression database for quantitative analysis of facial paralysis. In _2011 6th International Conference on Computer Sciences and Convergence Information Technology (ICCIT)_ , 2011. - [23] A.",
+      "verified": true
+    },
+    {
+      "id": "q025",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": 8,
+      "question": "At which conference was the paper titled 'Facial expression synthesis on robots: An ros module' presented?",
+      "answerable": true,
+      "gold_answer": "It was presented at the Proceedings of the Tenth Annual ACM/IEEE International Conference on Human-Robot Interaction in 2015.",
+      "gold_chunk_ids": [
+        "1b662ff4601e46868024184a09910280_30"
+      ],
+      "gold_passage": "Riek. Facial expression synthesis on robots: An ros module. _Proceedings of the Tenth Annual ACM/IEEE International Conference on Human-Robot Interaction_ , 2015.",
+      "chunk_text": "Riek. Facial expression synthesis on robots: An ros module. _Proceedings of the Tenth Annual ACM/IEEE International Conference on Human-Robot Interaction_ , 2015. - [28] M. Moosaei, C. J. Hayes, and L. D.",
+      "verified": true
+    },
+    {
+      "id": "q026",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": 8,
+      "question": "At which symposium was the paper 'Performing facial expression synthesis on robot faces: A real-time software system' published in 2015?",
+      "answerable": true,
+      "gold_answer": "It was published in the Proceedings of the 4th International AISB Symposium on New Frontiers in HumanRobot Interaction, AISB.",
+      "gold_chunk_ids": [
+        "1b662ff4601e46868024184a09910280_31"
+      ],
+      "gold_passage": "Riek. Performing facial expression synthesis on robot faces: A real-time software system. _In Proceedings of the 4th International AISB Symposium on New Frontiers in HumanRobot Interaction, AISB_ , 2015.",
+      "chunk_text": "Riek. Performing facial expression synthesis on robot faces: A real-time software system. _In Proceedings of the 4th International AISB Symposium on New Frontiers in HumanRobot Interaction, AISB_ , 2015. - [29] M. Moosaei, C. J. Hayes, and L. D.",
+      "verified": true
+    },
+    {
+      "id": "q027",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": 4,
+      "question": "Which researcher used beta values smaller than one to reduce the expressiveness of a conversant?",
+      "answerable": true,
+      "gold_answer": "Boker et al. used beta values smaller than one to reduce expressiveness of a conversant.",
+      "gold_chunk_ids": [
+        "1b662ff4601e46868024184a09910280_11"
+      ],
+      "gold_passage": "Boker et al. [12] used _β_ values smaller than one to reduce expressiveness of a conversant.",
+      "chunk_text": "3. Comparing the calculated coordinates of feature points with the actual coordinates of the points on the affected side of the face \n\nvertices) from the mean. The coefficients _pi_ are the shape parameters which define the contribution of each of the shape vectors _si_ in the shape _s_ . Therefore, scaling the _pi_ parameters will exaggerate or attenuate the facial expressions. <!-- Start of picture text -->\nm<br>s  =  s 0 + PiSiβi (2)<br>∑ i =1<br><!-- End of picture text -->\n\n_β_ is a scalar which will exaggerate the expressions if it is bigger than one and will attenuate the expressions if it is smaller than one. Boker et al. [12] used _β_ values smaller than one to reduce expressiveness of a conversant. They wanted to study if changing the expressiveness would affect the behavior during a conversation. We used a similar approach to build a model for BP. However, in our work, we used a CLM-based face tracker to track 68 facial points. Constrained Local Models (CLM) [14] are similar to Appearance Local Models (AAM) [13] except they do not require manual labeling, and therefore are an improvement over AAMs. Similar to Boker et al. [12], we scaled the CLM parameters by using equation 2. However, instead of attenuating the parameters like Boker et al. [12], we scaled them based on the scaling parameters that we calculated for a pathology (BP) in the following section. The CLM-based face tracker that we used in our work tracks 68 facial points frame-by-frame (See Fig. 3).",
+      "verified": true
+    },
+    {
+      "id": "q028",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": 3,
+      "question": "Where were the self-recorded, publicly-available videos of people with BP collected from?",
+      "answerable": true,
+      "gold_answer": "We collected self-recorded, publically-available videos from people with BP on YouTube.",
+      "gold_chunk_ids": [
+        "1b662ff4601e46868024184a09910280_8"
+      ],
+      "gold_passage": "Therefore, we collected selfrecorded, publically-available videos from people with BP on YouTube.",
+      "chunk_text": "## _A. BP video acquisition and facial feature extraction_ \n\nWe focused on one example pathology, BP which affects the facial nerve, causing facial weakness and an inability to control the affected side of the face. The facial weakness usually involves eyes, mouth, and forehead (See Fig. 5). To build computational models of the facial characteristics of asymmetric expressions, the first step was to acquire source videos from people with BP expressing a wide range of expressions. Therefore, we collected selfrecorded, publically-available videos from people with BP on YouTube. Many people who have experienced BP have recorded videos of their experience from their diagnosis to their recovery. In these videos, people convey a wide range of expressions including raising their eyebrow, furrowing their brow, smiling, and closing their affected eye to show how BP affects these expressions and how the condition improves over time. Figure 5 presents some example frames from a source video downloaded from YouTube, and shows how BP affects different facial movements. We downloaded ten source videos from YouTube that present people with BP conveying four expressions (raising eyebrow, furrowing brow, smiling, and closing the eye) required for assessing BP. To ensure that these videos have BP, we only downloaded videos in which either people verbally state their BP diagnosis or the video contains a textual tag indicating BP. We processed all the source videos to include only ones of high quality in our work (e.g, limited noise and occlusion). Additionally, since the source videos had different lengths, we pre-processed them by cutting them to the same length and only including parts where people were conveying facial expressions. To extract facial features, we used a CLM-based face tracker implemented by Baltrusitus et al. [4] to track 68 facial points frame-by-frame from each of the source videos (see Fig. 3).",
+      "verified": true
+    },
+    {
+      "id": "q029",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": 8,
+      "question": "Who are the authors listed alongside M. Deladisma in reference [16] (chunk 27)?",
+      "answerable": true,
+      "gold_answer": "The authors listed are M. Cohen, A. Stevens, P. Wagner, B. Lok, T. Bernard, C. Oxendine, L. Schumacher, K. Johnsen, and R.",
+      "gold_chunk_ids": [
+        "1b662ff4601e46868024184a09910280_27"
+      ],
+      "gold_passage": "M. Deladisma, M. Cohen, A. Stevens, P. Wagner, B. Lok, T. Bernard, C. Oxendine, L. Schumacher, K. Johnsen, R.",
+      "chunk_text": "M. Deladisma, M. Cohen, A. Stevens, P. Wagner, B. Lok, T. Bernard, C. Oxendine, L. Schumacher, K. Johnsen, R.",
+      "verified": true
+    },
+    {
+      "id": "q030",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": 8,
+      "question": "Which conference published the paper by T. H. Ngo, Y. Chen, M. Seo, N. Matsushiro, and W. Xiong in 2016?",
+      "answerable": true,
+      "gold_answer": "2016 IEEE International Conference on Image Processing (ICIP)",
+      "gold_chunk_ids": [
+        "1b662ff4601e46868024184a09910280_32"
+      ],
+      "gold_passage": "T. H. Ngo, Y. Chen, M. Seo, N. Matsushiro, and W. Xiong. Quantitative analysis of facial paralysis based on three-dimensional features. In _2016 IEEE International Conference on Image Processing (ICIP)_ , 2016.",
+      "chunk_text": "Riek. Performing facial expression synthesis on robot faces: A real-time software system. _In Proceedings of the 4th International AISB Symposium on New Frontiers in HumanRobot Interaction, AISB_ , 2015. - [30] P. Morton. Creating a laboratory that simulates the critical care environment. _Critical Care Nursing, 16(6), 7681. National Association for Associate Degree Nursing_ , 1995. - [31] T. H. Ngo, Y. Chen, M. Seo, N. Matsushiro, and W. Xiong. Quantitative analysis of facial paralysis based on three-dimensional features. In _2016 IEEE International Conference on Image Processing (ICIP)_ , 2016. - [32] T.",
+      "verified": true
+    },
+    {
+      "id": "q031",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": 8,
+      "question": "In what year was the IEEE International Conference on Automatic Face Gesture Recognition featuring Duncan's work held?",
+      "answerable": true,
+      "gold_answer": "The conference was held in 2018.",
+      "gold_chunk_ids": [
+        "1b662ff4601e46868024184a09910280_26"
+      ],
+      "gold_passage": "Duncan. Symmetric shape morphing for 3d face and head modelling. In _2018 13th IEEE International Conference on Automatic Face Gesture Recognition (FG 2018)_ , 2018.",
+      "chunk_text": "Duncan. Symmetric shape morphing for 3d face and head modelling. In _2018 13th IEEE International Conference on Automatic Face Gesture Recognition (FG 2018)_ , 2018. - [16] A.",
+      "verified": true
+    },
+    {
+      "id": "q032",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": 1,
+      "question": "What does FP stand for in the context of facial movement?",
+      "answerable": true,
+      "gold_answer": "FP stands for facial paralysis, which is the inability to move one's facial muscles on the affected side of the face.",
+      "gold_chunk_ids": [
+        "1b662ff4601e46868024184a09910280_2"
+      ],
+      "gold_passage": "FP is the inability to move one’s facial muscles on the affected side of the face, leading to asymmetric facial expressions [7].",
+      "chunk_text": "Our results suggest that our BP model is realistic, and comparable to the expressions of people with BP. Thus, this work has the potential to provide a practical training tool for clinical learners to better understand the expressions of people with BP. Our work can also help researchers in the facial recognition community to explore new methods for asymmetric facial expression analysis and synthesis.** \n\n## I. INTRODUCTION \n\nEvery year, 22 million people experience stroke, Parkinson’s disease, Moebius syndrome, and Bell’s Palsy (BP) [1], [23], [39], which can cause facial paralysis (FP). FP is the inability to move one’s facial muscles on the affected side of the face, leading to asymmetric facial expressions [7]. The quality of social interaction that people with asymmetric facial expressions experience can be poor due to others who have difficulty understanding their emotions [10]. Studies show observers perceive the emotions of a person with FP differently from their actual emotional states [36]. For example, people with severe FP are perceived as less happy than people with mild FP [11]. For people with Parkinson’s disease, observers may mistake expressions of happiness, as signifying depression or deception [3], [37]. In clinical contexts, these misperceptions can lead to poor care delivery. Healthcare providers frequently have negatively biased impressions of patients with facial nerve paralysis [38], which may adversely affect the quality of care they receive [34], [35]. If a patient and a healthcare provider do not communicate effectively, there is a higher chance that their treatment will be unsuccessful [3], [36]. Therefore, new training tools which enable clinical learners to practice their interaction with FP patients may result in improved care for people with FP, and also improve how clinicians calibrate their perception of asymmetric expressions. 978-1-7281-0089-0/19/$31.00 _⃝_ c 2019 IEEE \n\nVirtual and robotic patient simulators are one of the most commonly used training tools in clinical education. They provide clinical learners with a low-risk, high-fidelity learning environment to practice their procedural and communication skills [30]. Robotic patient simulators (RPS), in particular, can convey realistic, immersive training experiences for learners. They are lifelike, patient-sized humanoid robots that can simulate human physiological responses. Research suggests that using these simulators may reduce preventable medical errors, which cause approximately 400,000 deaths per year in the US hospitals alone [20], [2]. However, current commercial simulators suffer from a major design flaw: they completely lack facial expressions (see Figure 1). Our team has created expressive virtual and robot patient simulators, which show promise as an important clinical education tool [33], [2], [28], [27]. The development of these simulators was based on the assumption that human faces are structurally symmetric. However, due to the large number of people affected by FP, it is also important to explore the synthesis of asymmetric facial expressions in these contexts. To our knowledge, FP patient simulators have not been explored in this way. Employing simulators in this way may help providers avoid forming biased impressions, improve clinical communication, and, therefore, improve care delivery for people with FP. In this paper, we introduce the concept of using masked synthesis on patient simulators in order to model asymmetric facial expressions, situated within a clinical education context. Masks are computational models derived from recognized expressions of real people with FP. Masked synthesis is a process of using pre-built masks based on the face of a person with FP, and overlaying it on the stream of standard performance driven synthesis to recreate the asymmetric facial expressions [27]. The longitudinal goal of our research is to build accurate models of people with asymmetric facial expressions, and to help support clinical engagement with people who have FP. The contributions of this paper are twofold. First, we present a novel algorithm to build accurate computational models (masks) of people with BP that are constructible in real time (See Section III) . Second, we applied the algorithm to synthesize BP on virtual patients, and found that clinicians perceive it to be realistic and comparable to humans with BP (See Sections IV and V). This work is important for the greater affective computing and patient simulation communities because it allows researchers to explore new methods for synthesizing facial expressions. Moreover, by leveraging the BP patient simulator approach presented in this paper, clinical learners may \n\n",
+      "verified": true
+    },
+    {
+      "id": "q033",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": 3,
+      "question": "Where can the context for performing masked synthesis be executed?",
+      "answerable": true,
+      "gold_answer": "This can be performed on either a virtual or robotic patient simulator.",
+      "gold_chunk_ids": [
+        "1b662ff4601e46868024184a09910280_7"
+      ],
+      "gold_passage": "This can be performed on either a virtual or robotic patient simulator.",
+      "chunk_text": "2. The context for performing masked synthesis. This can be performed on either a virtual or robotic patient simulator. synthesized expressions in comparison to actual patients (See Section IV). source videos and label the ones that the face tracker can accurately track. We only included the well-tracked videos in our work.",
+      "verified": true
+    },
+    {
+      "id": "q034",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": 7,
+      "question": "Which organization published the 2002 document referenced in chunk 21?",
+      "answerable": true,
+      "gold_answer": "The World Health Organization published the document in 2002.",
+      "gold_chunk_ids": [
+        "1b662ff4601e46868024184a09910280_21"
+      ],
+      "gold_passage": "World Health Organization, 2002.",
+      "chunk_text": "World Health Organization, 2002. > [2] Using facially expressive robots to calibrate clinical pain perception. In _Proceedings of the 2017 ACM/IEEE International Conference on Human-Robot Interaction_ , 2017. ",
+      "verified": true
+    },
+    {
+      "id": "q035",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": null,
+      "question": "What is the exact age distribution of the patients who contributed source videos for this study?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q037",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": null,
+      "question": "What precise date did Maryam Moosaei begin her research on idiopathic facial paralysis?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q038",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": null,
+      "question": "How much faster is the ROS module's real-time synthesis compared to offline rendering methods?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q039",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": null,
+      "question": "What specific hospital institutional review board approved the collection of video data for this project?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q040",
+      "paper_id": "synthesizing",
+      "document_id": "1b662ff4601e46868024184a09910280",
+      "page_number": null,
+      "question": "What is the exact percentage difference in expression recognition accuracy between laypersons and clinicians?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q041",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": 41,
+      "question": "What library do you need to install first to interact with the LLM service?",
+      "answerable": true,
+      "gold_answer": "You need to install the openai library.",
+      "gold_chunk_ids": [
+        "d5fca2942787460db31213346aac5018_80"
+      ],
+      "gold_passage": "To do this, youʼll first need to install the `openai` library:",
+      "chunk_text": "##### Connect to an LLM Service \n\nAs you know, <u>youʼre going to use the car reviews as context to an</u> \n\n🐍 LLM. This means that youʼll **Become a Python Expert:** Start your free trial ask the LLM a question like → _How would you summarize the most common complaints from negative car reviews?_ , and youʼll provide relevant reviews to help the LLM answer this question. To do this, youʼll first need to install the `openai` library: \n\nShell \n\n```\n(venv)$ python-mpipinstallopenai\n```\n\nYou need an API key to interact with the models in the `openai` library, and you can check out this tutorial to help you get set up. Once you have your API key, you can store it as an environment variable or add it to a configuration file like this JSON file that you could name `config.json` : \n\nJSON `config.json { \"openai-secret-key\": \"<your-api-key>\" }` \n\nTo make sure your API works and everything is running properly, you can run the following code, which will ask the LLM a question _without_ considering any of the documents in your ChromaDB collection: \n\nPython \n\n```\n>>> importos\n>>> importjson\n>>> importopenai\n>>> os.environ[\"TOKENIZERS_PARALLELISM\"]=\"false\"\n>>> withopen(\"config.json\",mode=\"r\")asjson_file:\n... config_data=json.load(json_file)\n...",
+      "verified": true
+    },
+    {
+      "id": "q042",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": 43,
+      "question": "What role does the user assume in the context prompt for the car reviews?",
+      "answerable": true,
+      "gold_answer": "The user assumes the role of a customer success employee at a large car dealership.",
+      "gold_chunk_ids": [
+        "d5fca2942787460db31213346aac5018_85"
+      ],
+      "gold_passage": "You are a customer success employee at a large\n...",
+      "chunk_text": ">>> openai.api_key=config_data.get(\"openai-secret-key\")\n>>> client=chromadb.PersistentClient(CHROMA_PATH)\n>>> embedding_func=embedding_functions.SentenceTransform\n... model_name=EMBEDDING_FUNC_NAME\n... )\n```\n\n```\n>>> collection=client.get_collection(\n... name=COLLECTION_NAME,embedding_function=embedding\n... )\n>>> context=\"\"\"\n... You are a customer success employee at a large\n... car dealership. Use the following car reviews\n... to answer questions: {}\n... \"\"\"\n>>> question=\"\"\"\n... What's the key to great customer satisfaction\n```\n\n",
+      "verified": true
+    },
+    {
+      "id": "q043",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": 23,
+      "question": "What type of open-source vector database is ChromaDB?",
+      "answerable": true,
+      "gold_answer": "ChromaDB is an open-source vector database.",
+      "gold_chunk_ids": [
+        "d5fca2942787460db31213346aac5018_42"
+      ],
+      "gold_passage": "ChromaDB is an open-source vector database",
+      "chunk_text": "**Storage location** : With any kind of database, you need a place to \n\nstore the data. Vector databases can store embeddings and \n\n- ~~metadata both in memory and on disk. Keeping data in memory~~ \n\n- 🐍 **Become a Python Expert:** Start your free trial → allows for faster reads and writes, while writing to disk is \n\nimportant for persistent storage. **CRUD operations** : Most vector databases support create, read, update, and delete (CRUD) operations. This means you can maintain and interact with data like you would in a relational database. Thereʼs a whole lot more detail and complexity that you could explore with vector databases, but these core concepts should be enough to get you going. Next up, youʼll get your hands dirty with ChromaDB, one of the most popular and user-friendly vector databases around. ##### Meet ChromaDB for LLM Applications \n\nChromaDB is an open-source vector database designed specifically for LLM applications. ChromaDB offers you both a user-friendly API and impressive performance, making it a great choice for many embedding applications. To get started, activate your virtual environment and run the following command: \n\nShell \n\n```\n(venv)$ python-mpipinstallchromadb\n```\n\nIf you have any issues installing ChromaDB, take a look at the troubleshooting guide for help. Because you have a grasp on vectors and embeddings, and you understand the motivation behind vector databases, the best way to get started is with an example.",
+      "verified": true
+    },
+    {
+      "id": "q044",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": 33,
+      "question": "What profession do you pretend to have when using ChromaDB to provide context to ChatGPT?",
+      "answerable": true,
+      "gold_answer": "You pretend to be a data scientist who works for a large car dealership.",
+      "gold_chunk_ids": [
+        "d5fca2942787460db31213346aac5018_64"
+      ],
+      "gold_passage": "To set the scene, youʼre a data scientist who works for a large car dealership.",
+      "chunk_text": "see ChromaDB shine while you embed and query over thousands of <u><mark>2</mark></u> real-world documents! 🐍 **Become a Python Expert:** Start your free trial → \n\nrealpython.com \n\nRemove ads \n\n#### **Practical Example: Add Context for a Large Language Model (LLM)** \n\nVector databases are capable of storing all types of embeddings, such as text, audio, and images. However, as youʼve learned, ChromaDB was initially designed with text embeddings in mind, and itʼs most often used to build LLM applications. In this section, youʼll get hands-on experience using ChromaDB to provide context to OpenAIʼs ChatGPT LLM. To set the scene, youʼre a data scientist who works for a large car dealership.",
+      "verified": true
+    },
+    {
+      "id": "q045",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": 9,
+      "question": "What serves as the bedrock for many vector similarity metrics?",
+      "answerable": true,
+      "gold_answer": "The dot product serves as the bedrock for many vector similarity metrics.",
+      "gold_chunk_ids": [
+        "d5fca2942787460db31213346aac5018_14"
+      ],
+      "gold_passage": "measurement lies in the dot product, which serves as the bedrockfor many vector similarity metrics.",
+      "chunk_text": "<u><mark>2</mark></u> measurement lies in the dot product, which serves as the bedrockfor many vector similarity metrics. 🐍 One issue with the dot product, when used in isolation, is that it can **Become a Python Expert:** Start your free trial → take on any value and is therefore difficult to interpret in absolute terms. For example, if you know only that the dot product between two vectors is -3, then itʼs unclear what that means without more context.",
+      "verified": true
+    },
+    {
+      "id": "q046",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": 44,
+      "question": "Which OpenAI model is used to create good review summaries?",
+      "answerable": true,
+      "gold_answer": "The model used is gpt-3.5-turbo.",
+      "gold_chunk_ids": [
+        "d5fca2942787460db31213346aac5018_86"
+      ],
+      "gold_passage": "model=\"gpt-3.5-turbo\",",
+      "chunk_text": "```\n... based on detailed positive reviews? ```\n\n```\n... \"\"\"\n```\n\n🐍 `>>>` **Become a Python Expert:** `good_reviews = collection` Start your free trial `.query(` → `... query_texts=[question], ... n_results=10, ... include=[\"documents\"], ... where={\"Rating\": {\"$gte\": 3}}, ... )` \n\n```\n>>> reviews_str=\",\".join(good_reviews[\"documents\"][0])\n```\n\n```\n>>> good_review_summaries=openai.ChatCompletion.create(\n... model=\"gpt-3.5-turbo\",\n...",
+      "verified": true
+    },
+    {
+      "id": "q047",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": 29,
+      "question": "What is the genre metadata associated with the search result ID id2?",
+      "answerable": true,
+      "gold_answer": "The genre metadata associated with id2 is science.",
+      "gold_chunk_ids": [
+        "d5fca2942787460db31213346aac5018_57"
+      ],
+      "gold_passage": "{\n 'ids': [['id2']],\n 'distances': [[0.7625819917739272]],\n 'metadatas': [[{'genre': 'science'}]],\n 'embeddings': None,",
+      "chunk_text": "The success of a semantic search is somewhat subjective, and you or your stakeholders might not agree on the quality of the results. If there are no relevant documents in your collection for a given query, or your embedding algorithm wasnʼt trained on the right or enough data, then your results might be poor. Itʼs up to you to understand your application, your stakeholdersʼ expectations, and the limitations of your embedding algorithm and document collection. Another awesome feature of ChromaDB is the ability to filter queries on metadata. To motivate this, suppose you want to find the single document thatʼs most related to music history. You might run this query: \n\nPython \n\n```\n>>> collection.query(\n... query_texts=[\"Teach me about music history\"],\n... n_results=1\n... )\n{\n 'ids': [['id2']],\n 'distances': [[0.7625819917739272]],\n 'metadatas': [[{'genre': 'science'}]],\n 'embeddings': None,\n```\n\n\n\n",
+      "verified": true
+    },
+    {
+      "id": "q048",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": 25,
+      "question": "Which famous scientist's theory of relativity is mentioned in the document snippets?",
+      "answerable": true,
+      "gold_answer": "Einstein's theory of relativity is mentioned.",
+      "gold_chunk_ids": [
+        "d5fca2942787460db31213346aac5018_47"
+      ],
+      "gold_passage": "\"Einstein's theory of relativity revolutionized our understanding of space and time.\"",
+      "chunk_text": "\"Exploring the beautiful beaches and vibrant cultu ... \"Einstein's theory of relativity revolutionized ou ... \"Traditional Italian pizza is famous for its thin ... \"The American Revolution had a profound impact on ... \"Regular exercise and a balanced diet are essentia ... \"Leonardo da Vinci's Mona Lisa is considered one o ... \"Climate change poses a significant threat to the ... \"Startup companies often face challenges in securi ... \"Beethoven's Symphony No.",
+      "verified": true
+    },
+    {
+      "id": "q049",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": 42,
+      "question": "Which environment variable is set to \"false\" to suppress a warning related to huggingface tokenizers?",
+      "answerable": true,
+      "gold_answer": "TOKENIZERS_PARALLELISM is set to \"false\".",
+      "gold_chunk_ids": [
+        "d5fca2942787460db31213346aac5018_83"
+      ],
+      "gold_passage": "and set the `TOKENIZERS_PARALLELISM` environment variable to `",
+      "chunk_text": "n=1, ... )` \n\n```\n>>> print(chat_response[\"choices\"][0][\"message\"][\"content\"\nThe key to great customer satisfaction is providing except\nservice. This involves understanding and anticipating the\nbeing responsive and attentive to their inquiries and conc\nabove and beyond to exceed their expectations. Building st\nwith customers, being knowledgeable about the products and\nand consistently delivering a positive and personalized ex\ncrucial. Additionally, actively seeking feedback and conti\nbased on customer input is essential for maintaining high\nsatisfaction. ```\n\nIn this block, you import `os` , `json` , and `openai` and set the `TOKENIZERS_PARALLELISM` environment variable to `\"false\"` . Setting this environment variable to `\"false\"` will suppress a warning related to huggingface tokenizers. You then load the JSON object that stores your OpenAI API key, set the `api_key` variable in the `openai` module, and make a request to the `gpt-3.5-turbo` LLM with content and user messages. The context message, _You are a customer success employee at a large car dealership_ , helps set the behavior of the LLM so that its responses are more likely to have a desired tone. This type of message is also sometimes called a role prompt. The user message, _Whatʼs the key to great customer satisfaction?_ , is the actual question or task that you want the LLM to respond to. Improve Your Python with Python Tricks realpython.com \n\n\n\nRemove ads \n\n",
+      "verified": true
+    },
+    {
+      "id": "q050",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": 20,
+      "question": "Why is the cosine similarity between 'The canine barked loudly' and 'He ate a lot of pizza' low?",
+      "answerable": true,
+      "gold_answer": "The cosine similarity is low because the sentences are unrelated to each other.",
+      "gold_chunk_ids": [
+        "d5fca2942787460db31213346aac5018_36"
+      ],
+      "gold_passage": "As you might expect, the cosine similarity between _The canine_ \n\n_barked loudly_ and _He ate a lot of pizza_ is low because the \n\n~~sentences are unrelated to each other.~~",
+      "chunk_text": "As you might expect, the cosine similarity between _The canine_ \n\n_barked loudly_ and _He ate a lot of pizza_ is low because the \n\n~~sentences are unrelated to each other.~~ 🐍 **Become a Python Expert:** Start your free trial → \n\nThis example, while straightforward, illustrates a powerful idea that underpins vector databases. That is, you can take a collection of unstructured objects, compute and store their embeddings, and then compare these embeddings to one another or to new embeddings.",
+      "verified": true
+    },
+    {
+      "id": "q051",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": 23,
+      "question": "How many documents are stored to search over in this example?",
+      "answerable": true,
+      "gold_answer": "Ten documents are stored to search over in this example.",
+      "gold_chunk_ids": [
+        "d5fca2942787460db31213346aac5018_43"
+      ],
+      "gold_passage": "For this example, youʼll store ten documents to search over.",
+      "chunk_text": "For this example, youʼll store ten documents to search over. To illustrate the power of embeddings and semantic search, each document covers a different topic, and \n\n",
+      "verified": true
+    },
+    {
+      "id": "q052",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": 16,
+      "question": "What is the approximate cosine similarity between the 'delicious' and 'apple' embeddings?",
+      "answerable": true,
+      "gold_answer": "The moderate cosine similarity is near 0.53.",
+      "gold_chunk_ids": [
+        "d5fca2942787460db31213346aac5018_28"
+      ],
+      "gold_passage": "The _delicious_ and _apple_ embeddings have a moderate cosine similarity near 0.53.",
+      "chunk_text": "<u><mark>2</mark></u> The similarity. This is likely because cats and dogs are common _cat_ and _dog_ embeddings have a relatively high cosine \n\n- ~~house pets, and you can find the word~~ _~~dog~~_ ~~close to the word~~ _~~cat~~_ \n\n- 🐍 **Become a Python Expert:** Start your free trial → in English texts. - The _delicious_ and _tasty_ embeddings also have a high cosine similarity because they have almost the same meaning. However, unlike the _dog_ and _cat_ embeddings, _delicious_ and _tasty_ have similar word embeddings because you can use them interchangeably. - The _delicious_ and _apple_ embeddings have a moderate cosine similarity near 0.53. This is because _delicious_ is a commonly used adjective to describe an apple. The reason that the cosine similarity isnʼt higher in this case may be because _apple_ and _delicious_ arenʼt always used in the same context. The word _delicious_ can describe any food, not just apples. - The _truck_ and _delicious_ embeddings have a cosine similarity close to 0.",
+      "verified": true
+    },
+    {
+      "id": "q053",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": 16,
+      "question": "Which words are noted as not commonly appearing in the same context?",
+      "answerable": true,
+      "gold_answer": "Truck and delicious are noted as not commonly appearing in the same context.",
+      "gold_chunk_ids": [
+        "d5fca2942787460db31213346aac5018_29"
+      ],
+      "gold_passage": "As you might expect, _truck_ and _delicious_ arenʼt words that commonly appear in the same context.",
+      "chunk_text": "As you might expect, _truck_ and _delicious_ arenʼt words that commonly appear in the same context. Word embeddings are great for capturing the semantic relationships between words, but what if you wanted to take things to the next level and analyze the similarity between sentences or documents? It turns out you accomplish this with text embeddings, and these are the kinds of embeddings that youʼll most often store in vector databases. More on that in the next section. Learn Python Programming, By Example \n\nrealpython.com \n\nRemove ads \n\n##### Text Embeddings \n\nText embeddings encode information about sentences and documents, not just individual words, into vectors. This allows you \n\n",
+      "verified": true
+    },
+    {
+      "id": "q054",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": 17,
+      "question": "Which Python library is mentioned as one of the best tools for this purpose?",
+      "answerable": true,
+      "gold_answer": "SentenceTransformers",
+      "gold_chunk_ids": [
+        "d5fca2942787460db31213346aac5018_31"
+      ],
+      "gold_passage": "The SentenceTransformers library in Python is one of the best tools for this.",
+      "chunk_text": "These models vary in size, but theyʼre all typically trained on a large corpus of text, enabling them to pick up on complex semantic relationships. The SentenceTransformers library in Python is one of the best tools for this. You can install `sentencetransformers` with the following command: \n\nShell \n\n```\n(venv)$ python-mpipinstallsentence-transformers\n```\n\nGenerating text embeddings with SentenceTransformers is just as straightforward as using word vectors in spaCy. Hereʼs an example to get you started: \n\n###### Python \n\n\n\n```\n>>> fromsentence_transformersimportSentenceTransformer\n```\n\n```\n>>> model=SentenceTransformer(\"all-MiniLM-L6-v2\")\n>>> texts=[\n```\n\n",
+      "verified": true
+    },
+    {
+      "id": "q055",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": null,
+      "question": "What exact date was ChromaDB initially released to the public?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q056",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": null,
+      "question": "How many total parameters does the gpt-3.5-turbo model have?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q057",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": null,
+      "question": "What is the exact memory footprint in megabytes of a stored vector in ChromaDB?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q059",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": null,
+      "question": "What is the comparison in query speed between ChromaDB and Pinecone?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q060",
+      "paper_id": "embeddings",
+      "document_id": "d5fca2942787460db31213346aac5018",
+      "page_number": null,
+      "question": "How many negative car reviews were analyzed in the practical example?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q061",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": 2,
+      "question": "Approximately how many women in the United States are estimated to have an eating disorder?",
+      "answerable": true,
+      "gold_answer": "It is estimated that 20 million women in the United States have an eating disorder.",
+      "gold_chunk_ids": [
+        "ed-eikey-reddy_3"
+      ],
+      "gold_passage": "While it is estimated that 20 million women in the United States have an eating disorder, many more have unhealthy eating behaviors or may be undiagnosed [33,48].",
+      "chunk_text": "**Self-tracking Mental Health** \n\n**CHI 2017, May 6–11, 2017, Denver, CO, USA** \n\ndepending on where users are in their health “journey”. This should be of growing interest to the HCI community because viewing technology as just good or bad neglects the larger picture of how technology use changes depending on user needs. Specifically, our study shows women with eating disorders reflect on and use apps differently as they go through their eating disorder journey. Our research has implications for the design of more health-focused apps. ## **BACKGROUND** \n\n## **Eating Disorders** \n\nWhile it is estimated that 20 million women in the United States have an eating disorder, many more have unhealthy eating behaviors or may be undiagnosed [33,48].",
+      "verified": true
+    },
+    {
+      "id": "q062",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": 12,
+      "question": "In what year was the CSCW paper by Jessica Pater and colleagues published?",
+      "answerable": true,
+      "gold_answer": "The CSCW paper by Jessica Pater and colleagues was published in 2016.",
+      "gold_chunk_ids": [
+        "ed-eikey-reddy_42"
+      ],
+      "gold_passage": "30. Jessica Pater, Oliver Haimson, Nazanin Andalibi, and Elizabeth D Mynatt. 2016.",
+      "chunk_text": "https://doi.org/10.1145/2559206.2580933 \n\n30. Jessica Pater, Oliver Haimson, Nazanin Andalibi, and Elizabeth D Mynatt. 2016. “Hunger hurts but starving works:” characterzing the presentation of eating disorders online. In _CSCW_ , 1–16. https://doi.org/10.1145/2818048.2820030 \n\n31. Richard M. Perloff.",
+      "verified": true
+    },
+    {
+      "id": "q063",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": 11,
+      "question": "Who authored the work titled 'Recovery and Maintenance: How Women with Eating Disorders Use Instagram'?",
+      "answerable": true,
+      "gold_answer": "Elizabeth V Eikey and Kayla M Booth authored the work.",
+      "gold_chunk_ids": [
+        "ed-eikey-reddy_35"
+      ],
+      "gold_passage": "13. Elizabeth V Eikey and Kayla M Booth. Recovery and Maintenance: How Women with Eating Disorders Use Instagram.",
+      "chunk_text": "2015. Research Review: What we have learned about the causes of eating disorders - A synthesis of sociocultural, psychological, and biological research. _Journal of Child Psychology and Psychiatry and Allied Disciplines_ 56, 11: 1141–1164. https://doi.org/10.1111/jcpp.12441 \n\n13. Elizabeth V Eikey and Kayla M Booth. Recovery and Maintenance: How Women with Eating Disorders Use Instagram. In _iConference_ , 1–12. 14. D. Eisenberg, E.J. Nicklett, K. Roeder, and N.E. Kirz.",
+      "verified": true
+    },
+    {
+      "id": "q064",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": 3,
+      "question": "How much financial compensation did each study participant receive?",
+      "answerable": true,
+      "gold_answer": "Each participant was compensated $25.",
+      "gold_chunk_ids": [
+        "ed-eikey-reddy_8"
+      ],
+      "gold_passage": "Each participant was compensated $25.",
+      "chunk_text": "Each participant was compensated $25. ## **Data Collection Sessions** \n\nThe first author conducted all data collection sessions. Each session consisted of a survey, a think-aloud exercise, and a semi-structured interview. Through the survey, we obtained demographic information as well as history and status of their eating disorders. For the think-aloud exercise, we asked \n\nparticipants to go through 3 tasks: (1) setting goals, (2) viewing progress visualizations, and (3) using social and community features. After the think-aloud exercise, we moved into the interview portion of the study, which focused more on their perceptions of the app and technology use in general. The think-aloud exercises were video recorded. The entire discussion was audio recorded; thus, transcriptions represent both think-alouds and interviews. Each session took anywhere between 40 minutes and 1 hour and 45 minutes. We conducted a total of 16 sessions because we saw repetitive themes in participants’ responses (i.e., data saturation) [25]. ## **Analysis** \n\nThe audio files from the data collection sessions were transcribed into electronic format (approximately 278 pages). This was appropriate because the goal was “to analyze the content of communication” to understand the participant’s experience (p. 2937) [50]. Then we used thematic analysis to identify themes across the data set [5]. As participants explained their use over time, we noticed a lot of discussions about “before” and “after”, so we first grouped discussions according to users’ descriptions of when they first started to use the app and then after they changed their use/stopped using the app. We then developed initial codes, searched for themes, and reviewed and grouped them together, which led to the final themes. ## **FINDINGS** \n\nWe first present information about our participants. Then we discuss how their app use changed over time. Finally, we provide quotations from participants that exemplify their experiences.",
+      "verified": true
+    },
+    {
+      "id": "q065",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": 8,
+      "question": "What alternative method did the user mention using after erasing the app?",
+      "answerable": true,
+      "gold_answer": "After erasing the app, the user would write down information on a piece of paper.",
+      "gold_chunk_ids": [
+        "ed-eikey-reddy_22"
+      ],
+      "gold_passage": "Then I would cheat a little bit, like I would remember everything. So I would write down on a paper.",
+      "chunk_text": "Nothing should drive me nuts, like food. So that's when I said, ‘I'm going to erase it [the app], I'll be fine.’ Then I would cheat a little bit, like I would remember everything. So I would write down on a paper.",
+      "verified": true
+    },
+    {
+      "id": "q066",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": 3,
+      "question": "What added component do weight loss apps have regarding eating less and exercising?",
+      "answerable": true,
+      "gold_answer": "Weight loss apps provide an added component of 'rewarding' users for eating less and exercising.",
+      "gold_chunk_ids": [
+        "ed-eikey-reddy_6"
+      ],
+      "gold_passage": "They also provide users with precise values for food and exercise and visualizations of weight loss and calories consumed/burned with an added component of the app “rewarding” them for eating less, exercising",
+      "chunk_text": "**Self-tracking Mental Health** \n\n**CHI 2017, May 6–11, 2017, Denver, CO, USA** \n\nThese apps can be useful weight loss tools [19,38], but they may also trigger unhealthy eating and exercise behaviors by creating a dependence on logging food, exercise, and weight. Tan et al. [44] found that users felt weight loss and fitness apps could be both helpful and harmful for eating disorder recovery but did not elaborate further. Prior to weight loss apps, some people (including those with eating disorders) tracked their diet and exercise on paper. While this can still negatively impact eating disorder behaviors, weight loss apps are more personalized, discreet, mobile, and quicker to use. They also provide users with precise values for food and exercise and visualizations of weight loss and calories consumed/burned with an added component of the app “rewarding” them for eating less, exercising more, and losing weight. Recently, some HCI researchers have been challenging the narrative that quantifying behaviors and logging is always positive or appropriate. For example, Cordeiro et al. [11] considered the use and problematic aspects of food journaling for a general population, where the focus is to encourage logging. Similarly, Cordeiro et al.",
+      "verified": true
+    },
+    {
+      "id": "q067",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": 7,
+      "question": "According to the quoted participant, what did the app teach users if they went under their calorie target?",
+      "answerable": true,
+      "gold_answer": "The app taught users that going under meant they succeeded and would lose weight.",
+      "gold_chunk_ids": [
+        "ed-eikey-reddy_18"
+      ],
+      "gold_passage": "_app] taught you that if you went over, you didn't succeed that day. But if you went under, then congrats, you're going to lose weight!",
+      "chunk_text": "**Self-tracking Mental Health** \n\n**CHI 2017, May 6–11, 2017, Denver, CO, USA** \n\n_app] taught you that if you went over, you didn't succeed that day. But if you went under, then congrats, you're going to lose weight!",
+      "verified": true
+    },
+    {
+      "id": "q068",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": 12,
+      "question": "Which age range of women was studied in the 2009 research by Reba-Harrelson and colleagues?",
+      "answerable": true,
+      "gold_answer": "The study examined women ages 25-45.",
+      "gold_chunk_ids": [
+        "ed-eikey-reddy_44"
+      ],
+      "gold_passage": "Patterns and prevalence of disordered eating and weight control behaviors in women ages 25-45.",
+      "chunk_text": "L. Reba-Harrelson, A. Von Holle, R. M. Hamer, R. Swann, M. L. Reyes, and Cynthia M. Bulik. 2009. Patterns and prevalence of disordered eating and weight control behaviors in women ages 25-45. _Eating and Weight Disorders_ 14, 4. https://doi.org/10.1007/BF03325116 \n\n34. Mark F Reinking, Laura E Alexander, and St Louis. 2005. Prevalence of Disordered-Eating Behaviors Athletes and Nonathletes. _Journal of Athletic Training_ 40, 1: 47–51. 35. John Rooksby, Mattias Rost, Alistair Morrison, and Matthew Chalmers. 2015. Pass the ball: Enforced turntaking in activity tracking. In _CHI ’15_ , 2417–2426.",
+      "verified": true
+    },
+    {
+      "id": "q069",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": 9,
+      "question": "Why did participants often feel the need to continue using weight loss apps despite wanting to support their recovery?",
+      "answerable": true,
+      "gold_answer": "Participants felt the need to continue using weight loss apps to help them reach athletic and fitness goals or to relieve anxiety around food and weight.",
+      "gold_chunk_ids": [
+        "ed-eikey-reddy_25"
+      ],
+      "gold_passage": "While participants were interested in supporting their recovery, they often felt the need to continue to use weight loss apps either to help them reach athletic and fitness goals or to relieve anxiety around food and weight.",
+      "chunk_text": "So, it's hard for someone to have an app like that whenever you're like that. It consumes you… I literally got anxiety, so I had to get it back… I just want to hit everything correctly.” [U14]_ \n\nWhile participants were interested in supporting their recovery, they often felt the need to continue to use weight loss apps either to help them reach athletic and fitness goals or to relieve anxiety around food and weight. ## **DISCUSSION** \n\nOur findings highlight two sides to weight loss apps, troubling the binary view of technology. On one hand, they can exacerbate and contribute to eating disorders. On the other hand, users use apps for eating disorder recovery. We further discuss how our findings trouble the binary view of technology and then provide insights from our study that are useful for designing more health-focused apps and technologies in the future. ## **Troubling the Binary View of Technology** \n\nTypically, studies talk about technology as either a negative influence or a positive one. For example, from the sociocultural perspective, technology negatively impacts body image and eating disorder behaviors while much HCI research views weight loss apps as beneficial to users. Our findings show that weight loss apps can be both negative and positive. In line with the sociocultural perspective, there are aspects of weight loss apps that contribute to and exacerbate eating disorder behaviors, such as the heavy focus on numbers, which fuels obsessive logging, makes users want to be exact, changes the relationship with food, and allows them to manipulate the app to lose more weight; and calorie visualizations, which make users feel rewarded for eating under and guilty for eating over their budget and contribute to their need to exercise to compensate for calorie consumption. Therefore, some users, especially those who are still struggling with eating disorder behaviors and poor body image, can easily be triggered by using weight loss apps. In the right mindset though, users who are trying to add more calories into their diet or focus on nutrition may find it helpful to track their foods and alleviate anxiety around weight gain. As this study demonstrates, focusing on a binary view of technology is problematic because technology is neither inherently good nor bad. Thus, the context around technology use is crucial in understanding users’ needs and the effects of using health technology, particularly when talking about eating disorders. While many users believe weight loss apps can be problematic for those with eating disorders, many stated the effects of the app depend a lot of how users use them and users’ own mentalities, attitudes, and motivations during use. Users go through stages of use and report both positive and negative effects of the app at these various stages. As users reflect back on their journey, they talk a great deal about the negative effects of the app during the early stages of use. However, when they first began using the app, they often did not realize their behaviors were indicative of an eating disorder and even found the app helpful. Users then often begin to realize their behaviors are unhealthy. Sometimes users continue using the app to restrict calories or “erase” calories. However, some decide to make a change to be healthier or focus on eating disorder recovery. Users are motivated to make a change due to personal reasons, such as realizing the health implications of their eating disorder (e.g., having a low heart rate, infertility). Sometimes parents discover their daughter has an eating disorder, and they intervene by making her see a professional, ceasing use of the app, or controlling her meals and exercise. Other times, users make a change because of the social dynamics in college, which often center on food (e.g., going out to eat, eating at the dining commons, going to parties, etc.). In order to participate in the “typical” college lifestyle and maintain friendships, users decide to stop using the app, use it less frequently, or use it differently (i.e., changing calorie budget). Unfortunately, because of the way in which weight loss apps are designed and the nature of eating disorders, users sometimes revert to old habits of unhealthy eating and exercising or begin using the app when they feel it is not healthy for them. This reflects users’ journey of not only how they used weight loss apps, but also how they perceived them in relation to their eating disorder. ## **Weight Loss App Design** \n\nAlthough weight loss apps can be used in both positive and negative ways, there are certain aspects of weight loss app design that need to be reconsidered in order to focus more on promoting health. This study highlights ways weight loss apps may unintentionally promote unhealthy habits or lead to negative emotions. For instance, we found users manipulate the app to avoid negative emotions, such as guilt, when they exceed their calorie budget, which is in line with Cordeiro et al.’s [11] findings about food journaling and negative nudges. When users exceed their calorie allotment, that number turns red. This happens regardless if the user exceeds their allotment by 1 or 1000 calories. Many participants talked about how seeing this number displayed and how “seeing the red” made them feel anxious and guilty. In order to alleviate these feelings, participants would either exercise to “get back in the green” or not log when they knew they would exceed their budget.",
+      "verified": true
+    },
+    {
+      "id": "q070",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": 10,
+      "question": "What type of foods do users with eating disorders eat repetitively because of the awareness created around calories?",
+      "answerable": true,
+      "gold_answer": "Users with eating disorders eat \"safe\" foods repetitively because of the awareness created around calories.",
+      "gold_chunk_ids": [
+        "ed-eikey-reddy_28"
+      ],
+      "gold_passage": "[11] found users were challenged to log because of the variety of foods they eat, for users with eating disorders, such an awareness is created around calories that users eat the same types of foods repetitively because they are “safe” foods.",
+      "chunk_text": "[11], it was not as extreme. In HCI, this awareness is often viewed as a positive, but our work shows that it can promote an unhealthy relationship with food. While Cordeiro et al. [11] found users were challenged to log because of the variety of foods they eat, for users with eating disorders, such an awareness is created around calories that users eat the same types of foods repetitively because they are “safe” foods. To counteract these issues, apps should focus more on healthy behaviors like eating nutrient-rich foods and a variety of foods. This number focus is not necessarily in line with healthy lifestyle promotion, as echoed in Cordeiro et al.’s [11] findings about apps being about ease of tracking (easy to log fast food and pre-made food). Contrary to Cordeiro et al. [11] who found the eating context was a barrier to journaling, instead of not logging, users with eating disorders will preplan for or avoid social engagements or scenarios where they might be challenged to log; if they \n\ncannot preplan or avoid it, they feel anxiety, which helps to perpetuate their eating disorder. When we try to discourage users from certain behaviors, we have to make sure we’re not unintentionally encouraging negative habits.",
+      "verified": true
+    },
+    {
+      "id": "q071",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": 12,
+      "question": "What journal published the 2015 study by Marika Tiggemann and Mia Zaccardo about fitspiration imagery?",
+      "answerable": true,
+      "gold_answer": "The journal Body Image published their study.",
+      "gold_chunk_ids": [
+        "ed-eikey-reddy_47"
+      ],
+      "gold_passage": "45. Marika Tiggemann and Mia Zaccardo. 2015. “Exercise to be fit, not skinny”: The effect of fitspiration imagery on women’s body image. _Body Image_ 15: 61–67.",
+      "chunk_text": "2015. Facebook is linked to body dissatisfaction: Comparing users and non-users. _Sex Roles_ 73: 200–213. https://doi.org/10.1007/s11199-015-0517-6 \n\n43. Eric Strother, Raymond Lemberg, Stevie Chariese Stanford, and Dayton Turberville. 2012. Eating Disorders in Men: Underdiagnosed, Undertreated, and Misunderstood. _Eating Disorders_ 20, 5: 346–355. https://doi.org/10.1080/10640266.2012.715512 \n\n44. Tina Tan, Angeline Kuek, Shih Ee Goh, Ee Lian Lee, and Victor Kwok. 2016. Internet and smartphone application usage in eating disorders: A descriptive study in Singapore. _Asian Journal of Psychiatry_ 19: 50–55. https://doi.org/10.1016/j.ajp.2015.11.007 \n\n45. Marika Tiggemann and Mia Zaccardo. 2015. “Exercise to be fit, not skinny”: The effect of fitspiration imagery on women’s body image. _Body Image_ 15: 61–67. https://doi.org/10.1016/j.bodyim.2015.06.003 \n\n46. Tammy Toscos, Anne Faber, Shunying An, and Mona Praful Gandhi. 2006. Chick clique: Persuasive technology to motivate teenage girls to exercise. In _CHI ’06 Extended Abstracts_ , 1873–1878. https://doi.org/10.1145/1125451.1125805 \n\n47. Dhaval Vyas, Zachary Fitz-walter, Erica Mealy, Alessandro Soro, Jinglan Zhang, and Margot Brereton. 2015. Exploring physical activities in an employersponsored health program. In _CHI ’15 Extended Abstracts_ , 1421–1426. https://doi.org/10.1145/2702613.2732815 \n\n48. T. D. Wade, A. Keski-Rahkonen, and J. Hudson. 2011. Epidemiology of eating disorders. In _Textbook in Psychiatric Epidemiology (3rd ed.)_ (M. Tsuang). Wiley, New York, 343–360. https://doi.org/10.1002/9780470976739.ch20 \n\n49. Greg Walsh and Jennifer Golbeck. 2014. StepCity: A preliminary investigation of a personal informatics-based social game on behavior change. In _CHI ’14 Extended_ \n\n**653** \n\n",
+      "verified": true
+    },
+    {
+      "id": "q072",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": 3,
+      "question": "Why do Purpura et al. call for expanding criteria beyond BMI?",
+      "answerable": true,
+      "gold_answer": "They call for expanding criteria beyond BMI because it is not a good measure of health and explore unintended consequences.",
+      "gold_chunk_ids": [
+        "ed-eikey-reddy_7"
+      ],
+      "gold_passage": "They call for us to expand our criteria beyond BMI because it is not a good measure of health and explore unintended consequences.",
+      "chunk_text": "[10] discussed how in self-tracking, quantifying behaviors are pervasive but not always appropriate because of user goals. Purpura et al.’s [32] fictional Fit4Life is related to our work because they discussed problems of persuasive technology. They call for us to expand our criteria beyond BMI because it is not a good measure of health and explore unintended consequences. Our study directly contributes to prior HCI work. Like other researchers, we also believe the quantification of behaviors is not always appropriate but investigate the use of _existing_ self-tracking tools to understand how users’ needs are not being met. Our study looks at the issues of weight loss technologies and unintended consequences but in the context of eating disorders. ## **METHODS** \n\n## **Participants and Recruitment** \n\nTo be eligible for the study, participants (1) Had to use/have used weight loss apps, (2) Be an 18-25 year old woman, and (3) Have/had an eating disorder (symptoms related to anorexia and/or bulimia nervosa). Although eating disorders are increasing among men [43], we focused on women because they are more likely to develop eating disorders [15]. Because some people do not meet the full criteria for a specific diagnosis and because many people never seek treatment for their eating disorder, we recruited both participants who were formally diagnosed and those who were not. We posted flyers at the university and at public locations around the local town.",
+      "verified": true
+    },
+    {
+      "id": "q073",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": 13,
+      "question": "What is the exact retrieval date listed for the Nielsen report on how consumers use smartphones and wearable tech?",
+      "answerable": true,
+      "gold_answer": "The retrieval date listed is August 8, 2016.",
+      "gold_chunk_ids": [
+        "ed-eikey-reddy_49"
+      ],
+      "gold_passage": "Retrieved August 8, 2016 from http://www.nielsen.com/us/en/insights/news/2014/hackin g-health-how-consumers-use-smartphones-and-wearabletech-to-track-their-health.html",
+      "chunk_text": "2014. Hacking Health: How Consumers Use Smartphones and Wearable Tech To Track Their Health. _Nielsen_ . Retrieved August 8, 2016 from http://www.nielsen.com/us/en/insights/news/2014/hackin g-health-how-consumers-use-smartphones-and-wearabletech-to-track-their-health.html \n\n51. Elanor H. Wertheim, Susan J. Paxton, and Simone Blaney. 2009. Body image in girls. In _Body image, eating disorders, and obesity in youth: Assessment, prevention, and treatment_ (2nd ed.). American Psychological Association, Washington, D.C., 47–76. **654** \n\n",
+      "verified": true
+    },
+    {
+      "id": "q074",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": 12,
+      "question": "Who authored the 2010 book Social Psychology?",
+      "answerable": true,
+      "gold_answer": "Catherine A. Sanderson",
+      "gold_chunk_ids": [
+        "ed-eikey-reddy_45"
+      ],
+      "gold_passage": "36. Catherine A. Sanderson. 2010. _Social Psychology_ .",
+      "chunk_text": "https://doi.org/10.1145/2702123.2702577 \n\n36. Catherine A. Sanderson. 2010. _Social Psychology_ . John Wiley & Sons, Inc. https://doi.org/10.4135/9781446247198 \n\n37. C M Shisslak, M Crago, and L S Estes. 1995. The spectrum of eating disturbances. _The International_ \n\n_Journal of Eating Disorders_ 18, 3: 209–219. https://doi.org/10.1002/1098108x(199511)18:3<209::aid-eat2260180303>3.0.co;2-e \n\n38. Aaron Smith. 2015. U.S. Smartphone Use in 2015. _Pew Research Center_ , 1–7. Retrieved November 11, 2015 from http://www.pewinternet.org/2015/04/01/ussmartphone-use-in-2015/ \n\n39. Wendy Spettigue and Katherine A Henderson. 2004. Eating disorders and the role of the media. _The Canadian Child and Adolescent Psychiatry Review_ 13, 1: 16–19. 40. Katarzyna Stawarz, Anna L Cox, and Ann Blandford. 2015. Beyond self-tracking and reminders: Designing smartphone apps that support habit formation. In _CHI ’15_ , 2653–2662.",
+      "verified": true
+    },
+    {
+      "id": "q075",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": null,
+      "question": "What specific operating system (iOS or Android) was most frequently used by the study participants?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q078",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": null,
+      "question": "Which commercial weight loss app was identified as the most triggering by the participants?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q079",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": null,
+      "question": "In what specific month and year was this research paper initially submitted to CHI for review?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q080",
+      "paper_id": "ed",
+      "document_id": "ed-eikey-reddy",
+      "page_number": null,
+      "question": "How many months did the longitudinal tracking phase of the study last for each participant?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q081",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": 10,
+      "question": "What is the DOI for the 2020 paper Decipher: An Interactive Visualization Tool for Interpreting Unstructured Design Feedback from Multiple Providers?",
+      "answerable": true,
+      "gold_answer": "The DOI is 10.1145/3313831.3376380.",
+      "gold_chunk_ids": [
+        "disentangling-threads_42"
+      ],
+      "gold_passage": "2020. Decipher: An Interactive Visualization Tool for Interpreting Unstructured Design Feedback from Multiple Providers. In _Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems (CHI ’20)_ . ACM, 1–13. doi:10.1145/3313831.3376380",
+      "chunk_text": "2020. Decipher: An Interactive Visualization Tool for Interpreting Unstructured Design Feedback from Multiple Providers. In _Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems (CHI ’20)_ . ACM, 1–13. doi:10.1145/3313831.3376380 \n\n- [63] Stepan Zakharov, Omri Hadar, Tovit Hakak, Dina Grossman, Yifat Ben-David Kolikant, and Oren Tsur.",
+      "verified": true
+    },
+    {
+      "id": "q082",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": 9,
+      "question": "Who authored the 2021 paper titled CommunityPulse: Facilitating Community Input Analysis by Surfacing Hidden Insights, Reflections, and Priorities?",
+      "answerable": true,
+      "gold_answer": "The paper was authored by Mahmood Jasim, Enamul Hoque, Ali Sarvghad, and Narges Mahyar.",
+      "gold_chunk_ids": [
+        "disentangling-threads_27"
+      ],
+      "gold_passage": "[20] Mahmood Jasim, Enamul Hoque, Ali Sarvghad, and Narges Mahyar. 2021. CommunityPulse: Facilitating Community Input Analysis by Surfacing Hidden Insights, Reflections, and Priorities.",
+      "chunk_text": "CI ’26, September 27–30, 2026, Alexandria, VA, USA \n\nDisentangling Threads \n\n- [20] Mahmood Jasim, Enamul Hoque, Ali Sarvghad, and Narges Mahyar. 2021. CommunityPulse: Facilitating Community Input Analysis by Surfacing Hidden Insights, Reflections, and Priorities. In _Designing Interactive Systems Conference 2021 (DIS ’21)_ . ACM, 846–863. doi:10.1145/3461778.3462132 \n\n- [21] Jialun Aaron Jiang, Kandrea Wade, Casey Fiesler, and Jed R. Brubaker. 2021. Supporting Serendipity: Opportunities and Challenges for Human-AI Collaboration in Qualitative Analysis. _Proc. ACM Hum.-Comput. Interact._ 5, CSCW1, Article 94 (April 2021), 23 pages. doi:10.1145/3449168 \n\n- [22] Tanisha Jowsey, Virginia Braun, Victoria Clarke, Deborah Lupton, and Michelle Fine. 2025. We Reject the Use of Generative Artificial Intelligence for Reflexive Qualitative Research. _Qualitative Inquiry_ (Dec. 2025). doi:10.1177/ 10778004251401851 \n\n- [23] D. Khartabil, C. Collins, S. Wells, B. Bach, and J. Kennedy.",
+      "verified": true
+    },
+    {
+      "id": "q083",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": 9,
+      "question": "Who are the authors of the 2017 Engineering Management Journal article on understanding customer opinions from online discussion forums?",
+      "answerable": true,
+      "gold_answer": "The authors are Joyce Yi-Hui Lee, Chin-Sheng Yang, and Shih-Yun Chen.",
+      "gold_chunk_ids": [
+        "disentangling-threads_30"
+      ],
+      "gold_passage": "[29] Joyce Yi-Hui Lee, Chin-Sheng Yang, and Shih-Yun Chen. 2017. Understanding customer opinions from online discussion forums: A design science framework.",
+      "chunk_text": "2024. Concept Induction: Analyzing Unstructured Text with HighLevel Concepts Using LLooM. In _Proceedings of the CHI Conference on Human Factors in Computing Systems (CHI ’24)_ . ACM, 1–28. doi:10.1145/3613904.3642830 \n\n- [28] Marija Topuzovska Latkovikj and Mirjana Borota Popovska. 2020. Online research about online research: advantages and disadvantages. _E-methodology_ 6, 6 (May 2020), 44–56. doi:10.15503/emet2019.44.56 \n\n- [29] Joyce Yi-Hui Lee, Chin-Sheng Yang, and Shih-Yun Chen. 2017. Understanding customer opinions from online discussion forums: A design science framework. _Engineering Management Journal_ 29, 4 (2017), 235–243. - [30] Paul Pu Liang, Chiyu Wu, Louis-Philippe Morency, and Ruslan Salakhutdinov. 2021. Towards Understanding and Mitigating Social Biases in Language Models. In _Proceedings of the 38th International Conference on Machine Learning (Proceedings of Machine Learning Research, Vol. 139)_ , Marina Meila and Tong Zhang (Eds.). PMLR, 6565–6576. https://proceedings.mlr.press/v139/liang21a.html \n\n- [31] Zhehui Liao, Maria Antoniak, Inyoung Cheong, Evie Yu-Yen Cheng, Ai-Heng Lee, Kyle Lo, Joseph Chee Chang, and Amy X. Zhang.",
+      "verified": true
+    },
+    {
+      "id": "q084",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": 9,
+      "question": "Which publication features the work by Travis Lloyd, Jennah Gosciak, Tung Nguyen, and Mor Naaman regarding Reddit community policies towards AI-generated content?",
+      "answerable": true,
+      "gold_answer": "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems (CHI ’25)",
+      "gold_chunk_ids": [
+        "disentangling-threads_32"
+      ],
+      "gold_passage": "In _Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems (CHI ’25)_ .",
+      "chunk_text": "2018. ConsensUs: Supporting Multi-Criteria Group Decisions by Visualizing Points of Disagreement. _ACM Transactions on Social Computing_ 1, 1 (Jan. 2018), 1–26. doi:10.1145/3159649 \n\n- [34] Travis Lloyd, Jennah Gosciak, Tung Nguyen, and Mor Naaman. 2025. AI Rules? Characterizing Reddit Community Policies Towards AI-Generated Content. In _Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems (CHI ’25)_ . Association for Computing Machinery, New York, NY, USA, Article 9, 19 pages. doi:10.1145/3706598.3713292 \n\n- [35] Stephen MacNeil, Zijian Ding, Ashley Boone, Anthony Bryce Grubbs, and Steven P. Dow.",
+      "verified": true
+    },
+    {
+      "id": "q085",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": 9,
+      "question": "Where was the 2018 CHI conference proceedings paper for CommunityCrit held?",
+      "answerable": true,
+      "gold_answer": "It was held in Montreal QC, Canada.",
+      "gold_chunk_ids": [
+        "disentangling-threads_34"
+      ],
+      "gold_passage": "2018. CommunityCrit: Inviting the Public to Improve and Evaluate Urban Design Ideas through Micro-Activities. In _Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems_ (Montreal QC, Canada) _(CHI ’18)_ .",
+      "chunk_text": "2018. CommunityCrit: Inviting the Public to Improve and Evaluate Urban Design Ideas through Micro-Activities. In _Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems_ (Montreal QC, Canada) _(CHI ’18)_ . Association for Computing Machinery, New York, NY, USA, 1–14. doi:10.1145/3173574.3173769 \n\n- [37] Megh Marathe and Kentaro Toyama. 2018. Semi-Automated Coding for Qualitative Research: A User-Centered Inquiry and Initial Prototypes. In _Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems_ (Montreal QC, Canada) _(CHI ’18)_ . Association for Computing Machinery, New York, NY, USA, 1–12. doi:10.1145/3173574.3173922 \n\n- [38] Moin Nadeem, Anna Bethke, and Siva Reddy.",
+      "verified": true
+    },
+    {
+      "id": "q086",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": 9,
+      "question": "In which conference proceedings was the 2012 paper on Supporting reflective public thought with considerit published?",
+      "answerable": true,
+      "gold_answer": "It was published in the Proceedings of the ACM 2012 Conference on Computer Supported Cooperative Work.",
+      "gold_chunk_ids": [
+        "disentangling-threads_29"
+      ],
+      "gold_passage": "[26] Travis Kriplean, Jonathan Morgan, Deen Freelon, Alan Borning, and Lance Bennett. 2012. Supporting reflective public thought with considerit. In _Proceedings of the ACM 2012 Conference on Computer Supported Cooperative Work_",
+      "chunk_text": "2020. Classifying Constructive Comments. doi:10.48550/ARXIV.2004. 05476 \n\n- [26] Travis Kriplean, Jonathan Morgan, Deen Freelon, Alan Borning, and Lance Bennett. 2012. Supporting reflective public thought with considerit. In _Proceedings of the ACM 2012 Conference on Computer Supported Cooperative Work_ (Seattle, Washington, USA) _(CSCW ’12)_ . Association for Computing Machinery, New York, NY, USA, 265–274. doi:10.1145/2145204.2145249 \n\n- [27] Michelle S. Lam, Janice Teoh, James A. Landay, Jeffrey Heer, and Michael S. Bernstein.",
+      "verified": true
+    },
+    {
+      "id": "q087",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": 4,
+      "question": "What phrase is associated with Discourse Role search for keywords in the excerpt?",
+      "answerable": true,
+      "gold_answer": "The phrase associated with the search for keywords is Discourse Role: Search for keywords.",
+      "gold_chunk_ids": [
+        "disentangling-threads_11"
+      ],
+      "gold_passage": "Discourse Role: Search  f or keywords ...",
+      "chunk_text": "The et. The tm are  te efffe d a much more signi fo fcr s ect fots ts  tu  or income, US sden of  f conceconcen ts ,  ten achers, and adminis tr tra ate ted pov fi d pover tu canden t  achievemen tsertyte ty (les (less nd  tos trfu  exhibifunding, lessanding, less  tot  gap rs. The US has  t  as good or  th an o th er  Discourse Role: Search  f or keywords ...<br>Increase Teacher Salaries withIncrease Teacher Salaries with  Teacher Compensa t ion be tt er per fo rmance  t han  t heir  fo reign peers. In t egra t ing schools be tte r dis t ribu te s  t he \"burden\"  t hose in pover ty fa ce and  ty pically gran ts th em access  Problem S t a t emen t<br>Competitive CompensationCompetitive Compensation A Promodjus tt  Se Paren t uden ttA al Involvemenssessmen t  Me t t ricst ot o be betDesign Proposal tett er resources.r resources. Problem s t a t emen t LogicalLogical ③ 7y ago7y ago 79 A Design gree/DisagreeProposalmen t<br>4 DISCUSSIONS 108Posi10 t ive NeuNeu989 tt ralral NegaNega484 tt iveive DecenProTeachers f essional Developmen t ralized Educa t ion Sys t fot r ems Disagreemen A sking  6 more replies f or Clari t i fi f ica c at t ion &  ion  &  A Agreem greemen e t nt Reasonin A sking g Type: f or clari f ica t ion<br>See moreSee more DisagreemenDisagreemen tt Logical<br>SorNo of Sor tet No oNo oed by:\nd by: Cff  Commen Commenomme ntt orstss DeleDisagreemenDisagreemenDele t ed t ed tt P C EENa mtr onehedible t o h os to ionals<br>Standardizing Lesson Planning andWorkloadReduce Administrative Burden byReduce Administrative Burden by Standardizing Lesson Planning and Workload2 DISCUSSIONS 4 8Positive4 NeutralNeutral282 NegativeNegative14814 Discourse Role:Problem StDesign ProposalDiscourse Role: Problem SDesign Proposal657 atemt a t emene t I There was a paper I can dig up isuburban sa t hink Removed t here are DisagreemenDisagreemen t elli tt es didn'hings  t o learn  t  really have a  tt ff rom o people wan t her coun f unding gap on a per t f rom  t ries, bu t he early 2000's  t  I  t hink  - s t uden t he  fat t basis (somehailure isn' t  showed  t  some tit mes ha tt t hing wihe inner ci t he urban schools had a lo t h an easy legisla ty  schools and  ti ve  tht fi eir bemore money per sx, especially a tte r -p er fot th rming peers in e  tufe denderal level. t) . The big  th eir  School DistriTopics:Topics: School Dis A Overhaul Teacher Compensadjus t  School Scheduling/Training657 t he Curriculum ct rict  Int  Int et egragra t ion tit ionon<br>Reasoning Type:Reasoning Type:  di ff erence be t ween  t hese schools seems  t o be  t eacher  t urnover ra te . Bad schools are basically hos ti le work environmen ts . S tu den ts  don' t  coopera te ,  A djus t  S t uden t A ssessmen t  Me t ric<br>Logical8 violence or can in such a hos t he  t hrea t ile environmen t  o f  violence is all around you, and adminis t ,  t hey will ge t fe d up and swi tct rah schools or qui t ions don' t  care  t teto aching al help. Nobody who wan to ge th er. ts to  make a di ffe rence will  fe el like  th ey  Promote Parental Involvement8<br><!-- End of picture text -->\n\n**Figure 2: Pages in our probe: (A) Topic Selection; (B) Topic Overview; (C) Subtopic View; (D) Comment View** \n\nwere a current student through the internal recruitment system, compliant with our IRB. ## **4.2 Design Probe Procedure** \n\nConducted as a 1-hour semi-structured online interview (see Appendix A for the interview guide), the study protocol comprised four stages: \n\n**Pre-Study Questionnaire and Warm-Up (5 min).** Participants completed a pre-study questionnaire and consent form that briefed the goals of the study and assessed their prior experience and familiarity with design practices and online discussion forums. At the beginning of the interview, participants were asked to confirm their consent before answering warm-up questions detailing their responses on this questionnaire. This step provided background information to contextualize their interaction with discussion forums and qualitative data analysis. **Baseline Task (15 min).** Participants first completed a baseline task, which involved freely exploring the Reddit discussion thread related to K-12 education improvement [54] while thinking aloud on their thread insights. **Probe Tasks (30 min).** Following the baseline task, participants engaged in structured think-aloud probe tasks designed to assess specific visualization features of our prototype, focusing on interactions with each TDR Framework dimension, as well as the subtopic view and AI-summarized views of the prototype. For each feature, participants were asked to discuss their expectations, relevance to their decision-making process, and potential suggestions for additional functionality. **Post-Study Interview (10 min).** After completing the probe tasks, participants answered questions on three main topics: (1) insights gained during the tasks that could inform policy design decisions, (2) feedback on specific design prototype features, and (3) additional information needs or functionalities that could further enhance decision-making. ## **4.3 Interview Analysis** \n\nTwo authors analyzed the interview transcripts and recordings via inductive thematic analysis [4]. First, they reviewed the same subset of 3 interviews and independently generated codes, meeting to review the codes and discuss the logic for a codebook and how to add new codes. The authors then independently coded two subsequent interviews at a time, reconvening to compare codes and discuss until reaching code saturation, which was achieved after four iterations. They then divided the rest of the interview data for analysis, meeting up to discuss unclear edge cases that arose, mutually agreeing on changes to the codebook and re-coding until the codebook was stabilized. With the codebook of around 350 codes organized into 12 code groups, the two authors inductively grouped codes into clusters of concepts. The authors then independently derived themes from those concepts, reflexively discussing and comparing ideas before reaching consensus on the final set of themes. 66 \n\n",
+      "verified": true
+    },
+    {
+      "id": "q088",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": 3,
+      "question": "What topic does the discussion forum screenshot example focus on regarding K-12 education systems?",
+      "answerable": true,
+      "gold_answer": "The example focuses on whether the US should model K-12 education systems after other countries that are doing better than the US.",
+      "gold_chunk_ids": [
+        "disentangling-threads_6"
+      ],
+      "gold_passage": "Should the US model KShould the US model K -1- 12 education systems 2 education systems<br>I think the rat race is part of the problem. We're focus...from other countries that are doing better than the US?from other countries that are doing better than the US?",
+      "chunk_text": "CI ’26, September 27–30, 2026, Alexandria, VA, USA \n\nDisentangling Threads \n\n\n\n<!-- Start of picture text -->\noe g TopicsTo p ics Discourse RolesDiscourse Roles Reasoning TypesReasonin g  T yp es<br>        Should the US model KShould the US model K -1- 12 education systems 2 education systems<br>I think the rat race is part of the problem. We're focus...from other countries that are doing better than the US?from other countries that are doing better than the US? I think the rat race is part of the problem. We're focuse 7 School DisSchool Dis trt ricic t t  InI ntt egraegr att ionion Problem Problem S Statt a t emenem ent t LogicalLogical<br>日1Replyd on test scores and achieement, not education. o we want an education system or a human factory? Award  Share AdA djusjus t t  SS tut udenden tt AA ssessmenssessme ntt  Me M ett ricsrics Design ProposalDesign Proposal<br>I'm in faor of the former, personally, and we're not going to get there with more of the same. Short term? By ago PromoPromo tet e Paren Paren tt  Involveme Involvemen nt t<br>School choice and ouchers. ie parents more<br>opportunities to try other things. llow tax dollars to go The test score situation exists because peopleThe test score situation exists because people<br>toward homeschooling expenses. ong term? wanted proof on the bang for their buckwanted proof on the bang for their buck  Th --  a way to  a way toe more<br>we can permanently decentralie and stop worrying monitor performance not just to be able to say sc...monitor performance not just to be able to say sco School DisSchool Dis trt ricic t t  InI ntt egraegr att ionion Problem SProblem S ttat a t emenem ent t<br>abnations, the better. It'll end the college funnel that we  o ut test scores and where we stand against other res are higher. School choice is hugely problematic due to re-segregation trends, inability to monitor 12Reply Award Share AdA djusjus t t  SS tut udenden tt AA ssessmenssessme ntt  Me M ett ricsrics DisagreemeDisagreemen nt t LogicalLogical<br>do now and let kids and families actually achiee things the product especially in homeschooling, and<br>that might be more beneficial for indiidual students.uestionable content instruction religion, non-By ago<br>standard content presentation.<br>Maybe it's problematic on paper, but I went to aMaybe it's problematic on paper, but I went to a<br>school used school of choice to go to a school 7..really underperforming school and in middlereally underperforming school and in middle school used school of choice to go to a school 7mi ← School DisSchool Dis trt ricic t t  InI ntt egraegr att ionion DisagreemeDisagreemen nt t CredibleCredible<br>les away. The difference was profound.",
+      "verified": true
+    },
+    {
+      "id": "q089",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": 7,
+      "question": "Which participant suggested that community-driven self-tagging could help account for cultural differences in expression?",
+      "answerable": true,
+      "gold_answer": "Participant P21 noticed and suggested this regarding cultural differences.",
+      "gold_chunk_ids": [
+        "disentangling-threads_20"
+      ],
+      "gold_passage": "as P21 noticed, “I don’t know if it makes sense for something else to be applying that [Reasoning] tag onto the response other than the user themselves [...] there may be cultural differences to how people express themselves.”",
+      "chunk_text": "Or hey, I’m a teacher, or a parent” (P7). Several participants mentioned opportunities to expand TDR Framework’s overall tagging, potentially allowing both commenters and researchers to add custom tags to allow commenters to highlight their points they want to make and allow others to “quickly find what [they] want to know, based on tags” (P21). This communitydriven self-tagging suggestion could further contextualize the TDR Framework dimensions to avoid misrepresenting user populations, for instance as P21 noticed, “I don’t know if it makes sense for something else to be applying that [Reasoning] tag onto the response other than the user themselves [...] there may be cultural differences to how people express themselves.” \n\n## **6 DISCUSSION AND FUTURE WORK** \n\nOur results highlight considerations and opportunities for injecting LLM functionality in forums and tools to support researchers’ analytical needs. ## **6.1 AI for Human Understanding, Beyond Summarization** \n\nParticipants found TDR Framework breakdowns useful but were skeptical of the ability for AI summaries to capture human voice and context without easy verification. Specifically, tagging supported faster validation against raw comments, while summaries required more effort to verify and prompted participants to read full comments anyway. This implies that the current ability of LLMs to summarize human comments may not be sufficient for researcher understanding. Future LLM-assisted tooling should integrate with grounded researcher processes and human agency [21] rather than abstracting away the raw data with summaries, such as by highlighting relevant passages, surfacing representative quotes, and customizing transparent and evaluable LLM criteria. LLM functionalities should not replace researcher analysis, but they can help focus and validate the analysis. ## **6.2 Tensions Between Open Communication and Analytical Utility** \n\nParticipants highlighted forums’ low participation barriers and anonymity as strengths to encourage diverse collective discourse, but they wanted more context about who commenters were and whether inputs were representative or given in good-faith, which are beyond typical forum platform affordances. Even if a commenter self-identifies their experience and Reasoning Type, their \n\nanonymity makes it difficult for researchers to confirm their standing in the community and the alignment of their underlying motives with analytical needs. Future analytical forum platforms and tools should balance open expression with ways to contextualize expertise and intent, for example by surfacing contribution patterns or verified professions without exposing personal identities. Based on our observation of participants’ skepticism of LLM summaries, this kind of transparency will likely become more valuable as researchers use more LLM tools and communities become more aware of AI usage on forums [34]. Previous work showed that anonymity makes people more willing to share their personal opinions [57], but deanonymizing social comments can also benefit community discourse [39], independent of downstream research value. In any case, communities have different values [55] and warrant situated ethical approaches from researchers [14] to determine the right level of analytical transparency in a particular forum. ## **6.3 Opportunities for Deeper Community Insights** \n\nForums enabled both analytical exploratory breadth and targeted depth. Furthermore, participants particularly valued the potential for follow-up research, both within forums as conversational loops and beyond forums for informing complementary research. Future tools could better support follow-up research, such as scaffolding researcher comments in discussions for deeper context, enabling functionality to triangulate forum insights with complementary primary research sources like interviews, and allowing commenters to voluntarily disclose contextual demographics or quickly add tags or reactions to specific researcher inquiries [24]. Naturally, forum analysis tools also need to account for potential observer effects and resource costs, as well as ethical concerns around public sharing spaces, confidentiality, and informed consent [49]. Analyzing forums for research also warrants situated ethical considerations for users in these communities for potential social consequences [14], especially with the growing popularity of AI research tools. ## **7 LIMITATIONS** \n\nSince we analyzed our probe on a single subreddit thread with 21 participants primarily from our local institution, future work with broader samples and varied discussions would be crucial for understanding the generalizability of our findings. Similarly, while the Topic-Discourse-Reasoning Framework elicited grounded insight in our study, its validation as an analytical paradigm would require future work with broader samples. Given the evolution of LLMs, we used a static prototype populated with human-labeled data to assure coherence but allowed participants to imagine the data resulted from LLMs to elicit general perceptions rather than evaluate a specific model. While our study did not systematically evaluate all modern LLM workflows or model consistency, we focused on the technical feasibility of one of these technologies (GPT5-mini) to demonstrate its potential for analyzing discussion forums, and we frame our findings on human behaviors and results in the hopes of generalizing our insights to human interaction with future technologies regardless of the state of the technology. 69 \n\n",
+      "verified": true
+    },
+    {
+      "id": "q090",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": 11,
+      "question": "How is 'Invest in Pre-K' defined in the table regarding improving K–12 in the U.S.?",
+      "answerable": true,
+      "gold_answer": "It is defined as early childhood education (e.g., universal pre-K, expanding preschool access) as a foundation for later learning.",
+      "gold_chunk_ids": [
+        "disentangling-threads_45"
+      ],
+      "gold_passage": "|Invest in Pre-K|Early childhood education (e.g., universal pre-K, expanding preschool ac-<br>cess) as a foundation for later learning|",
+      "chunk_text": "CI ’26, September 27–30, 2026, Alexandria, VA, USA \n\nDisentangling Threads \n\n|**Category**|**Definition (Improving K–12 in U.S.)**|\n|---|---|\n|School District Integration|Integrating schools across district or socioeconomic boundaries (e.g., busing,<br>redistricting) as a way to equalize opportunity|\n|Invest $ in Students|Increased funding or resources directed to students (e.g., classroom materi-<br>als, school facilities, extracurricular support)|\n|Decentralized Education Systems|Shifting authority to local/state levels; fragmentation across states as shap-<br>ing educational quality|\n|Invest in Pre-K|Early childhood education (e.g., universal pre-K, expanding preschool ac-<br>cess) as a foundation for later learning|\n|Privatization|Private schools, vouchers, or charter expansion|\n|Adjust School Resources (within and<br>for)|Reallocating or restructuring resources within schools or districts (e.g.,<br>staffing, materials, standards)|\n|Political Bias|Political influence or bias in curriculum, standards, or teaching|\n|School Power / Teacher Agency|Giving teachers or schools more disciplinary authority.|\n|Adjust School Scheduling / Timing|Adjusting calendars or daily schedules (e.g., start times, summer breaks)<br>for learning and student well-being|\n|Adjust Student Assessment Metrics|Reforming assessment systems (e.g., standardized testing, alternative met-<br>rics)|\n|Professional Development for Teachers|Training, certification, or ongoing teacher development|\n|Teacher Compensation|Raising or restructuring teacher pay to improve retention and teaching<br>quality|\n|Overhaul Curriculum|Revising, modernizing, or diversifying curriculum (e.g., STEM, vocational<br>tracks, charter alternatives)|\n|Promote Parental Involvement (Home-<br>schooling)|Stronger parental engagement in education, including homeschooling.|\n\n\n\n**Table 2: Topic categories from our manual codebook of a subreddit thread on education policy, with their defined inclusion criteria** \n\n73 \n\n",
+      "verified": true
+    },
+    {
+      "id": "q091",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": 1,
+      "question": "What is the title of the research paper authored by Tony Wang Li, Zhiqing Wang, and colleagues?",
+      "answerable": true,
+      "gold_answer": "The title of the paper is Disentangling Threads: Exploring the Potential of LLM-Supported Discussion Forum Analysis for Community Insight.",
+      "gold_chunk_ids": [
+        "disentangling-threads_0"
+      ],
+      "gold_passage": "# **Disentangling Threads: Exploring the Potential of LLM-Supported Discussion Forum Analysis for Community Insight**",
+      "chunk_text": "# **Disentangling Threads: Exploring the Potential of LLM-Supported Discussion Forum Analysis for Community Insight** \n\nZhiqing Wang \n\nThanh-Nha Tran \n\nTony Wang Li \n\nUniversity of California, San Diego \n\nUniversity of California, San Diego La Jolla, CA, USA zhw131@ucsd.edu \n\nUniversity of California, San Diego La Jolla, CA, USA tntran@ucsd.edu \n\nLa Jolla, CA, USA \n\ntoli@ucsd.edu \n\nGrace Yu-Chun Yen \n\nSteven Dow \n\nNational Yang Ming Chiao Tung University Hsinchu, Taiwan yyen@nycu.edu.tw \n\nUniversity of California, San Diego La Jolla, CA, USA spdow@ucsd.edu \n\n## **Abstract** \n\n## **1 INTRODUCTION** \n\nOnline discussion forums (e.g., Reddit, HackerNews) empower researchers<sup>1</sup> to examine how communities collectively make sense of complex issues. The evolution of topics, viewpoints, and interaction dynamics within threaded conversations over time offers a unique lens for collective sensemaking.",
+      "verified": true
+    },
+    {
+      "id": "q092",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": 6,
+      "question": "What did participant P1 state that highlighting relevant parts of comments would do for their search process?",
+      "answerable": true,
+      "gold_answer": "Participant P1 stated that highlighting relevant parts would scaffold their search process.",
+      "gold_chunk_ids": [
+        "disentangling-threads_17"
+      ],
+      "gold_passage": "They mentioned “highlighting the relevant parts of these comments that pertain to this topic would kind of scaffold my search process” (P1) as well as help “extract quotes or that kind of wording",
+      "chunk_text": "They mentioned “highlighting the relevant parts of these comments that pertain to this topic would kind of scaffold my search process” (P1) as well as help “extract quotes or that kind of wording [...] making it easier to get to the human parts of it” (P8). While specific perceptions of AI functionality varied, participants recognized that LLMs were not fully reliable because they couldn’t control the AI’s understanding and summarization of human anecdotes in forums, and it required their validation by reading the raw human-input comments. 68 \n\n",
+      "verified": true
+    },
+    {
+      "id": "q093",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": 2,
+      "question": "How many designers experienced in qualitative analysis were interviewed in the study?",
+      "answerable": true,
+      "gold_answer": "The study interviewed 21 designers experienced in qualitative analysis.",
+      "gold_chunk_ids": [
+        "disentangling-threads_3"
+      ],
+      "gold_passage": "and (3) interviewed 21 designers experienced in qualitative analysis to elicit their viewpoints on LLM-assisted forum analysis.",
+      "chunk_text": "CI ’26, September 27–30, 2026, Alexandria, VA, USA \n\nLi et al. [25, 63, 64], and reasoning types [18, 25, 59] to develop a design probe, (2) conducted a preliminary LLM feasibility analysis for automatically extracting these dimensions, and (3) interviewed 21 designers experienced in qualitative analysis to elicit their viewpoints on LLM-assisted forum analysis. Participants expressed optimism about using forums both for exploratory research and for targeted research questions. They strongly desired interacting with grounded data for their varied needs but also to inform their follow-up and complementary research. On the other hand, participants raised concerns about comment quality, commenter credibility, and LLM semantic accuracy. We also observed a key tension: researchers mentioned the importance of contextualizing analysis with information about commenters, but they recognized that adding identity markers could take away from the authenticity of an open and anonymous discussion. We discuss design recommendations for future LLM-assisted tools that ground analysis with real data, balance commenter context with open expression, and enable follow-up primary research both within and informed by forums. ## **2 RELATED WORK** \n\nWe surveyed the literature on online discussions’ analytical potential and the tools for LLM-assisted text analysis to understand the research landscape and limitations. ## **2.1 The Potential Research Value of Online Discussions** \n\nOnline discussion forums offer a low-cost, open-ended way for people to discuss and solve problems [28, 32, 35, 44]. They also have the potential to provide researchers with insights into unfiltered perspectives from diverse participants [49], as a secondary research method that complements approaches like interviews and surveys [19, 29].",
+      "verified": true
+    },
+    {
+      "id": "q094",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": 5,
+      "question": "Which participant mentioned wanting to look up and jump back to data when they remember reading something during analysis?",
+      "answerable": true,
+      "gold_answer": "Participant P4 mentioned wanting to look it up and jump to it.",
+      "gold_chunk_ids": [
+        "disentangling-threads_13"
+      ],
+      "gold_passage": "When I do the analysis, I remember, oh I heard this, or I read this, but then I miss where it is, so I want to look it up and jump to it” (P4)",
+      "chunk_text": "For example, participants wanted to ideate and test out ideas in forums, mentioning they could pursue a “scientific process” to test their “hypothesis of what the problem is” and their “design proposal that I have” (P10). Furthermore, a couple participants specifically mentioned how the framework could be embedded in their existing qualitative analytical process to revisit data, such as for finding representative quotes: “When I do the analysis, I remember, oh I heard this, or I read this, but then I miss where it is, so I want to look it up and jump to it” (P4), and “in industry there’s so many shortcuts that a lot of times things aren’t rigorously tagged like that. The fact that these [framework labels] kind of like supplement maybe not having been done correctly the first time is really helpful.",
+      "verified": true
+    },
+    {
+      "id": "q097",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": null,
+      "question": "On what exact date was the first author's institutional lab founded?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q098",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": null,
+      "question": "What was the exact average age of the 21 qualitative analysis designers interviewed for the study?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q099",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": null,
+      "question": "Which specific commercial forum platform provided the exact dataset of 5,000 comments mentioned in the evaluation?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    },
+    {
+      "id": "q100",
+      "paper_id": "disentangling",
+      "document_id": "disentangling-threads",
+      "page_number": null,
+      "question": "What precise percentage of participants preferred manual coding over LLM-assisted coding?",
+      "answerable": false,
+      "gold_answer": "",
+      "gold_chunk_ids": [],
+      "gold_passage": "",
+      "chunk_text": "",
+      "verified": true
+    }
+  ]
+}
